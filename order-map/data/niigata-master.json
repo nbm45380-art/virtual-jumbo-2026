@@ -61,17 +61,17 @@
     },
     "latest_audit": {
       "date": "2026-12-05",
-      "round": 152,
-      "new_records": 2,
-      "modified_records": 1,
-      "scope": "南魚沼の現金券売機、長岡QR注文の口頭代替、魚沼の食券購入"
+      "round": 153,
+      "new_records": 3,
+      "modified_records": 0,
+      "scope": "田上現金券売機・見附タブレット現金・十日町経営変更による保留"
     }
   },
   "counts": {
     "baseline": 40,
     "uploaded_document_unique": 95,
-    "new_web_research": 19,
-    "total": 154
+    "new_web_research": 22,
+    "total": 157
   },
   "records": [
     {
@@ -6915,6 +6915,135 @@
       "paymentCode": "cashless",
       "paymentLabel": "現金／カード・電子マネー・QR決済掲載",
       "researchStatus": "口頭注文の体験談あり。恒常的対応・LINE登録要否は再確認"
+    },
+    {
+      "chain": "個店",
+      "pref": "新潟県",
+      "flow": [],
+      "verified": "2026-12-05",
+      "sourceKind": "公開店舗案内・訪問記録",
+      "sourceLabel": "新潟第153次",
+      "smartphoneNeed": "not-needed",
+      "smartphoneNeedLabel": "🟢 スマホ不要で注文可",
+      "alternativeCode": "yes",
+      "alternativeLabel": "✅ 店備え付けの注文経路",
+      "registrationCode": "na",
+      "registrationLabel": "通常注文にLINE登録不要と推定（登録を要求する方式でない）",
+      "walletOnly": "yes",
+      "phoneOnly": "no",
+      "lineAvoid": "unknown",
+      "locopi": false,
+      "confidenceCode": "probable",
+      "confidenceLabel": "○ 公開資料あり",
+      "researchOnly": false,
+      "source_rounds": [
+        "第153次"
+      ],
+      "id": "niigata-sugai-20261205",
+      "name": "メンドコロ スガ井",
+      "city": "田上町",
+      "address": "新潟県南蒲原郡田上町大字田上丙1874-2",
+      "orderType": "ticket",
+      "orderClass": "ticket",
+      "orderLabel": "🎫 券売機",
+      "orderClassLabel": "🎫 券売機",
+      "icon": "🎫",
+      "source": "https://ramen-muscle.com/76451.html/",
+      "source2": "https://noodles.bbshin.net/tyuetu/tagami/sugai.html",
+      "notes": [
+        "訪問記事で入店正面の券売機から食券を購入、支払いは現金のみと明記。",
+        "別の店舗紹介記事も券売機方式と住所を確認。",
+        "2026年9月18日確認とする二次サイトにも現金のみと掲載。現地設備の変更は要再確認。"
+      ],
+      "paymentCode": "cash-only",
+      "paymentLabel": "💴 現金のみ有力（券売機訪問記録）",
+      "researchStatus": "券売機＋現金のみの複数記録。2026年の実機状況は要再確認"
+    },
+    {
+      "chain": "個店",
+      "pref": "新潟県",
+      "flow": [],
+      "verified": "2026-12-05",
+      "sourceKind": "公開店舗案内・訪問記録",
+      "sourceLabel": "新潟第153次",
+      "smartphoneNeed": "not-needed",
+      "smartphoneNeedLabel": "🟢 スマホ不要で注文可",
+      "alternativeCode": "yes",
+      "alternativeLabel": "✅ 店備え付けの注文経路",
+      "registrationCode": "na",
+      "registrationLabel": "通常注文にLINE登録不要と推定（登録を要求する方式でない）",
+      "walletOnly": "yes",
+      "phoneOnly": "no",
+      "lineAvoid": "unknown",
+      "locopi": false,
+      "confidenceCode": "probable",
+      "confidenceLabel": "○ 公開資料あり",
+      "researchOnly": false,
+      "source_rounds": [
+        "第153次"
+      ],
+      "id": "niigata-kiraku-honten-20261205",
+      "name": "大衆焼肉きらく 本店",
+      "city": "見附市",
+      "address": "新潟県見附市今町1-15-7",
+      "orderType": "touch",
+      "orderClass": "touch",
+      "orderLabel": "🖥️ 店内タブレット注文",
+      "orderClassLabel": "🖥️ 卓上端末",
+      "icon": "🖥",
+      "source": "https://rubese.net/gurucomi/?id=1260516",
+      "source2": "https://tabelog.com/niigata/A1502/A150201/15001357/",
+      "notes": [
+        "利用者レビューに注文はタブレット式、支払いは現金のみと記述。投稿時期不明で現況未確認。",
+        "店舗ページもカード・電子マネー・QR決済不可。",
+        "大衆焼肉きらく パティオ店（今町1-3358）とは別店。決済欄を混合しない。"
+      ],
+      "paymentCode": "cash-only",
+      "paymentLabel": "💴 現金のみ有力（投稿時期要確認）",
+      "researchStatus": "スマホ不要の店内タブレット注文の報告。最新の支払い状況は要再確認"
+    },
+    {
+      "chain": "個店",
+      "pref": "新潟県",
+      "flow": [],
+      "verified": "2026-12-05",
+      "sourceKind": "公開店舗案内・訪問記録",
+      "sourceLabel": "新潟第153次",
+      "smartphoneNeed": "unknown",
+      "smartphoneNeedLabel": "❔ 未確認",
+      "alternativeCode": "unknown",
+      "alternativeLabel": "❔ 注文経路未確認",
+      "registrationCode": "na",
+      "registrationLabel": "通常注文にLINE登録不要と推定（登録を要求する方式でない）",
+      "walletOnly": "unknown",
+      "phoneOnly": "unknown",
+      "lineAvoid": "unknown",
+      "locopi": false,
+      "confidenceCode": "research",
+      "confidenceLabel": "△ 現況要確認",
+      "researchOnly": true,
+      "source_rounds": [
+        "第153次"
+      ],
+      "id": "niigata-yamamoto-tokamachi-20261205",
+      "name": "やまもと食堂",
+      "city": "十日町市",
+      "address": "新潟県十日町市本町7",
+      "orderType": "unknown",
+      "orderClass": "unknown",
+      "orderLabel": "？ 注文方法未確認",
+      "orderClassLabel": "？ 注文方法未確認",
+      "icon": "？",
+      "source": "https://www.hotpepper.jp/strJ000918513/",
+      "source2": "https://tabelog.com/niigata/A1504/A150403/15006002/dtlrvwlst/",
+      "notes": [
+        "ホットペッパーにカード・電子マネー・QRコード決済不可と掲載。",
+        "2024年10月に運営者が変わったとする利用口コミがあり、古い決済・注文情報の引継ぎは保証できない。",
+        "通常の注文方式、現在の現金専用性は未確認。"
+      ],
+      "paymentCode": "unknown",
+      "paymentLabel": "💴 現金のみ候補・再確認",
+      "researchStatus": "営業掲載あり。経営交代後の支払い方法・注文方法確認待ち"
     }
   ]
 }
