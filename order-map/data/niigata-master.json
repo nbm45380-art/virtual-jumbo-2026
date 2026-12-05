@@ -61,17 +61,16 @@
     },
     "latest_audit": {
       "date": "2026-12-05",
-      "modified_records": 11,
-      "new_records": 0,
-      "scope": "QR代替・現金券売機別会計・LINE登録・キャッシュレス表示の情報矛盾",
-      "note": "情報日付を残し、未確認は断定しない。"
+      "modified_records": 7,
+      "new_records": 4,
+      "scope": "注文が店内個人スマホか、口頭代替が全品か、券売機現金専用かを精査"
     }
   },
   "counts": {
     "baseline": 40,
     "uploaded_document_unique": 95,
-    "new_web_research": 8,
-    "total": 143
+    "new_web_research": 12,
+    "total": 147
   },
   "records": [
     {
@@ -1502,7 +1501,7 @@
       "city": "新潟市",
       "address": "新潟県新潟市東区粟山1-22-1",
       "orderType": "smartphone",
-      "orderLabel": "QR注文利用可能／店主が直接口頭注文を受けた実例",
+      "orderLabel": "QR注文が利用可能／2026年9月店主が直接口頭注文を受けた実例",
       "icon": "📱",
       "flow": [],
       "verified": "2026-12-05",
@@ -1515,14 +1514,15 @@
         "原調査の注文：QR注文利用可能／店主が直接口頭注文を受けた実例",
         "原調査の支払い：未確認",
         "LINE友達登録：未確認",
-        "原調査所在地：新潟市"
+        "原調査所在地：新潟市",
+        "【2026-12-05再照合】2026年9月訪問口コミでQRコードでの注文可能だが、店主が直接料理を聞き口頭注文が成立したと明記。"
       ],
       "orderClass": "smartphone",
-      "orderClassLabel": "📱 QRスマホ注文",
+      "orderClassLabel": "📱 QR＋口頭注文の実例",
       "smartphoneNeed": "fallback",
-      "smartphoneNeedLabel": "🟢 過去の口頭注文例あり（常時未確定）",
+      "smartphoneNeedLabel": "🟢 口頭注文の実例あり（常時未保証）",
       "alternativeCode": "yes",
-      "alternativeLabel": "2026年の口頭注文実例あり",
+      "alternativeLabel": "△ 店主が口頭注文を受付（2026年9月訪問）",
       "registrationCode": "unknown",
       "registrationLabel": "LINE・会員登録の要否未確認",
       "paymentCode": "unknown",
@@ -1534,9 +1534,18 @@
       "confidenceCode": "research",
       "confidenceLabel": "△ 訪問記録・現況要確認",
       "researchOnly": false,
-      "researchStatus": "利用者口コミ（2026年・暫定）",
+      "researchStatus": "2026年9月の口頭注文実例を確認、常時対応は未確認",
       "source_rounds": [
         26
+      ],
+      "verification_history": [
+        {
+          "checked": "2026-12-05",
+          "summary": "2026年9月訪問口コミでQRコードでの注文可能だが、店主が直接料理を聞き口頭注文が成立したと明記。",
+          "sources": [
+            "https://tabelog.com/niigata/A1501/A150101/15023954/dtlrvwlst/B535727522/"
+          ]
+        }
       ]
     },
     {
@@ -1545,9 +1554,9 @@
       "name": "松茶屋",
       "pref": "新潟県",
       "city": "妙高市",
-      "address": "新潟県妙高市柳井田",
+      "address": "新潟県妙高市柳井田町4-11-23",
       "orderType": "oral",
-      "orderLabel": "卓上QRコードからスマホ注文",
+      "orderLabel": "テーブルQRを読みスマホ注文／高齢客への口頭対応の地域記事あり",
       "icon": "🗣️",
       "flow": [],
       "verified": "2026-12-05",
@@ -1562,14 +1571,15 @@
         "LINE友達登録：未確認",
         "原調査所在地：上越市",
         "2026年訪問記事では妙高市柳井田。原JSONの上越市とは相違するため住所・市を修正。",
-        "【第1弾相当・追加調査照合】12｜らーめん亭 松茶屋｜妙高市柳井田町4-11-23\n　2026年地元ブログでQR注文への移行と、スマホ操作が苦手な客への口頭対応を報告。2025年利用情報とも整合。カード不可・PayPay対応の掲載。\n　区分：スマホQR＋口頭注文実績／LINE未確認\n　出典： ／ "
+        "【第1弾相当・追加調査照合】12｜らーめん亭 松茶屋｜妙高市柳井田町4-11-23\n　2026年地元ブログでQR注文への移行と、スマホ操作が苦手な客への口頭対応を報告。2025年利用情報とも整合。カード不可・PayPay対応の掲載。\n　区分：スマホQR＋口頭注文実績／LINE未確認\n　出典： ／ ",
+        "【2026-12-05再照合】上越妙高地域ブログは注文QRの操作方法を紹介し、口頭対応もしている『ようだ』と表現。自ら口頭注文をした証拠とは区別。"
       ],
       "orderClass": "oral",
       "orderClassLabel": "🗣️ 口頭注文の実例",
       "smartphoneNeed": "optional-unknown",
-      "smartphoneNeedLabel": "🔵 QRスマホ注文・代替は推定情報",
-      "alternativeCode": "unknown",
-      "alternativeLabel": "スマホに不慣れな人への口頭注文対応を地域記事が報告",
+      "smartphoneNeedLabel": "🔵 口頭代替の地域記事あり（常時未確証）",
+      "alternativeCode": "partial",
+      "alternativeLabel": "△ 高齢者向け口頭対応の伝聞・直接の利用証拠未取得",
       "registrationCode": "unknown",
       "registrationLabel": "LINE・会員登録の要否未確認",
       "paymentCode": "unknown",
@@ -1581,10 +1591,19 @@
       "confidenceCode": "research",
       "confidenceLabel": "△ 訪問記録・現況要確認",
       "researchOnly": false,
-      "researchStatus": "地域記事（2026年・公式ではない）",
+      "researchStatus": "2026年訪問記事でQR注文手順確認／口頭対応は伝聞情報",
       "source_rounds": [
         26,
         "第1弾相当・追加調査"
+      ],
+      "verification_history": [
+        {
+          "checked": "2026-12-05",
+          "summary": "上越妙高地域ブログは注文QRの操作方法を紹介し、口頭対応もしている『ようだ』と表現。自ら口頭注文をした証拠とは区別。",
+          "sources": [
+            "https://8446.blog.fc2.com/blog-entry-6650.html"
+          ]
+        }
       ]
     },
     {
@@ -1685,9 +1704,9 @@
       "name": "製麺屋食堂 長岡店",
       "pref": "新潟県",
       "city": "長岡市",
-      "address": "",
+      "address": "新潟県長岡市福山町438-1",
       "orderType": "smartphone",
-      "orderLabel": "スマホ/QR注文（資料記録）",
+      "orderLabel": "店内QRスマホ注文＋店員呼出による口頭注文（複数記事）",
       "icon": "📱",
       "flow": [],
       "verified": "2026-11-15原資料（2026-12-05再整理）",
@@ -1697,14 +1716,15 @@
       "source2": "https://tabelog.com/niigata/A1502/A150201/15024500/dtlrvwlst/B511508383/",
       "notes": [
         "原文（調査記録より）：01｜製麺屋食堂 長岡店｜長岡市福山町438-1\n　QR注文：2026年6月新聞記事で確認。口頭注文：別の訪問口コミで可能と報告。カードとQR決済：店舗情報で可。LINE：未確認。\n　区分：スマホQR＋口頭実績（常時保証ではない）\n　出典： ／ ",
-        "本記録は外部ウェブ/利用者記録。直接電話・現地での現況確認は未実施。"
+        "本記録は外部ウェブ/利用者記録。直接電話・現地での現況確認は未実施。",
+        "【2026-12-05再照合】2026年6月23日取材でスマホQR注文。地元開店記事と食べログ訪問記録が店員呼出による口頭注文も記載。LINEの友だち追加は確認できていない。"
       ],
       "orderClass": "smartphone",
-      "orderClassLabel": "📱 QR・スマホ注文",
-      "smartphoneNeed": "fallback",
-      "smartphoneNeedLabel": "🟢 スマホなし経路の記録あり",
+      "orderClassLabel": "📱 QRスマホ＋口頭注文",
+      "smartphoneNeed": "not-needed",
+      "smartphoneNeedLabel": "🟢 店員への口頭注文の実績あり",
       "alternativeCode": "yes",
-      "alternativeLabel": "△ 口頭注文実績（全品・常時か未確認）",
+      "alternativeLabel": "✅ 店員呼出で口頭注文可能との開店記事・訪問記録",
       "registrationCode": "unknown",
       "registrationLabel": "LINE友達登録要否未確認",
       "paymentCode": "cashless",
@@ -1716,11 +1736,21 @@
       "confidenceCode": "research",
       "confidenceLabel": "△ 過去調査資料",
       "researchOnly": false,
-      "researchStatus": "原資料記録・現況確認未了",
+      "researchStatus": "2026年記事でQR注文、店員への口頭注文を補強確認",
       "source_rounds": [
         "第1弾相当・追加調査"
       ],
-      "sourceArchive": "第1弾相当・追加調査"
+      "sourceArchive": "第1弾相当・追加調査",
+      "verification_history": [
+        {
+          "checked": "2026-12-05",
+          "summary": "2026年6月23日取材でスマホQR注文。地元開店記事と食べログ訪問記録が店員呼出による口頭注文も記載。LINEの友だち追加は確認できていない。",
+          "sources": [
+            "https://www.niikei.jp/2073257/",
+            "https://marugoto-web.s-joho.com/archives/6015"
+          ]
+        }
+      ]
     },
     {
       "id": "NII-REC-20261205-002",
@@ -1953,9 +1983,9 @@
       "name": "道とん堀 新潟青山店",
       "pref": "新潟県",
       "city": "新潟市",
-      "address": "",
+      "address": "新潟県新潟市西区浦山1-6-17",
       "orderType": "smartphone",
-      "orderLabel": "スマホ/QR注文（資料記録）",
+      "orderLabel": "食べ放題は初回1品口頭／2品目以降スマホ注文の実例",
       "icon": "📱",
       "flow": [],
       "verified": "2026-11-15原資料（2026-12-05再整理）",
@@ -1965,18 +1995,19 @@
       "source2": "https://dohtonbori.com/shop/niigataaoyama/",
       "notes": [
         "原文（調査記録より）：07｜道とん堀 新潟青山店｜新潟市西区浦山1-6-17\n　2026年8月食べ放題の利用者記録で、初回1品は口頭、2品目以降はスマホ注文。Wi-Fiの掲示はあったが注文時案内なし。公式店舗案内はカード・スマホ決済対応。\n　区分：初回口頭＋追加スマホ注文／全品口頭で可能か未確認\n　出典： ／ ",
-        "本記録は外部ウェブ/利用者記録。直接電話・現地での現況確認は未実施。"
+        "本記録は外部ウェブ/利用者記録。直接電話・現地での現況確認は未実施。",
+        "【2026-12-05再照合】2026年8月28日食べ放題口コミに初回のみ口頭、二品目以降はスマホと明記。通常メニューや障害時の店員注文を同一視しない。"
       ],
       "orderClass": "smartphone",
-      "orderClassLabel": "📱 QR・スマホ注文",
+      "orderClassLabel": "📱 初回口頭＋追加スマホ",
       "smartphoneNeed": "optional-unknown",
-      "smartphoneNeedLabel": "🔵 スマホ注文の記録・代替未確定",
-      "alternativeCode": "unknown",
-      "alternativeLabel": "？ 代替未確認",
+      "smartphoneNeedLabel": "🔵 追加注文のスマホ不要経路は未確認",
+      "alternativeCode": "partial",
+      "alternativeLabel": "△ 初回1品は口頭実例／2品目以降の口頭代替は未確認",
       "registrationCode": "unknown",
       "registrationLabel": "LINE友達登録要否未確認",
-      "paymentCode": "unknown",
-      "paymentLabel": "？ 決済未確認",
+      "paymentCode": "cashless",
+      "paymentLabel": "💳 スマホ決済対応（店舗公式）",
       "walletOnly": "unknown",
       "phoneOnly": "unknown",
       "lineAvoid": "unknown",
@@ -1984,11 +2015,21 @@
       "confidenceCode": "research",
       "confidenceLabel": "△ 過去調査資料",
       "researchOnly": false,
-      "researchStatus": "原資料記録・現況確認未了",
+      "researchStatus": "2026年8月食べ放題で初回口頭・追加スマホ。通常メニューと代替の全品対応は未確認",
       "source_rounds": [
         "第1弾相当・追加調査"
       ],
-      "sourceArchive": "第1弾相当・追加調査"
+      "sourceArchive": "第1弾相当・追加調査",
+      "verification_history": [
+        {
+          "checked": "2026-12-05",
+          "summary": "2026年8月28日食べ放題口コミに初回のみ口頭、二品目以降はスマホと明記。通常メニューや障害時の店員注文を同一視しない。",
+          "sources": [
+            "https://www.hotpepper.jp/strJ003298871/report/detail_om0005550850_rn20260828A00228/",
+            "https://dohtonbori.com/shop/niigataaoyama/"
+          ]
+        }
+      ]
     },
     {
       "id": "NII-REC-20261205-008",
@@ -3734,9 +3775,9 @@
       "name": "CoCo壱番屋 上越アルカディアシティ店",
       "pref": "新潟県",
       "city": "上越市",
-      "address": "上越市藤野新田1277",
-      "orderType": "smartphone",
-      "orderLabel": "スマホ/QR注文（資料記録）",
+      "address": "新潟県上越市藤野新田1277",
+      "orderType": "takeout-mobile",
+      "orderLabel": "持ち帰りモバイルオーダー対応（店内注文とは別）",
       "icon": "📱",
       "flow": [],
       "verified": "2026-11-15原資料（2026-12-05再整理）",
@@ -3746,18 +3787,19 @@
       "source2": "",
       "notes": [
         "原文（調査記録より）：24 CoCo壱番屋 上越アルカディアシティ店（上越市藤野新田1277）\n  店舗公式サイト：持ち帰りモバイルオーダーに対応し、店舗での現金払いも可能。\n  店内の注文方式とは分ける。分類：持ち帰りモバイル注文＋店頭現金払い可。\n  ",
-        "本記録は外部ウェブ/利用者記録。直接電話・現地での現況確認は未実施。"
+        "本記録は外部ウェブ/利用者記録。直接電話・現地での現況確認は未実施。",
+        "【2026-12-05再照合】店舗公式の『モバイルオーダー』は持ち帰り向けであり、店内で自分のスマホが必要という根拠にはならない。"
       ],
-      "orderClass": "smartphone",
-      "orderClassLabel": "📱 QR・スマホ注文",
-      "smartphoneNeed": "optional-unknown",
-      "smartphoneNeedLabel": "🔵 スマホ注文の記録・代替未確定",
+      "orderClass": "unknown",
+      "orderClassLabel": "？ 店内注文方式未確認／持ち帰りモバイル",
+      "smartphoneNeed": "unknown",
+      "smartphoneNeedLabel": "？ 店内注文時のスマホ要否未確認",
       "alternativeCode": "unknown",
-      "alternativeLabel": "？ 代替未確認",
+      "alternativeLabel": "？ 店内注文未確認／持ち帰りは店頭現金払い案内",
       "registrationCode": "unknown",
       "registrationLabel": "LINE友達登録要否未確認",
       "paymentCode": "unknown",
-      "paymentLabel": "？ 決済未確認",
+      "paymentLabel": "持ち帰りモバイル注文は店舗で現金決済可（公式）",
       "walletOnly": "unknown",
       "phoneOnly": "unknown",
       "lineAvoid": "unknown",
@@ -3765,11 +3807,20 @@
       "confidenceCode": "research",
       "confidenceLabel": "△ 過去調査資料",
       "researchOnly": false,
-      "researchStatus": "原資料記録・現況確認未了",
+      "researchStatus": "公式のモバイル注文は持ち帰り。店内QRの証拠なし",
       "source_rounds": [
         "第2弾相当・続編"
       ],
-      "sourceArchive": "第2弾相当・続編"
+      "sourceArchive": "第2弾相当・続編",
+      "verification_history": [
+        {
+          "checked": "2026-12-05",
+          "summary": "店舗公式の『モバイルオーダー』は持ち帰り向けであり、店内で自分のスマホが必要という根拠にはならない。",
+          "sources": [
+            "https://tenpo.ichibanya.co.jp/map/2133/"
+          ]
+        }
+      ]
     },
     {
       "id": "NII-REC-20261205-049",
@@ -4977,9 +5028,9 @@
       "name": "越後長岡小嶋屋 新潟駅前店",
       "pref": "新潟県",
       "city": "新潟市",
-      "address": "新潟県新潟市中央区弁天1-1-15 CREA弁天1階",
-      "orderType": "smartphone",
-      "orderLabel": "スマホ/QR注文（資料記録）",
+      "address": "新潟県新潟市中央区弁天1-1-15 CREA弁天 1F",
+      "orderType": "tablet",
+      "orderLabel": "店側備え付けタブレットから注文（2026年4月・9月）",
       "icon": "📱",
       "flow": [],
       "verified": "2026-11-15原資料（2026-12-05再整理）",
@@ -4989,18 +5040,19 @@
       "source2": "https://tabelog.com/niigata/A1501/A150101/15024562/dtlrvwlst/B535433753/",
       "notes": [
         "原文（調査記録より）：【06 越後長岡小嶋屋 新潟駅前店】〔新規〕\n住所：新潟県新潟市中央区弁天1-1-15 CREA弁天1階\n注文：2026年4月・9月利用者は備え付けタブレット端末による注文。11月の口コミには「モバイルで注文」とあるが、客の個人端末を使ったか不明。\n決済：9月利用者は入口レジで現金・PayPay・カード利用可と報告。公式案内でも各種電子マネー可。\n判定：備え付けタブレット注文／現金・キャッシュレス対応。スマホ必須ではない（スマホ注文自体は未確定）。\n資料： \n資料： \n資料： \n資料： ",
-        "本記録は外部ウェブ/利用者記録。直接電話・現地での現況確認は未実施。"
+        "本記録は外部ウェブ/利用者記録。直接電話・現地での現況確認は未実施。",
+        "【2026-12-05再照合】2026年4月・9月の訪問者が備付タブレットで注文。公式店ページと食べログにカード・電子マネー・QR決済の案内。LINE登録の要否は店内注文では未確認。"
       ],
-      "orderClass": "smartphone",
-      "orderClassLabel": "📱 QR・スマホ注文",
-      "smartphoneNeed": "optional-unknown",
-      "smartphoneNeedLabel": "🔵 スマホ注文の記録・代替未確定",
-      "alternativeCode": "unknown",
-      "alternativeLabel": "？ 代替未確認",
+      "orderClass": "tablet",
+      "orderClassLabel": "🖥️ 店内備え付けタブレット",
+      "smartphoneNeed": "not-needed",
+      "smartphoneNeedLabel": "🟢 個人スマホは不要の利用実例",
+      "alternativeCode": "yes",
+      "alternativeLabel": "✅ 店側備え付けタブレットで注文可能",
       "registrationCode": "unknown",
       "registrationLabel": "LINE友達登録要否未確認",
       "paymentCode": "cashless",
-      "paymentLabel": "💳 キャッシュレス利用/掲載記録",
+      "paymentLabel": "💳 カード・電子マネー・QR決済対応掲載",
       "walletOnly": "unknown",
       "phoneOnly": "unknown",
       "lineAvoid": "unknown",
@@ -5008,11 +5060,21 @@
       "confidenceCode": "research",
       "confidenceLabel": "△ 過去調査資料",
       "researchOnly": false,
-      "researchStatus": "原資料記録・現況確認未了",
+      "researchStatus": "自スマホ必須ではない／店側タブレット利用の複数実例",
       "source_rounds": [
         "第6弾"
       ],
-      "sourceArchive": "第6弾"
+      "sourceArchive": "第6弾",
+      "verification_history": [
+        {
+          "checked": "2026-12-05",
+          "summary": "2026年4月・9月の訪問者が備付タブレットで注文。公式店ページと食べログにカード・電子マネー・QR決済の案内。LINE登録の要否は店内注文では未確認。",
+          "sources": [
+            "https://tabelog.com/niigata/A1501/A150101/15024562/dtlrvwlst/B525740767/",
+            "https://tabelog.com/niigata/A1501/A150101/15024562/dtlrvwlst/B535433753/"
+          ]
+        }
+      ]
     },
     {
       "id": "NII-REC-20261205-078",
@@ -5763,9 +5825,9 @@
       "name": "フレッシュネスバーガー ビルボードプレイス店",
       "pref": "新潟県",
       "city": "新潟市",
-      "address": "新潟市中央区八千代2-5-7 万代シティBP2・1F",
+      "address": "新潟県新潟市中央区八千代2-5-7 万代シティBP2 1F",
       "orderType": "smartphone",
-      "orderLabel": "スマホ/QR注文（資料記録）",
+      "orderLabel": "公式にモバイル席注文・モバイルオーダー対応、店頭レジ注文の同店直接実績は未確認",
       "icon": "📱",
       "flow": [],
       "verified": "2026-11-15原資料（2026-12-05再整理）",
@@ -5775,14 +5837,15 @@
       "source2": "https://fn.linkto-cloud.jp/fbmobile-to/shopList",
       "notes": [
         "原文（調査記録より）：[6] フレッシュネスバーガー ビルボードプレイス店（新潟市中央区八千代2-5-7 万代シティBP2・1F）【新規追加】\nチェーンの公式店舗ページで「モバイル席注文」「モバイルオーダー」の両方を確認。公式持ち帰り注文の店舗一覧にも掲載。\n館内案内にはレジ業務の求人表記があるが、当該店舗で口頭レジ注文が常時可能という店別の直接訪問実績は今回未取得。チェーン一般ではレジ注文の案内あり。\n2026-10-23にチェーンのモバイルオーダー一時停止、2026-10-27・11-02に再開のお知らせ。運用履歴として記録。\nモバイル注文でのLINEログイン・友だち追加は店別未確認。LINE必須と決めつけない。\n",
-        "本記録は外部ウェブ/利用者記録。直接電話・現地での現況確認は未実施。"
+        "本記録は外部ウェブ/利用者記録。直接電話・現地での現況確認は未実施。",
+        "【2026-12-05再照合】店舗公式はモバイル席注文・モバイルオーダーを列記。チェーン一般の通常レジ方式をこの店舗の確証として転用しない。LINE友達登録も必須とは断定しない。"
       ],
       "orderClass": "smartphone",
-      "orderClassLabel": "📱 QR・スマホ注文",
+      "orderClassLabel": "📱 モバイル席注文対応",
       "smartphoneNeed": "optional-unknown",
-      "smartphoneNeedLabel": "🔵 スマホ注文の記録・代替未確定",
+      "smartphoneNeedLabel": "🔵 個別店舗の店頭注文継続は要確認",
       "alternativeCode": "unknown",
-      "alternativeLabel": "？ 代替未確認",
+      "alternativeLabel": "？ チェーン一般はレジ注文あり／同店での常時実施は未確認",
       "registrationCode": "unknown",
       "registrationLabel": "LINE友達登録要否未確認",
       "paymentCode": "unknown",
@@ -5794,11 +5857,21 @@
       "confidenceCode": "research",
       "confidenceLabel": "△ 過去調査資料",
       "researchOnly": false,
-      "researchStatus": "原資料記録・現況確認未了",
+      "researchStatus": "2026年12月閲覧の店舗公式にモバイル席注文／持ち帰り注文掲載",
       "source_rounds": [
         "第8弾"
       ],
-      "sourceArchive": "第8弾"
+      "sourceArchive": "第8弾",
+      "verification_history": [
+        {
+          "checked": "2026-12-05",
+          "summary": "店舗公式はモバイル席注文・モバイルオーダーを列記。チェーン一般の通常レジ方式をこの店舗の確証として転用しない。LINE友達登録も必須とは断定しない。",
+          "sources": [
+            "https://search.freshnessburger.co.jp/detail/3023161/",
+            "https://www.freshnessburger.co.jp/qa"
+          ]
+        }
+      ]
     },
     {
       "id": "NII-REC-20261205-099",
@@ -6232,6 +6305,170 @@
       "researchStatus": "2026年再調査・未確認事項あり",
       "source_rounds": [
         "2026-12-05再調査"
+      ]
+    },
+    {
+      "id": "NII-ROUND-20261205-B-001",
+      "chain": "個店・チェーン",
+      "name": "名物 万代そば",
+      "pref": "新潟県",
+      "city": "新潟市",
+      "address": "新潟県新潟市中央区万代1-6-1 バスセンタービル 1F",
+      "orderType": "ticket",
+      "orderClass": "ticket",
+      "orderLabel": "現金専用券売機で食券を購入",
+      "orderClassLabel": "🎫 券売機・食券",
+      "icon": "🎫",
+      "flow": [],
+      "verified": "2026-12-05",
+      "sourceKind": "2026年公開情報・訪問口コミ",
+      "sourceLabel": "新潟県追加調査 2026-12-05",
+      "source": "https://tabelog.com/niigata/A1501/A150101/15002517/dtlrvwlst/B535126138/",
+      "source2": "https://shinpinoshi.com/travel/niigata/bandai-soba/",
+      "notes": [
+        "バスセンターのカレーで知られる立ち食い店舗。2026年の訪問記録で現金専用券売機の利用。店舗名は旧名・浦浜農園そばコーナーから変更された既存店であり、旧名は新規店として登録しない。"
+      ],
+      "smartphoneNeed": "not-needed",
+      "smartphoneNeedLabel": "🟢 スマホ不要・券売機",
+      "alternativeCode": "yes",
+      "alternativeLabel": "✅ 券売機で注文",
+      "registrationCode": "unknown",
+      "registrationLabel": "LINE友達登録未確認",
+      "paymentCode": "cash-only",
+      "paymentLabel": "💴 現金のみ（2026年訪問記事）",
+      "walletOnly": "unknown",
+      "phoneOnly": "unknown",
+      "lineAvoid": "unknown",
+      "locopi": false,
+      "confidenceCode": "research",
+      "confidenceLabel": "△ 公開情報記録・現況要確認",
+      "researchOnly": false,
+      "researchStatus": "2026年追加調査・一部未確認",
+      "source_rounds": [
+        "2026-12-05-B"
+      ]
+    },
+    {
+      "id": "NII-ROUND-20261205-B-002",
+      "chain": "個店・チェーン",
+      "name": "サイゼリヤ イオンスタイル新潟黒埼店",
+      "pref": "新潟県",
+      "city": "新潟市",
+      "address": "新潟県新潟市西区山田（詳細番地要確認）",
+      "orderType": "smartphone",
+      "orderClass": "smartphone",
+      "orderLabel": "QRセルフオーダー中心／口頭注文可能との利用者記録",
+      "orderClassLabel": "📱 QR注文と口頭対応の報告",
+      "icon": "📱",
+      "flow": [],
+      "verified": "2026-12-05",
+      "sourceKind": "2026年公開情報・訪問口コミ",
+      "sourceLabel": "新潟県追加調査 2026-12-05",
+      "source": "https://map.yahoo.co.jp/v3/place/iUOdi64eLu6/review/mLMVi0YQQPOW95wOBtrHkw",
+      "source2": "",
+      "notes": [
+        "2026年2月頃のYahoo!マップ投稿でQRスマホ注文が基本だが口頭も可能『のようだ』と報告。実際に投稿者が口頭注文したかは不明。LINE条件未確認。"
+      ],
+      "smartphoneNeed": "fallback",
+      "smartphoneNeedLabel": "🟢 口頭対応を示す口コミ（常時未保証）",
+      "alternativeCode": "yes",
+      "alternativeLabel": "△ 口頭注文もOKのようだとの利用者報告",
+      "registrationCode": "unknown",
+      "registrationLabel": "LINE友達登録未確認",
+      "paymentCode": "unknown",
+      "paymentLabel": "？ 店舗固有の決済経路未確認",
+      "walletOnly": "unknown",
+      "phoneOnly": "unknown",
+      "lineAvoid": "unknown",
+      "locopi": false,
+      "confidenceCode": "research",
+      "confidenceLabel": "△ 公開情報記録・現況要確認",
+      "researchOnly": false,
+      "researchStatus": "2026年追加調査・一部未確認",
+      "source_rounds": [
+        "2026-12-05-B"
+      ]
+    },
+    {
+      "id": "NII-ROUND-20261205-B-003",
+      "chain": "個店・チェーン",
+      "name": "製麺屋食堂 総本店",
+      "pref": "新潟県",
+      "city": "新発田市",
+      "address": "新潟県新発田市（番地未確認）",
+      "orderType": "smartphone",
+      "orderClass": "smartphone",
+      "orderLabel": "卓上QRを自分のスマホで読み取り注文",
+      "orderClassLabel": "📱 QRスマホ注文",
+      "icon": "📱",
+      "flow": [],
+      "verified": "2026-12-05",
+      "sourceKind": "2026年公開情報・訪問口コミ",
+      "sourceLabel": "新潟県追加調査 2026-12-05",
+      "source": "https://tabelog.com/niigata/A1505/A150502/15023091/dtlrvwlst/",
+      "source2": "",
+      "notes": [
+        "2026年10月の訪問口コミに自分のスマホでQR注文した記録。系列の長岡店では口頭注文実績があるが、総本店にも同じ運用があるとは断定しない。"
+      ],
+      "smartphoneNeed": "optional-unknown",
+      "smartphoneNeedLabel": "🔵 QRスマホ注文の実例／口頭代替は未確認",
+      "alternativeCode": "unknown",
+      "alternativeLabel": "？ スマホなしの注文は未確認",
+      "registrationCode": "unknown",
+      "registrationLabel": "LINE友達登録未確認",
+      "paymentCode": "unknown",
+      "paymentLabel": "？ 注文と店頭決済の詳細未確認",
+      "walletOnly": "unknown",
+      "phoneOnly": "unknown",
+      "lineAvoid": "unknown",
+      "locopi": false,
+      "confidenceCode": "research",
+      "confidenceLabel": "△ 公開情報記録・現況要確認",
+      "researchOnly": false,
+      "researchStatus": "2026年追加調査・一部未確認",
+      "source_rounds": [
+        "2026-12-05-B"
+      ]
+    },
+    {
+      "id": "NII-ROUND-20261205-B-004",
+      "chain": "個店・チェーン",
+      "name": "小嶋屋総本店 燕三条店",
+      "pref": "新潟県",
+      "city": "燕市",
+      "address": "新潟県燕市井土巻3-139",
+      "orderType": "oral",
+      "orderClass": "oral",
+      "orderLabel": "店員に口頭注文・後払いの2026年8月実例",
+      "orderClassLabel": "🗣️ 店員へ口頭注文",
+      "icon": "🗣️",
+      "flow": [],
+      "verified": "2026-12-05",
+      "sourceKind": "2026年公開情報・訪問口コミ",
+      "sourceLabel": "新潟県追加調査 2026-12-05",
+      "source": "https://tabelog.com/niigata/A1501/A150102/15023476/dtlrvwlst/B534485431/",
+      "source2": "",
+      "notes": [
+        "2026年8月訪問で口頭注文・後払いと記録。燕市井土巻3-65から3-139へ移転との掲載。旧所在地を別店舗と扱わない。"
+      ],
+      "smartphoneNeed": "not-needed",
+      "smartphoneNeedLabel": "🟢 スマホなしで口頭注文の実例",
+      "alternativeCode": "yes",
+      "alternativeLabel": "✅ 口頭注文の実例あり",
+      "registrationCode": "unknown",
+      "registrationLabel": "LINE友達登録未確認",
+      "paymentCode": "cashless",
+      "paymentLabel": "💳 現金・カード・電子マネー・QR決済利用の来店記録",
+      "walletOnly": "unknown",
+      "phoneOnly": "unknown",
+      "lineAvoid": "unknown",
+      "locopi": false,
+      "confidenceCode": "research",
+      "confidenceLabel": "△ 公開情報記録・現況要確認",
+      "researchOnly": false,
+      "researchStatus": "2026年追加調査・一部未確認",
+      "source_rounds": [
+        "2026-12-05-B"
       ]
     }
   ]
