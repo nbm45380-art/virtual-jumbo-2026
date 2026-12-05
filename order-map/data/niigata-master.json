@@ -58,6 +58,13 @@
       ],
       "method": "店名末尾に付いた所在地・補足を除去し同一名を照合、原文の証拠はnotesに保持。同一名異住所は再点検対象。",
       "note": "施設内のちぐら館店頭軽食は同一施設の別会計経路として統合。市町村名を原資料から補記。"
+    },
+    "latest_audit": {
+      "date": "2026-12-05",
+      "modified_records": 7,
+      "new_records": 0,
+      "scope": "決済誤判定・QR代替・新店営業・店内/持ち帰り分離の重点照合",
+      "note": "過去資料の原文は削除せずnotesとverification_historyに追記。"
     }
   },
   "counts": {
@@ -88,7 +95,8 @@
         "決済：券売機では現金のみ。店員に直接注文するとSuicaを使える、という2026年の具体的実例あり。",
         "確度：券売機・Suicaの経路別差異は2026年の利用者複数記録と電子マネー対応の掲載欄で補強。",
         "未確認：直接注文の恒常的な可否、他の交通系IC・カード・QR決済。",
-        "【第7弾照合】(10) 長岡やなぎ庵〔既存補強〕\n住所：長岡市城内町1-611-1 CoCoLo長岡\n実例：2026年8月、券売機は現金だけ。カウンターに直接注文すればSuicaが利用できる。\n判定：券売機現金／対人Suica。現金必須から除外。\n資料：\n資料："
+        "【第7弾照合】(10) 長岡やなぎ庵〔既存補強〕\n住所：長岡市城内町1-611-1 CoCoLo長岡\n実例：2026年8月、券売機は現金だけ。カウンターに直接注文すればSuicaが利用できる。\n判定：券売機現金／対人Suica。現金必須から除外。\n資料：\n資料：",
+        "【2026-12-05追加照合】長岡駅CoCoLoの長岡やなぎ庵。新潟駅の別店『そば・うどん やなぎ庵』とは混同しない。"
       ],
       "orderClass": "ticket",
       "orderClassLabel": "🎫 券売機",
@@ -99,7 +107,7 @@
       "registrationCode": "na",
       "registrationLabel": "LINE登録不要（通常注文に関する記録）",
       "paymentCode": "route-split",
-      "paymentLabel": "⚠️ 会計経路ごとに支払いが異なる",
+      "paymentLabel": "⚠️ 券売機は現金専用／直接注文はSuica利用実例",
       "confidenceCode": "probable",
       "confidenceLabel": "○ 公開資料あり",
       "walletOnly": "unknown",
@@ -110,6 +118,17 @@
       "source2": "https://tabelog.com/niigata/A1502/A150201/15012045/dtlrvwlst/COND-0/smp1/",
       "source_rounds": [
         "第7弾"
+      ],
+      "researchStatus": "券売機現金・対人Suicaの経路別差異確認（2026年5月・8月来店）",
+      "verification_history": [
+        {
+          "checked": "2026-12-05",
+          "summary": "長岡駅CoCoLoの長岡やなぎ庵。新潟駅の別店『そば・うどん やなぎ庵』とは混同しない。",
+          "sources": [
+            "https://tabelog.com/niigata/A1502/A150201/15012045/",
+            "https://map.yahoo.co.jp/v3/place/MJbnxJ07pCo/review"
+          ]
+        }
       ]
     },
     {
@@ -1881,7 +1900,7 @@
       "name": "麺匠 一雫",
       "pref": "新潟県",
       "city": "長岡市",
-      "address": "",
+      "address": "新潟県長岡市平島3-235",
       "orderType": "ticket",
       "orderLabel": "券売機（資料記録）",
       "icon": "🎫",
@@ -1893,7 +1912,8 @@
       "source2": "",
       "notes": [
         "原文（調査記録より）：06｜麺匠 一雫｜長岡市平島3-235\n　2026年5月22日開業。2026年利用口コミに食券・現金のみと明記。店舗欄でもカード・電子マネー・QR決済不可。\n　区分：券売機＋現金のみ\n　出典：",
-        "本記録は外部ウェブ/利用者記録。直接電話・現地での現況確認は未実施。"
+        "本記録は外部ウェブ/利用者記録。直接電話・現地での現況確認は未実施。",
+        "【2026-12-05追加照合】2026年5月と10月の券売機利用記録あり。2026年の訪問資料は現金のみ、店舗情報も一般的キャッシュレス不可。過去の自動分類が『矛盾』としたのは『カード不可』文字列の誤検知。"
       ],
       "orderClass": "ticket",
       "orderClassLabel": "🎫 券売機",
@@ -1903,8 +1923,8 @@
       "alternativeLabel": "✅ 券売機注文の実績",
       "registrationCode": "unknown",
       "registrationLabel": "LINE友達登録要否未確認",
-      "paymentCode": "unknown",
-      "paymentLabel": "⚠️ 決済経路差・矛盾の可能性",
+      "paymentCode": "cash-only",
+      "paymentLabel": "💴 現金のみ（2026年資料・店舗掲載、券売機）",
       "walletOnly": "unknown",
       "phoneOnly": "unknown",
       "lineAvoid": "unknown",
@@ -1912,11 +1932,20 @@
       "confidenceCode": "research",
       "confidenceLabel": "△ 過去調査資料",
       "researchOnly": false,
-      "researchStatus": "原資料記録・現況確認未了",
+      "researchStatus": "2026年10月券売機利用記録あり／決済は資料時点の現金のみ",
       "source_rounds": [
         "第1弾相当・追加調査"
       ],
-      "sourceArchive": "第1弾相当・追加調査"
+      "sourceArchive": "第1弾相当・追加調査",
+      "verification_history": [
+        {
+          "checked": "2026-12-05",
+          "summary": "2026年5月と10月の券売機利用記録あり。2026年の訪問資料は現金のみ、店舗情報も一般的キャッシュレス不可。過去の自動分類が『矛盾』としたのは『カード不可』文字列の誤検知。",
+          "sources": [
+            "https://tabelog.com/niigata/A1502/A150201/15025544/"
+          ]
+        }
+      ]
     },
     {
       "id": "NII-REC-20261205-007",
@@ -3909,28 +3938,29 @@
       "name": "大志麻",
       "pref": "新潟県",
       "city": "柏崎市",
-      "address": "柏崎市",
+      "address": "新潟県柏崎市（正確な住所は原資料で未照合）",
       "orderType": "smartphone",
-      "orderLabel": "スマホ/QR注文（資料記録）",
+      "orderLabel": "卓上QRスマホ注文／呼出ボタンで店員に口頭注文可能（公式）",
       "icon": "📱",
       "flow": [],
       "verified": "2026-11-15原資料（2026-12-05再整理）",
       "sourceKind": "過去調査ログ",
       "sourceLabel": "第4弾",
       "source": "https://oshima-kashiwazaki.com/news/mobile-oreder-start/",
-      "source2": "",
+      "source2": "https://oshima-kashiwazaki.com/news/mobile-oreder-start/",
       "notes": [
         "原文（調査記録より）：03. 大志麻（柏崎市）\n　店公式 2025年4月：QR注文の導入、アプリ不要、会員登録不要、店内注文用Wi-Fi、スタッフ呼出で注文可能と明記。\n　分類：スマホQR＋店員への注文併用／アプリ・会員登録不要。\n　未確認：LINE認証の有無、決済方法の細部。\n　出典 ",
-        "本記録は外部ウェブ/利用者記録。直接電話・現地での現況確認は未実施。"
+        "本記録は外部ウェブ/利用者記録。直接電話・現地での現況確認は未実施。",
+        "【2026-12-05追加照合】店舗公式2025年4月案内と関連ブログで、モバイル注文開始後もスタッフへの口頭注文可能と明記。アプリ・会員登録なしのQR経路あり。"
       ],
       "orderClass": "smartphone",
-      "orderClassLabel": "📱 QR・スマホ注文",
-      "smartphoneNeed": "optional-unknown",
-      "smartphoneNeedLabel": "🔵 スマホ注文の記録・代替未確定",
-      "alternativeCode": "unknown",
-      "alternativeLabel": "？ 代替未確認",
-      "registrationCode": "unknown",
-      "registrationLabel": "LINE友達登録要否未確認",
+      "orderClassLabel": "📱 QRスマホ注文と口頭注文が併用",
+      "smartphoneNeed": "not-needed",
+      "smartphoneNeedLabel": "🟢 スマホなしの注文を店舗公式が明記",
+      "alternativeCode": "yes",
+      "alternativeLabel": "✅ 店員呼出ボタン→口頭注文（公式案内）",
+      "registrationCode": "not-required",
+      "registrationLabel": "アプリ・会員登録不要のQR注文（LINE認証詳細は未確認）",
       "paymentCode": "unknown",
       "paymentLabel": "？ 決済未確認",
       "walletOnly": "unknown",
@@ -3940,11 +3970,21 @@
       "confidenceCode": "research",
       "confidenceLabel": "△ 過去調査資料",
       "researchOnly": false,
-      "researchStatus": "原資料記録・現況確認未了",
+      "researchStatus": "店舗公式に口頭代替を明記（2025-04案内、2026-12再確認）",
       "source_rounds": [
         "第4弾"
       ],
-      "sourceArchive": "第4弾"
+      "sourceArchive": "第4弾",
+      "verification_history": [
+        {
+          "checked": "2026-12-05",
+          "summary": "店舗公式2025年4月案内と関連ブログで、モバイル注文開始後もスタッフへの口頭注文可能と明記。アプリ・会員登録なしのQR経路あり。",
+          "sources": [
+            "https://oshima-kashiwazaki.com/blog/oshima-mobile-order/",
+            "https://oshima-kashiwazaki.com/news/mobile-oreder-start/"
+          ]
+        }
+      ]
     },
     {
       "id": "NII-REC-20261205-054",
@@ -4081,7 +4121,7 @@
       "name": "珈琲かどや",
       "pref": "新潟県",
       "city": "新潟市",
-      "address": "新潟市中央区紫竹山2-1-20",
+      "address": "新潟県新潟市中央区紫竹山2-1-20",
       "orderType": "unknown",
       "orderLabel": "注文方法未確認",
       "icon": "❔",
@@ -4093,7 +4133,8 @@
       "source2": "",
       "notes": [
         "原文（調査記録より）：07. 珈琲かどや（新潟市中央区紫竹山2-1-20）\n　店舗公式サイトで『お会計は現金のみ』。注文方法は未確認。\n　分類：現金必須（公式）／注文方法保留。\n　出典 ",
-        "本記録は外部ウェブ/利用者記録。直接電話・現地での現況確認は未実施。"
+        "本記録は外部ウェブ/利用者記録。直接電話・現地での現況確認は未実施。",
+        "【2026-12-05追加照合】店舗公式サイトにお会計は現金のみとの明記。モバイル注文の有無は推測しない。"
       ],
       "orderClass": "unknown",
       "orderClassLabel": "？ 注文方法未確認",
@@ -4104,7 +4145,7 @@
       "registrationCode": "unknown",
       "registrationLabel": "LINE友達登録要否未確認",
       "paymentCode": "cash-only",
-      "paymentLabel": "💴 現金のみ記録（時点要確認）",
+      "paymentLabel": "💴 現金のみ（店舗公式、2026-12再確認）",
       "walletOnly": "unknown",
       "phoneOnly": "unknown",
       "lineAvoid": "unknown",
@@ -4112,11 +4153,20 @@
       "confidenceCode": "research",
       "confidenceLabel": "△ 過去調査資料",
       "researchOnly": false,
-      "researchStatus": "原資料記録・現況確認未了",
+      "researchStatus": "現金のみ公式明示／店内注文手段は未確認",
       "source_rounds": [
         "第4弾"
       ],
-      "sourceArchive": "第4弾"
+      "sourceArchive": "第4弾",
+      "verification_history": [
+        {
+          "checked": "2026-12-05",
+          "summary": "店舗公式サイトにお会計は現金のみとの明記。モバイル注文の有無は推測しない。",
+          "sources": [
+            "https://coffee-kadoya.amebaownd.com/"
+          ]
+        }
+      ]
     },
     {
       "id": "NII-REC-20261205-058",
@@ -4428,33 +4478,34 @@
       "name": "焼肉 赤ちょうちん",
       "pref": "新潟県",
       "city": "佐渡市",
-      "address": "佐渡市河原田諏訪町208-82",
+      "address": "新潟県佐渡市河原田諏訪町208-82",
       "orderType": "smartphone",
-      "orderLabel": "スマホ/QR注文（資料記録）",
+      "orderLabel": "卓上QRから自分のスマホで料理注文（2026年5月訪問）",
       "icon": "📱",
       "flow": [],
       "verified": "2026-11-15原資料（2026-12-05再整理）",
       "sourceKind": "過去調査ログ",
       "sourceLabel": "第4弾",
-      "source": "",
+      "source": "https://tabelog.com/niigata/A1501/A150103/15011714/dtlrvwlst/",
       "source2": "https://tabelog.com/niigata/A1501/A150103/15011714/dtlrvwlst/",
       "notes": [
         "原文（調査記録より）：16. 佐渡・焼肉 赤ちょうちん\n　2026年訪問：QR注文と困ったときの呼び鈴を確認。\n　分類：QR注文＋呼び鈴／口頭代替未確認。",
         "本記録は外部ウェブ/利用者記録。直接電話・現地での現況確認は未実施。",
         "【第7弾照合】(6) 焼肉 赤ちょうちん\n住所：佐渡市河原田諏訪町208-82\n実例：2026年5月、卓上QRからスマホ注文。操作不明時に店員を呼ぶベルがある。\nLINE：注文画面のシステム名・LINE友だち登録なしでの完了・LINEログインの要否はいずれも未確認。\n口頭注文：ベルで呼ぶことは可能、全品口頭で注文できるか不明。\n注意：食べログカード・QR可、佐渡観光案内カード不可と相違あり。\n資料：\n資料：",
         "原文（調査記録より）：[2] 焼肉 赤ちょうちん（佐渡市河原田諏訪町208-82）【既存保留維持】\n2026-05のレビューでQRスマホ注文、操作に迷った場合に店員呼出ベルを使えるとの記録。\n呼出ベルがある事実だけで口頭注文可能とは判定できない。LINE友だち追加の必要性も資料にない。\n決済について食べログはカード・QR決済可、佐渡観光協会はカード不可。矛盾を保留。\n",
-        "本記録は外部ウェブ/利用者記録。直接電話・現地での現況確認は未実施。"
+        "本記録は外部ウェブ/利用者記録。直接電話・現地での現況確認は未実施。",
+        "【2026-12-05追加照合】2026年5月来店口コミがスマホQR注文を記載。食べログはカード・QR決済可、佐渡観光協会はカード不可。呼出ベルは代替注文の確証ではない。"
       ],
       "orderClass": "smartphone",
-      "orderClassLabel": "📱 QR・スマホ注文",
+      "orderClassLabel": "📱 スマホQR注文",
       "smartphoneNeed": "optional-unknown",
-      "smartphoneNeedLabel": "🔵 スマホ注文の記録・代替未確定",
+      "smartphoneNeedLabel": "🔵 QR注文実例／口頭代替未確認",
       "alternativeCode": "unknown",
-      "alternativeLabel": "？ 代替未確認",
+      "alternativeLabel": "？ 呼び鈴あり／料理の口頭注文は未確認",
       "registrationCode": "unknown",
       "registrationLabel": "LINE友達登録要否未確認",
-      "paymentCode": "unknown",
-      "paymentLabel": "？ 決済未確認",
+      "paymentCode": "conflict",
+      "paymentLabel": "⚠️ カード可の店舗掲載と観光協会カード不可が矛盾",
       "walletOnly": "unknown",
       "phoneOnly": "unknown",
       "lineAvoid": "unknown",
@@ -4462,13 +4513,23 @@
       "confidenceCode": "research",
       "confidenceLabel": "△ 過去調査資料",
       "researchOnly": false,
-      "researchStatus": "原資料記録・現況確認未了",
+      "researchStatus": "重点保留：カード決済の掲載矛盾／QR注文の口頭代替／LINE条件",
       "source_rounds": [
         "第4弾",
         "第7弾",
         "第8弾"
       ],
-      "sourceArchive": "第4弾"
+      "sourceArchive": "第4弾",
+      "verification_history": [
+        {
+          "checked": "2026-12-05",
+          "summary": "2026年5月来店口コミがスマホQR注文を記載。食べログはカード・QR決済可、佐渡観光協会はカード不可。呼出ベルは代替注文の確証ではない。",
+          "sources": [
+            "https://tabelog.com/niigata/A1501/A150103/15011714/dtlrvwlst/",
+            "https://www.visitsado.com/spot/detail0612/"
+          ]
+        }
+      ]
     },
     {
       "id": "NII-REC-20261205-067",
@@ -4521,33 +4582,34 @@
       "name": "キッチン よろこんで 原黒店",
       "pref": "新潟県",
       "city": "佐渡市",
-      "address": "佐渡市原黒109",
+      "address": "新潟県佐渡市原黒109",
       "orderType": "smartphone",
-      "orderLabel": "スマホ/QR注文（資料記録）",
+      "orderLabel": "店内卓上QRスマホ注文（2026年9月・10月・11月の実例）",
       "icon": "📱",
       "flow": [],
       "verified": "2026-11-15原資料（2026-12-05再整理）",
       "sourceKind": "過去調査ログ",
       "sourceLabel": "第4弾",
-      "source": "",
+      "source": "https://niigatalife.hatenablog.jp/entry/2026/11/09/120000",
       "source2": "https://tabelog.com/niigata/A1501/A150103/15020064/dtlrvwlst/",
       "notes": [
         "原文（調査記録より）：18. 佐渡・キッチン よろこんで 原黒店\n　2026年9月と10月の利用者がQR注文を記録。\n　分類：QR注文の複数回実績／代替注文・LINE登録未確認。",
         "本記録は外部ウェブ/利用者記録。直接電話・現地での現況確認は未実施。",
         "【第7弾照合】(8) キッチン よろこんで 原黒店\n住所：佐渡市原黒109\n実例：2026年9～10月、QRスマホ注文を複数の訪問者が確認。\nLINE：登録必須・不要いずれも不明。\n別ルート：店舗公式で持ち帰り・配達は電話注文を受け付ける。ただし店内QR注文の代替ではない。\n資料：\n資料：\n横断参考：LINEヤフー『LINEで注文（ミニアプリ）』2026年6月23日更新マニュアルは、LINEアプリ以外にウェブブラウザー注文も可能と説明。ウェブブラウザーから友だち追加機能は利用できない。ただし3店舗が同じ製品を使うとは確認されておらず、推定で「LINE不要」と登録してはいけない。\n資料：\n[3] 長岡・県央および新潟市の券売機別会計",
         "原文（調査記録より）：[1] キッチン よろこんで 原黒店（佐渡市原黒109）【既存補強】\n2026-11-09公開の新しい訪問記事に卓上QRをスマホで読み取る店内注文の実例。従来の9〜10月報告を補強。\nLINE友だち登録が必須か、登録せず注文を完結できるか、店内で口頭注文できるかは未確認。\n公式サイトでは持ち帰り・配達に電話注文あり。ただし、店内注文の代替根拠にはならない。\n決済：店舗基本情報ではカード・電子マネー・QR決済可。店内で使える詳細は随時更新に注意。\n",
-        "本記録は外部ウェブ/利用者記録。直接電話・現地での現況確認は未実施。"
+        "本記録は外部ウェブ/利用者記録。直接電話・現地での現況確認は未実施。",
+        "【2026-12-05追加照合】2026年9～11月に店内QR注文の複数訪問実例。店舗公式に電話注文があるのは持ち帰り・配達について。店内全品口頭対応の根拠にはならない。"
       ],
       "orderClass": "smartphone",
-      "orderClassLabel": "📱 QR・スマホ注文",
+      "orderClassLabel": "📱 スマホQR注文",
       "smartphoneNeed": "optional-unknown",
-      "smartphoneNeedLabel": "🔵 スマホ注文の記録・代替未確定",
+      "smartphoneNeedLabel": "🔵 スマホ注文／代替未確認",
       "alternativeCode": "unknown",
-      "alternativeLabel": "？ 代替未確認",
+      "alternativeLabel": "？ 店内口頭代替未確認（持ち帰り電話注文は別）",
       "registrationCode": "unknown",
       "registrationLabel": "LINE友達登録要否未確認",
-      "paymentCode": "unknown",
-      "paymentLabel": "？ 決済未確認",
+      "paymentCode": "cashless",
+      "paymentLabel": "💳 カード・電子マネー・QR決済対応掲載",
       "walletOnly": "unknown",
       "phoneOnly": "unknown",
       "lineAvoid": "unknown",
@@ -4555,13 +4617,23 @@
       "confidenceCode": "research",
       "confidenceLabel": "△ 過去調査資料",
       "researchOnly": false,
-      "researchStatus": "原資料記録・現況確認未了",
+      "researchStatus": "2026年11月来店記事までQR注文確認／店内代替とLINE友達登録未確認",
       "source_rounds": [
         "第4弾",
         "第7弾",
         "第8弾"
       ],
-      "sourceArchive": "第4弾"
+      "sourceArchive": "第4弾",
+      "verification_history": [
+        {
+          "checked": "2026-12-05",
+          "summary": "2026年9～11月に店内QR注文の複数訪問実例。店舗公式に電話注文があるのは持ち帰り・配達について。店内全品口頭対応の根拠にはならない。",
+          "sources": [
+            "https://niigatalife.hatenablog.jp/entry/2026/11/09/120000",
+            "https://www.s-taira.jp/yorokonde/"
+          ]
+        }
+      ]
     },
     {
       "id": "NII-REC-20261205-069",
@@ -5777,7 +5849,7 @@
       "name": "中国料理 新東華楼 空港通り店",
       "pref": "新潟県",
       "city": "新潟市",
-      "address": "新潟県新潟市東区河渡甲",
+      "address": "新潟県新潟市東区河渡甲（番地未確認）",
       "orderType": "smartphone",
       "orderLabel": "スマホで注文した客の実例（開業初日の2026-12-01）",
       "icon": "📱",
@@ -5789,10 +5861,11 @@
       "notes": [
         "2026-12-01開業の訪問記事。高齢客が注文方法に戸惑ったとの記述。スマホ注文の実例があるがスマホ必須かは未確認。",
         "原資料の支払い：会計時に伝票クリップを持参したとの記事。決済手段未確認",
-        "原資料のスマホ条件：スマホ以外の注文手段は未確認"
+        "原資料のスマホ条件：スマホ以外の注文手段は未確認",
+        "【2026-12-05追加照合】12月1日開店後の来店記事にスマホ注文利用の記述あり。高齢者が操作に戸惑う状況の報告はあるがスマホ必須・LINE登録必須とは断定しない。"
       ],
       "orderClass": "smartphone",
-      "orderClassLabel": "📱 スマホ注文",
+      "orderClassLabel": "📱 スマホ注文の実例",
       "smartphoneNeed": "optional-unknown",
       "smartphoneNeedLabel": "🔵 スマホ注文・必須度未確認",
       "alternativeCode": "unknown",
@@ -5808,9 +5881,20 @@
       "confidenceCode": "research",
       "confidenceLabel": "△ 2026年再調査記録（現況要確認）",
       "researchOnly": false,
-      "researchStatus": "2026年再調査・未確認事項あり",
+      "researchStatus": "2026-12-01開店後のスマホ注文例確認・代替未確認",
       "source_rounds": [
         "2026-12-05再調査"
+      ],
+      "source2": "https://gatachira.com/local/open-close/10229875/",
+      "verification_history": [
+        {
+          "checked": "2026-12-05",
+          "summary": "12月1日開店後の来店記事にスマホ注文利用の記述あり。高齢者が操作に戸惑う状況の報告はあるがスマホ必須・LINE登録必須とは断定しない。",
+          "sources": [
+            "https://niigata-ramen-blog.com/?p=24617",
+            "https://gatachira.com/local/open-close/10229875/"
+          ]
+        }
       ]
     },
     {
