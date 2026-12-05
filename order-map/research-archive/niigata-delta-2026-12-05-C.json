@@ -1,0 +1,156 @@
+{
+  "date": "2026-12-05",
+  "prefecture": "新潟県",
+  "baseline_count": 147,
+  "added_records": [
+    {
+      "id": "NII-20261205-NEW-001",
+      "chain": "居酒屋",
+      "name": "村瀬 新潟駅前店",
+      "pref": "新潟県",
+      "city": "新潟市",
+      "address": "新潟県新潟市中央区花園1-2-2 コープシティ花園 GARESSO 3F",
+      "orderType": "smartphone",
+      "orderClass": "smartphone",
+      "orderLabel": "モバイルオーダー案内あり／2026年8月QR注文実例／9月にはQR注文準備中の実例",
+      "orderClassLabel": "📱 QR注文（時期・状況差あり）",
+      "icon": "📱",
+      "flow": [],
+      "verified": "2026-12-05",
+      "sourceKind": "店公式系・2026年利用者口コミ",
+      "sourceLabel": "公式系ページ・ホットペッパー口コミ",
+      "source": "https://tamaya-niigata.owst.jp/",
+      "source2": "https://www.hotpepper.jp/strJ003763613/report/detail_om0028032473_rn20260908A03410/",
+      "notes": [
+        "2026年8月15日来店者はQR注文できたと報告。9月7日の別の来店者はQRコード注文は準備中と言われたと報告。注文方法の時期・席・営業状態による差があり、2026年12月の通常時運用未確認。",
+        "LINE友だち登録の要否は未確認。通信品質の口コミあり、通信不能時の店員口頭対応は今回確認できず。",
+        "カード可・電子マネー不可・QR決済不可との店舗掲載。注文QRとQR決済は別。"
+      ],
+      "smartphoneNeed": "optional-unknown",
+      "smartphoneNeedLabel": "🔵 QR注文実例あり／スマホ必須かは未確認",
+      "alternativeCode": "unknown",
+      "alternativeLabel": "？ QR停止時の注文経路未確認",
+      "registrationCode": "unknown",
+      "registrationLabel": "LINE登録要否未確認",
+      "paymentCode": "cashless",
+      "paymentLabel": "💳 カード可／電子マネー・QR決済不可（店舗掲載）",
+      "walletOnly": "unknown",
+      "phoneOnly": "unknown",
+      "lineAvoid": "unknown",
+      "locopi": false,
+      "confidenceCode": "research",
+      "confidenceLabel": "⚠️ QR注文の時期差・要確認",
+      "researchOnly": false,
+      "researchStatus": "2026年8月QR利用実例・9月QR準備中の相違、口頭代替未確認",
+      "source_rounds": [
+        "2026-12-05"
+      ]
+    }
+  ],
+  "modified_records": [
+    {
+      "name": "中国料理 新東華楼 空港通り店",
+      "changed": [
+        "city",
+        "address",
+        "orderType",
+        "orderClass",
+        "orderLabel",
+        "orderClassLabel",
+        "smartphoneNeed",
+        "smartphoneNeedLabel",
+        "alternativeCode",
+        "alternativeLabel",
+        "registrationCode",
+        "registrationLabel",
+        "paymentCode",
+        "paymentLabel",
+        "researchStatus"
+      ]
+    },
+    {
+      "name": "スパゲッティーのパンチョ 新潟赤道店",
+      "changed": [
+        "city",
+        "address",
+        "orderType",
+        "orderClass",
+        "orderLabel",
+        "orderClassLabel",
+        "smartphoneNeed",
+        "smartphoneNeedLabel",
+        "alternativeCode",
+        "alternativeLabel",
+        "paymentCode",
+        "paymentLabel",
+        "registrationCode",
+        "registrationLabel",
+        "researchStatus"
+      ]
+    },
+    {
+      "name": "みんなの食堂 ちょっといっさく",
+      "changed": [
+        "city",
+        "address",
+        "orderType",
+        "orderClass",
+        "orderLabel",
+        "orderClassLabel",
+        "smartphoneNeed",
+        "smartphoneNeedLabel",
+        "alternativeCode",
+        "alternativeLabel",
+        "researchStatus"
+      ]
+    },
+    {
+      "name": "製麺屋食堂 阿賀野店",
+      "changed": [
+        "city",
+        "address",
+        "paymentCode",
+        "paymentLabel",
+        "researchStatus"
+      ]
+    },
+    {
+      "name": "製麺屋食堂 村上店",
+      "changed": [
+        "city",
+        "address",
+        "paymentCode",
+        "paymentLabel",
+        "researchStatus"
+      ]
+    },
+    {
+      "name": "道の駅あがの 食の広場",
+      "changed": [
+        "city",
+        "address",
+        "orderType",
+        "orderClass",
+        "orderLabel",
+        "orderClassLabel",
+        "paymentCode",
+        "paymentLabel",
+        "researchStatus"
+      ]
+    }
+  ],
+  "notes": [
+    "スマホ注文の存在とスマホ必須は別。",
+    "口頭注文代替には明示的利用実例を要求。",
+    "注文QRとQR決済を区別。",
+    "2026年の異なる月に異なる運用が報告された店舗は時期差を残す。"
+  ],
+  "sources": [
+    "https://niigata-ramen-blog.com/?p=24617",
+    "https://www.hotpepper.jp/strJ004744304/",
+    "https://tabelog.com/niigata/A1501/A150101/15025722/dtlrvwlst/B531883844/",
+    "https://tabelog.com/niigata/A1501/A150101/15025722/dtlrvwlst/B534299408/",
+    "https://issaku.jp/shop/shop08/index.html",
+    "https://www.hotpepper.jp/strJ003763613/report/detail_om0028032473_rn20260908A03410/"
+  ]
+}
