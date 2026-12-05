@@ -1,0 +1,33 @@
+{
+  "round": 157,
+  "date": "2026-12-05",
+  "prefecture": "新潟県",
+  "previous_total": 170,
+  "total": 172,
+  "added": [
+    "宝華食堂",
+    "寺泊こまどり"
+  ],
+  "modified": [
+    "八号線食堂",
+    "寿恵吉食堂"
+  ],
+  "skipped_duplicates": [],
+  "continued_holds": [
+    "宝華食堂：2026年決済手段の現況",
+    "寺泊こまどり：店内飲食時の注文方式と口頭対応",
+    "寿恵吉食堂：PayPay可否の掲載矛盾",
+    "八号線食堂：現金専用かの直接確認"
+  ],
+  "excluded_from_personal_restaurant_records": [
+    "角上魚類 寺泊本店：鮮魚専門店のイートイン参考事例、個人飲食店とは分離"
+  ],
+  "sources": [
+    "https://menlife.jp/shop/393",
+    "https://tabelog.com/niigata/A1501/A150102/15007429/dtlrvwlst/B539817528/",
+    "https://r.goope.jp/sr-15-154061s0327/about",
+    "https://r.goope.jp/sr-15-154061s0327/info/3686929",
+    "https://tabelog.com/niigata/A1501/A150102/15007391/dtlrvwlst/B524927284/",
+    "https://retty.me/area/PRE15/ARE498/SUB49801/100001211901/"
+  ]
+}
