@@ -61,17 +61,17 @@
     },
     "latest_audit": {
       "date": "2026-12-05",
-      "round": 164,
-      "new_records": 1,
+      "round": 165,
+      "new_records": 3,
       "modified_records": 3,
-      "scope": "長岡駅食券・口頭PayPay別会計、新潟県央券売機QR矛盾、屋号変更と食堂名分離"
+      "scope": "現金券売機と別窓口でのカード・PayPay決済"
     }
   },
   "counts": {
     "baseline": 40,
     "uploaded_document_unique": 95,
-    "new_web_research": 57,
-    "total": 192
+    "new_web_research": 60,
+    "total": 195
   },
   "records": [
     {
@@ -5589,19 +5589,20 @@
       "source2": "https://tabelog.com/niigata/A1502/A150201/15014432/",
       "notes": [
         "原文（調査記録より）：(9) ラーメン・居酒屋 いちまる〔今回の新規発見〕\n住所：長岡市台町1-8-20 林ビル1F\n実例：2026年の訪問記事。入口左に現金券売機、PayPayの場合は正面レジで店員に直接注文・決済。\n食べログもPayPay対応と掲載。\n判定：現金券売機＋対面PayPay注文/決済。現金必須から除外。\n注意：長岡市東坂之上町の『いちまる食堂』は別店舗。混同しない。\n資料：\n資料：\n資料（別店）：",
-        "本記録は外部ウェブ/利用者記録。直接電話・現地での現況確認は未実施。"
+        "本記録は外部ウェブ/利用者記録。直接電話・現地での現況確認は未実施。",
+        "【第165次】2026-08-26公開記事で、券売機は現金のみ、入口正面のレジで直接注文すればPayPay利用可。LINE公式アカウントの存在は友達登録必須を意味しない。"
       ],
       "orderClass": "ticket",
       "orderClassLabel": "🎫 券売機",
-      "smartphoneNeed": "fallback",
-      "smartphoneNeedLabel": "🟢 スマホなし経路の記録あり",
+      "smartphoneNeed": "not-needed",
+      "smartphoneNeedLabel": "🟢 スマホ不要の注文方式あり",
       "alternativeCode": "yes",
-      "alternativeLabel": "△ 口頭注文実績（全品・常時か未確認）",
+      "alternativeLabel": "✅ レジで口頭注文＋PayPay利用実例",
       "registrationCode": "unknown",
       "registrationLabel": "LINE友達登録要否未確認",
-      "paymentCode": "unknown",
-      "paymentLabel": "⚠️ 決済経路差・矛盾の可能性",
-      "walletOnly": "unknown",
+      "paymentCode": "route-split",
+      "paymentLabel": "🎫 券売機は現金のみ／レジ直接注文ならPayPay可（2026年8月実例）",
+      "walletOnly": "no",
       "phoneOnly": "unknown",
       "lineAvoid": "unknown",
       "locopi": false,
@@ -5612,7 +5613,16 @@
       "source_rounds": [
         "第7弾"
       ],
-      "sourceArchive": "第7弾"
+      "sourceArchive": "第7弾",
+      "verification_history": [
+        {
+          "checked": "2026-12-05",
+          "summary": "2026-08-26公開記事で、券売機は現金のみ、入口正面のレジで直接注文すればPayPay利用可。LINE公式アカウントの存在は友達登録必須を意味しない。",
+          "sources": [
+            "https://probeerer.blog26.fc2.com/blog-entry-2711.html"
+          ]
+        }
+      ]
     },
     {
       "id": "NII-REC-20261205-088",
@@ -5633,7 +5643,8 @@
       "notes": [
         "原文（調査記録より）：(11) 燕三条 酒麺亭 潤 CoCoLo新潟店〔新規〕\n住所：新潟市中央区花園1-1-1 CoCoLo新潟2階（店名に燕三条が付くが立地は新潟市）\n実例：2026年5～9月、券売機は現金または交通系IC。PayPayやカード等はスタッフに声をかけ別処理。\n判定：券売機現金・交通系／対人カード・PayPay等（詳細対応は店舗で要確認）。\n資料：\n資料：\n資料：",
         "本記録は外部ウェブ/利用者記録。直接電話・現地での現況確認は未実施。",
-        "【2026-12-05再確認】2026年取材記事と8月訪問記録で、券売機が現金または交通系IC、PayPay等はスタッフ対応。券売機単独の決済表示だけで現金必須判定をしない。"
+        "【2026-12-05再確認】2026年取材記事と8月訪問記録で、券売機が現金または交通系IC、PayPay等はスタッフ対応。券売機単独の決済表示だけで現金必須判定をしない。",
+        "【第165次】券売機はPayPay不可、店員への直接注文はPayPay可能という口コミ。訪問日と現況は要確認。"
       ],
       "orderClass": "ticket",
       "orderClassLabel": "🎫 券売機＋スタッフ別決済",
@@ -5663,6 +5674,13 @@
           "summary": "2026年取材記事と8月訪問記録で、券売機が現金または交通系IC、PayPay等はスタッフ対応。券売機単独の決済表示だけで現金必須判定をしない。",
           "sources": [
             "https://ameblo.jp/nii-gata-0130/entry-12957782297.html",
+            "https://tabelog.com/niigata/A1501/A150101/15023804/dtlrvwlst/B534587885/"
+          ]
+        },
+        {
+          "checked": "2026-12-05",
+          "summary": "券売機はPayPay不可、店員への直接注文はPayPay可能という口コミ。訪問日と現況は要確認。",
+          "sources": [
             "https://tabelog.com/niigata/A1501/A150101/15023804/dtlrvwlst/B534587885/"
           ]
         }
@@ -6726,7 +6744,8 @@
       "source": "https://tabelog.com/niigata/A1501/A150101/15023802/dtlrvwlst/B529662167/",
       "source2": "https://ameblo.jp/nii-gata-0130/entry-12965062537.html",
       "notes": [
-        "2026年6月の訪問者は券売機でクレジットカードを使えず、店員に申告して店内でカード会計した人を目撃したと記述。2026年記事は交通系ICを券売機で利用可能と記載。具体的カードブランド等は未確認。"
+        "2026年6月の訪問者は券売機でクレジットカードを使えず、店員に申告して店内でカード会計した人を目撃したと記述。2026年記事は交通系ICを券売機で利用可能と記載。具体的カードブランド等は未確認。",
+        "【第165次】2026年6月の口コミで券売機はカード不可、店員に申し出れば店内カード会計の観察。恒常対応は要確認。"
       ],
       "smartphoneNeed": "not-needed",
       "smartphoneNeedLabel": "🟢 券売機または対人注文の実例",
@@ -6746,6 +6765,15 @@
       "researchStatus": "経路別支払・現況一部保留",
       "source_rounds": [
         "2026-12-05-D"
+      ],
+      "verification_history": [
+        {
+          "checked": "2026-12-05",
+          "summary": "2026年6月の口コミで券売機はカード不可、店員に申し出れば店内カード会計の観察。恒常対応は要確認。",
+          "sources": [
+            "https://tabelog.com/niigata/A1501/A150101/15023802/dtlrvwlst/B529662167/"
+          ]
+        }
       ]
     },
     {
@@ -8678,6 +8706,126 @@
         "第164次"
       ],
       "researchStatus": "2026年11月口頭注文とPayPay実例あり。常時可能かは未確認"
+    },
+    {
+      "id": "niigata-r165-1",
+      "name": "ちゃーしゅうや武蔵 CoCoLo長岡駅店",
+      "chain": "個店",
+      "pref": "新潟県",
+      "city": "長岡市",
+      "address": "新潟県長岡市城内町1-611-1 CoCoLo長岡1F",
+      "orderType": "ticket",
+      "orderClass": "ticket",
+      "orderLabel": "🎫 券売機",
+      "orderClassLabel": "🎫 券売機",
+      "icon": "🎫",
+      "flow": [],
+      "verified": "2026-12-05",
+      "sourceKind": "公開利用記録",
+      "sourceLabel": "新潟第165次",
+      "source": "https://tabelog.com/niigata/A1502/A150201/15012060/dtlrvwlst/",
+      "notes": [
+        "券売機は交通系IC利用の口コミ、店員への直接注文ではカード等が使えるとの口コミ。QR可否は店舗決済欄と矛盾。"
+      ],
+      "smartphoneNeed": "not-needed",
+      "smartphoneNeedLabel": "🟢 店舗備え付け券売機あり",
+      "alternativeCode": "yes",
+      "alternativeLabel": "✅ 店員への直接注文の口コミあり",
+      "registrationCode": "unknown",
+      "registrationLabel": "LINE登録は通常注文で未確認",
+      "paymentCode": "route-split",
+      "paymentLabel": "⚠️ 券売機と対人注文の支払経路が異なる・QR決済は矛盾",
+      "confidenceCode": "probable",
+      "confidenceLabel": "○ 利用者記録",
+      "walletOnly": "no",
+      "phoneOnly": "no",
+      "lineAvoid": "unknown",
+      "locopi": false,
+      "researchOnly": false,
+      "source_rounds": [
+        "第165次"
+      ],
+      "researchStatus": "券売機は交通系IC利用の口コミ、店員への直接注文ではカード等が使えるとの口コミ。QR可否は店舗決済欄と矛盾。"
+    },
+    {
+      "id": "niigata-r165-2",
+      "name": "麺の風 祥気",
+      "chain": "個店",
+      "pref": "新潟県",
+      "city": "長岡市",
+      "address": "新潟県長岡市寺島町729",
+      "orderType": "ticket",
+      "orderClass": "ticket",
+      "orderLabel": "🎫 券売機",
+      "orderClassLabel": "🎫 券売機",
+      "icon": "🎫",
+      "flow": [],
+      "verified": "2026-12-05",
+      "sourceKind": "公開利用記録",
+      "sourceLabel": "新潟第165次",
+      "source": "https://ramen-muscle.com/79729.html/",
+      "notes": [
+        "2025年記事は現金のみの券売機。2026年9月の券売機写真あり。現金専用の最新状態と別会計は未確認。"
+      ],
+      "smartphoneNeed": "not-needed",
+      "smartphoneNeedLabel": "🟢 店舗備え付け券売機あり",
+      "alternativeCode": "yes",
+      "alternativeLabel": "✅ 券売機あり・別会計未確認",
+      "registrationCode": "unknown",
+      "registrationLabel": "LINE登録は通常注文で未確認",
+      "paymentCode": "cash-only",
+      "paymentLabel": "💴 現金専用券売機の利用記録あり／現況確認待ち",
+      "confidenceCode": "probable",
+      "confidenceLabel": "○ 利用者記録",
+      "walletOnly": "yes",
+      "phoneOnly": "no",
+      "lineAvoid": "unknown",
+      "locopi": false,
+      "researchOnly": false,
+      "source_rounds": [
+        "第165次"
+      ],
+      "researchStatus": "2025年記事は現金のみの券売機。2026年9月の券売機写真あり。現金専用の最新状態と別会計は未確認。"
+    },
+    {
+      "id": "niigata-r165-3",
+      "name": "らーめん やまと",
+      "chain": "個店",
+      "pref": "新潟県",
+      "city": "長岡市",
+      "address": "新潟県長岡市高見1-10-13",
+      "orderType": "ticket",
+      "orderClass": "ticket",
+      "orderLabel": "🎫 券売機",
+      "orderClassLabel": "🎫 券売機",
+      "icon": "🎫",
+      "flow": [],
+      "verified": "2026-12-05",
+      "sourceKind": "公開利用記録",
+      "sourceLabel": "新潟第165次",
+      "source": "https://map.yahoo.co.jp/v3/place/kSwq6qLhFBU/review",
+      "notes": [
+        "券売機・現金のみという具体的なYahoo!マップ口コミ。2026年11月の食べログ訪問記録で営業補強。別会計・使用可能券種は不明。"
+      ],
+      "smartphoneNeed": "not-needed",
+      "smartphoneNeedLabel": "🟢 店舗備え付け券売機あり",
+      "alternativeCode": "yes",
+      "alternativeLabel": "✅ 券売機あり・別会計未確認",
+      "registrationCode": "unknown",
+      "registrationLabel": "LINE登録は通常注文で未確認",
+      "paymentCode": "cash-only",
+      "paymentLabel": "💴 現金専用券売機の利用記録あり／現況確認待ち",
+      "confidenceCode": "probable",
+      "confidenceLabel": "○ 利用者記録",
+      "walletOnly": "yes",
+      "phoneOnly": "no",
+      "lineAvoid": "unknown",
+      "locopi": false,
+      "researchOnly": false,
+      "source_rounds": [
+        "第165次"
+      ],
+      "researchStatus": "券売機・現金のみという具体的なYahoo!マップ口コミ。2026年11月の食べログ訪問記録で営業補強。別会計・使用可能券種は不明。"
     }
   ]
 }
