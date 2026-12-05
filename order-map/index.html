@@ -56,7 +56,7 @@ for (const item of (window.YAMANASHI_RESEARCH_20261205||[])) {
 
 // Okinawa dot consolidated 2026-12-05: 75 accepted records; 31 holds stored separately, not shown.
 for (const item of (window.OKINAWA_RESEARCH_20261205||[])) {
- const key=x=>String(x||'').normalize('NFKC').replace(/[\\s（）()・]/g,'').toLowerCase();
+ const key=x=>String(x||'').normalize('NFKC').replace(/[\s（）()・]/g,'').toLowerCase();
  const existing=STORES.find(x=>x.pref===item.pref && key(x.name)===key(item.name));
  if (!existing) STORES.push(item);
  else {existing.notes=[...(existing.notes||[]),...item.notes.filter(n=>!(existing.notes||[]).includes(n))]; if(!existing.source2)existing.source2=item.source;}
