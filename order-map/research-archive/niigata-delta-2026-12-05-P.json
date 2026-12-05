@@ -1,0 +1,39 @@
+{
+  "round": 162,
+  "date": "2026-12-05",
+  "prefecture": "新潟県",
+  "previous_total": 184,
+  "total": 187,
+  "added": [
+    "良寛堂ドライブイン",
+    "割烹大崎屋",
+    "原泉食堂"
+  ],
+  "modified": [
+    "道の駅 良寛の里わしま もてなし家"
+  ],
+  "skipped_duplicates": [],
+  "research_only": [
+    "良寛堂ドライブイン",
+    "割烹大崎屋",
+    "原泉食堂"
+  ],
+  "holds": [
+    "良寛堂ドライブイン：2026年の決済・注文・営業確認",
+    "割烹大崎屋：2026年営業・決済・注文確認",
+    "原泉食堂：2026年の現金のみ継続と注文経路",
+    "道の駅もてなし家：ひふみ食堂と物販の会計分離、食券・PayPay会計窓口"
+  ],
+  "notes": [
+    "情報源にない注文方式を推測しない。調査保留と確定店を分離。",
+    "既存もてなし家の施設名は保持し、食堂名は内部メモで管理して重複登録しない。"
+  ],
+  "sources": [
+    "https://qa.city.nagaoka.niigata.jp/faq/show/1756",
+    "https://www.mail.hotpepper.jp/strJ000903233/",
+    "https://retty.me/area/PRE15/ARE301/SUB30101/100000467790/",
+    "https://www.niigata-gate.com/sanjo-harasen-dekamori/",
+    "https://tabelog.com/niigata/A1501/A150102/15006125/",
+    "https://motenashiya.com/%E8%B2%B7%E3%81%86%E3%83%BB%E9%A3%9F%E3%81%B9%E3%82%8B"
+  ]
+}
