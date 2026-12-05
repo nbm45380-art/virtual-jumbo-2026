@@ -1,0 +1,31 @@
+{
+  "round": 153,
+  "date": "2026-12-05",
+  "prefecture": "新潟県",
+  "previous_total": 154,
+  "total": 157,
+  "added": [
+    "メンドコロ スガ井",
+    "大衆焼肉きらく 本店",
+    "やまもと食堂"
+  ],
+  "research_only": [
+    "やまもと食堂"
+  ],
+  "modified": [],
+  "continued_holds": [
+    "スガ井：実機決済の現況",
+    "きらく本店：現金のみ・タブレットの現況",
+    "やまもと食堂：経営交代後の現行注文・決済"
+  ],
+  "excluded": [
+    "麺処いずも屋 見附店：閉店表示があり新規現役登録は見送り"
+  ],
+  "sources": [
+    "https://ramen-muscle.com/76451.html/",
+    "https://rubese.net/gurucomi/?id=1260516",
+    "https://tabelog.com/niigata/A1502/A150201/15001357/",
+    "https://www.hotpepper.jp/strJ000918513/",
+    "https://tabelog.com/niigata/A1502/A150201/15024174/"
+  ]
+}
