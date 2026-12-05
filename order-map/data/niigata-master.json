@@ -61,16 +61,17 @@
     },
     "latest_audit": {
       "date": "2026-12-05",
-      "modified_records": 2,
+      "round": 151,
       "new_records": 2,
-      "scope": "券売機決済の分離・旧店名の照合・佐渡QR注文は代替保留を継続"
+      "modified_records": 5,
+      "scope": "佐渡QR注文と呼出、キャッシュレス券売機、2026営業継続・QR決済と注文QRの区別"
     }
   },
   "counts": {
     "baseline": 40,
     "uploaded_document_unique": 95,
-    "new_web_research": 15,
-    "total": 150
+    "new_web_research": 17,
+    "total": 152
   },
   "records": [
     {
@@ -4627,7 +4628,8 @@
         "【第7弾照合】(6) 焼肉 赤ちょうちん\n住所：佐渡市河原田諏訪町208-82\n実例：2026年5月、卓上QRからスマホ注文。操作不明時に店員を呼ぶベルがある。\nLINE：注文画面のシステム名・LINE友だち登録なしでの完了・LINEログインの要否はいずれも未確認。\n口頭注文：ベルで呼ぶことは可能、全品口頭で注文できるか不明。\n注意：食べログカード・QR可、佐渡観光案内カード不可と相違あり。\n資料：\n資料：",
         "原文（調査記録より）：[2] 焼肉 赤ちょうちん（佐渡市河原田諏訪町208-82）【既存保留維持】\n2026-05のレビューでQRスマホ注文、操作に迷った場合に店員呼出ベルを使えるとの記録。\n呼出ベルがある事実だけで口頭注文可能とは判定できない。LINE友だち追加の必要性も資料にない。\n決済について食べログはカード・QR決済可、佐渡観光協会はカード不可。矛盾を保留。\n",
         "本記録は外部ウェブ/利用者記録。直接電話・現地での現況確認は未実施。",
-        "【2026-12-05追加照合】2026年5月来店口コミがスマホQR注文を記載。食べログはカード・QR決済可、佐渡観光協会はカード不可。呼出ベルは代替注文の確証ではない。"
+        "【2026-12-05追加照合】2026年5月来店口コミがスマホQR注文を記載。食べログはカード・QR決済可、佐渡観光協会はカード不可。呼出ベルは代替注文の確証ではない。",
+        "【2026-12-05第151次】佐渡観光協会は『カード不可』、食べログとホットペッパーはカード利用可。多サイトの一致だけで公式観光情報の矛盾を消去せず、店頭・直接回答未取得として保留。"
       ],
       "orderClass": "smartphone",
       "orderClassLabel": "📱 スマホQR注文",
@@ -4638,7 +4640,7 @@
       "registrationCode": "unknown",
       "registrationLabel": "LINE友達登録要否未確認",
       "paymentCode": "conflict",
-      "paymentLabel": "⚠️ カード可の店舗掲載と観光協会カード不可が矛盾",
+      "paymentLabel": "⚠️ カード可（食べログ・ホットペッパー）／不可（佐渡観光協会）。現況の正式回答未取得",
       "walletOnly": "unknown",
       "phoneOnly": "unknown",
       "lineAvoid": "unknown",
@@ -4646,7 +4648,7 @@
       "confidenceCode": "research",
       "confidenceLabel": "△ 過去調査資料",
       "researchOnly": false,
-      "researchStatus": "重点保留：カード決済の掲載矛盾／QR注文の口頭代替／LINE条件",
+      "researchStatus": "2026-12-05再照合でもカード決済矛盾継続／QR注文の口頭代替・LINE要否は未確認",
       "source_rounds": [
         "第4弾",
         "第7弾",
@@ -4661,6 +4663,14 @@
             "https://tabelog.com/niigata/A1501/A150103/15011714/dtlrvwlst/",
             "https://www.visitsado.com/spot/detail0612/"
           ]
+        },
+        {
+          "checked": "2026-12-05",
+          "summary": "佐渡観光協会は『カード不可』、食べログとホットペッパーはカード利用可。多サイトの一致だけで公式観光情報の矛盾を消去せず、店頭・直接回答未取得として保留。",
+          "sources": [
+            "https://www.visitsado.com/spot/detail0612/",
+            "https://www.hotpepper.jp/strJ000615037/"
+          ]
         }
       ]
     },
@@ -4672,7 +4682,7 @@
       "city": "佐渡市",
       "address": "新潟県佐渡市東大通866-1",
       "orderType": "smartphone",
-      "orderLabel": "QRコードを読み取ってスマホ注文（過去訪問）",
+      "orderLabel": "卓上QRコードを自分のスマホで読み取り注文／店員をインターホンで呼出可能",
       "icon": "📱",
       "flow": [],
       "verified": "2026-11-15原資料（2026-12-05再整理）",
@@ -4684,18 +4694,19 @@
         "原文（調査記録より）：17. 佐渡・焼とりやじま 東大通店\n　2026年訪問：QR注文の売り切れ情報が未反映で、客が店員を呼び出した。\n　分類：QR注文＋店員呼出事例／全品口頭代替は未確認。",
         "本記録は外部ウェブ/利用者記録。直接電話・現地での現況確認は未実施。",
         "【第7弾照合】(7) 焼とりやじま 東大通店\n住所：佐渡市東大通866-1\n実例：2025年5月、QRスマホ注文とインターホンの呼出。売切れ反映の問題で店員を呼ぶ客もいた。\nLINE：登録必須・不要いずれも直接の証拠なし。\n口頭注文：インターホンは確認、料理を全て口頭注文できるか未確認。\n電話での席予約は公式で確認、店内の口頭注文の根拠にはしない。\n資料：\n資料：",
-        "【2026-12-05追加照合】佐渡市東大通の店舗。インターホンはあるが口頭注文の根拠にはならない。佐渡市河原田諏訪町の『焼とりやじま（本店）』とは別店舗。"
+        "【2026-12-05追加照合】佐渡市東大通の店舗。インターホンはあるが口頭注文の根拠にはならない。佐渡市河原田諏訪町の『焼とりやじま（本店）』とは別店舗。",
+        "【2026-12-05第151次】食べログ口コミでQRスマホ注文とインターホン呼出、公式サイトで本店と東大通店の別店舗運営を確認。PayPay対応の別店舗情報は東大通店へ適用しない。"
       ],
       "orderClass": "smartphone",
       "orderClassLabel": "📱 QRスマホ注文",
       "smartphoneNeed": "optional-unknown",
       "smartphoneNeedLabel": "🔵 QRスマホ注文／代替は未確認",
       "alternativeCode": "unknown",
-      "alternativeLabel": "？ インターホンで店員呼出あり／全品口頭注文は未確認",
+      "alternativeLabel": "？ インターホンあり・売切れ時に店員呼出実例、通常の全品口頭受付は不明",
       "registrationCode": "unknown",
       "registrationLabel": "LINE友達登録要否未確認",
       "paymentCode": "cash-only",
-      "paymentLabel": "💴 カード・電子マネー・QR決済不可の店舗掲載（現況要確認）",
+      "paymentLabel": "💴 カード・電子マネー・QR決済不可（2026年12月閲覧の店舗掲載）",
       "walletOnly": "unknown",
       "phoneOnly": "unknown",
       "lineAvoid": "unknown",
@@ -4703,7 +4714,7 @@
       "confidenceCode": "research",
       "confidenceLabel": "△ 過去調査資料",
       "researchOnly": false,
-      "researchStatus": "店員呼出あり、店内全品口頭注文・LINE登録は未確認",
+      "researchStatus": "QR注文・インターホン確認。LINE友達追加と料理の口頭代替は未確認。東大通店と本店を別管理",
       "source_rounds": [
         "第4弾",
         "第7弾"
@@ -4713,6 +4724,14 @@
         {
           "checked": "2026-12-05",
           "summary": "佐渡市東大通の店舗。インターホンはあるが口頭注文の根拠にはならない。佐渡市河原田諏訪町の『焼とりやじま（本店）』とは別店舗。",
+          "sources": [
+            "https://tabelog.com/niigata/A1501/A150103/15010985/dtlrvwlst/B507404371/",
+            "https://yajima.world/"
+          ]
+        },
+        {
+          "checked": "2026-12-05",
+          "summary": "食べログ口コミでQRスマホ注文とインターホン呼出、公式サイトで本店と東大通店の別店舗運営を確認。PayPay対応の別店舗情報は東大通店へ適用しない。",
           "sources": [
             "https://tabelog.com/niigata/A1501/A150103/15010985/dtlrvwlst/B507404371/",
             "https://yajima.world/"
@@ -4728,7 +4747,7 @@
       "city": "佐渡市",
       "address": "新潟県佐渡市原黒109",
       "orderType": "smartphone",
-      "orderLabel": "店内卓上QRスマホ注文（2026年9月・10月・11月の実例）",
+      "orderLabel": "2026年9・10・11月のQRスマホ注文実例",
       "icon": "📱",
       "flow": [],
       "verified": "2026-11-15原資料（2026-12-05再整理）",
@@ -4742,18 +4761,19 @@
         "【第7弾照合】(8) キッチン よろこんで 原黒店\n住所：佐渡市原黒109\n実例：2026年9～10月、QRスマホ注文を複数の訪問者が確認。\nLINE：登録必須・不要いずれも不明。\n別ルート：店舗公式で持ち帰り・配達は電話注文を受け付ける。ただし店内QR注文の代替ではない。\n資料：\n資料：\n横断参考：LINEヤフー『LINEで注文（ミニアプリ）』2026年6月23日更新マニュアルは、LINEアプリ以外にウェブブラウザー注文も可能と説明。ウェブブラウザーから友だち追加機能は利用できない。ただし3店舗が同じ製品を使うとは確認されておらず、推定で「LINE不要」と登録してはいけない。\n資料：\n[3] 長岡・県央および新潟市の券売機別会計",
         "原文（調査記録より）：[1] キッチン よろこんで 原黒店（佐渡市原黒109）【既存補強】\n2026-11-09公開の新しい訪問記事に卓上QRをスマホで読み取る店内注文の実例。従来の9〜10月報告を補強。\nLINE友だち登録が必須か、登録せず注文を完結できるか、店内で口頭注文できるかは未確認。\n公式サイトでは持ち帰り・配達に電話注文あり。ただし、店内注文の代替根拠にはならない。\n決済：店舗基本情報ではカード・電子マネー・QR決済可。店内で使える詳細は随時更新に注意。\n",
         "本記録は外部ウェブ/利用者記録。直接電話・現地での現況確認は未実施。",
-        "【2026-12-05追加照合】2026年9～11月に店内QR注文の複数訪問実例。店舗公式に電話注文があるのは持ち帰り・配達について。店内全品口頭対応の根拠にはならない。"
+        "【2026-12-05追加照合】2026年9～11月に店内QR注文の複数訪問実例。店舗公式に電話注文があるのは持ち帰り・配達について。店内全品口頭対応の根拠にはならない。",
+        "【2026-12-05第151次】2026年9～11月のQR注文利用報告あり、店頭のキャッシュレスも確認。公式サイトが案内する電話注文は持ち帰りと配達のものであり、店内QRの口頭代替根拠ではない。"
       ],
       "orderClass": "smartphone",
       "orderClassLabel": "📱 スマホQR注文",
       "smartphoneNeed": "optional-unknown",
       "smartphoneNeedLabel": "🔵 スマホ注文／代替未確認",
       "alternativeCode": "unknown",
-      "alternativeLabel": "？ 店内口頭代替未確認（持ち帰り電話注文は別）",
+      "alternativeLabel": "？ 公式電話注文は持ち帰り・配達のみ。店内での口頭代替は未確認",
       "registrationCode": "unknown",
       "registrationLabel": "LINE友達登録要否未確認",
       "paymentCode": "cashless",
-      "paymentLabel": "💳 カード・電子マネー・QR決済対応掲載",
+      "paymentLabel": "💳 カード・電子マネー・QR決済対応、利用者もカード・QR決済を報告",
       "walletOnly": "unknown",
       "phoneOnly": "unknown",
       "lineAvoid": "unknown",
@@ -4761,7 +4781,7 @@
       "confidenceCode": "research",
       "confidenceLabel": "△ 過去調査資料",
       "researchOnly": false,
-      "researchStatus": "2026年11月来店記事までQR注文確認／店内代替とLINE友達登録未確認",
+      "researchStatus": "佐渡観光ナビで営業施設確認／2026年店内QRの複数実例・キャッシュレス実例／LINE・口頭代替保留",
       "source_rounds": [
         "第4弾",
         "第7弾",
@@ -4776,6 +4796,14 @@
             "https://niigatalife.hatenablog.jp/entry/2026/11/09/120000",
             "https://www.s-taira.jp/yorokonde/"
           ]
+        },
+        {
+          "checked": "2026-12-05",
+          "summary": "2026年9～11月のQR注文利用報告あり、店頭のキャッシュレスも確認。公式サイトが案内する電話注文は持ち帰りと配達のものであり、店内QRの口頭代替根拠ではない。",
+          "sources": [
+            "https://www.s-taira.jp/yorokonde/",
+            "https://tabelog.com/niigata/A1501/A150103/15020064/dtlrvwlst/B532630282/"
+          ]
         }
       ]
     },
@@ -4785,9 +4813,9 @@
       "name": "角中うどん店 紫竹山店",
       "pref": "新潟県",
       "city": "新潟市",
-      "address": "新潟市中央区紫竹山2-5-8",
+      "address": "新潟県新潟市中央区紫竹山2-5-8",
       "orderType": "ticket",
-      "orderLabel": "券売機（資料記録）",
+      "orderLabel": "入口券売機で食券を購入（2026年9・10月の訪問記録）",
       "icon": "🎫",
       "flow": [],
       "verified": "2026-11-15原資料（2026-12-05再整理）",
@@ -4797,18 +4825,19 @@
       "source2": "https://kakunaka-g.com/shop/",
       "notes": [
         "原文（調査記録より）：19. 角中うどん店 紫竹山店（新潟市中央区紫竹山2-5-8）\n　2026年5月28日開業。券売機利用記録あり、利用者の希望を店員に口頭で伝える場面あり。店の決済欄はカード・電子マネー・QRコード決済に対応。\n　分類：券売機注文＋一部希望の口頭伝達／キャッシュレス対応。\n　未確認：券売機を使わず料理そのものを口頭注文できるか。\n　出典 \n　出典 ",
-        "本記録は外部ウェブ/利用者記録。直接電話・現地での現況確認は未実施。"
+        "本記録は外部ウェブ/利用者記録。直接電話・現地での現況確認は未実施。",
+        "【2026-12-05第151次】2026年9月29日の券売機発券記録、10月訪問記録、店舗基本情報のカード・電子マネー・QR決済対応が一致。ただし決済端末が券売機に組み込まれているという実証はない。"
       ],
       "orderClass": "ticket",
-      "orderClassLabel": "🎫 券売機",
+      "orderClassLabel": "🎫 券売機で注文",
       "smartphoneNeed": "fallback",
       "smartphoneNeedLabel": "🟢 スマホなし経路の記録あり",
       "alternativeCode": "yes",
       "alternativeLabel": "△ 口頭注文実績（全品・常時か未確認）",
       "registrationCode": "unknown",
       "registrationLabel": "LINE友達登録要否未確認",
-      "paymentCode": "unknown",
-      "paymentLabel": "？ 決済未確認",
+      "paymentCode": "cashless",
+      "paymentLabel": "💳 店舗掲載はカード・電子マネー・QR決済可／券売機で直接使えるかは未確認",
       "walletOnly": "unknown",
       "phoneOnly": "unknown",
       "lineAvoid": "unknown",
@@ -4816,11 +4845,21 @@
       "confidenceCode": "research",
       "confidenceLabel": "△ 過去調査資料",
       "researchOnly": false,
-      "researchStatus": "原資料記録・現況確認未了",
+      "researchStatus": "券売機利用の2026年実例と店舗のキャッシュレス対応掲載を確認。会計経路は未確認",
       "source_rounds": [
         "第4弾"
       ],
-      "sourceArchive": "第4弾"
+      "sourceArchive": "第4弾",
+      "verification_history": [
+        {
+          "checked": "2026-12-05",
+          "summary": "2026年9月29日の券売機発券記録、10月訪問記録、店舗基本情報のカード・電子マネー・QR決済対応が一致。ただし決済端末が券売機に組み込まれているという実証はない。",
+          "sources": [
+            "https://tabelog.com/niigata/A1501/A150101/15025545/",
+            "https://tabelog.com/niigata/A1501/A150101/15025545/dtlrvwlst/B537153472/"
+          ]
+        }
+      ]
     },
     {
       "id": "NII-REC-20261205-070",
@@ -5863,9 +5902,9 @@
       "name": "麺屋しゃがら 青山店",
       "pref": "新潟県",
       "city": "新潟市",
-      "address": "新潟市西区平島道下1309-1",
+      "address": "新潟県新潟市西区平島道下1309-1",
       "orderType": "ticket",
-      "orderLabel": "券売機（資料記録）",
+      "orderLabel": "2023年券売機導入、2024年時点PayPay利用実績（券売機側か店員経由か未確認）",
       "icon": "🎫",
       "flow": [],
       "verified": "2026-11-15原資料（2026-12-05再整理）",
@@ -5875,7 +5914,8 @@
       "source2": "https://ameblo.jp/nii-gata-0130/entry-12867432225.html",
       "notes": [
         "原文（調査記録より）：[5] 麺屋しゃがら 青山店（新潟市西区平島道下1309-1）【新規・過去情報】\n2023年の訪問記事：券売機へ変更、PayPayは引き続き利用できるとの説明。2024-09の訪問記事もPayPay対応を記載。運営会社の店舗ページに現在も掲載。\n2026年の券売機でPayPayを直接使用するか、対人別会計なのかは未確認。現金必須にはしないが現在のPayPay可は要再確認。\n同一系列の弁天橋店は2024年PayPay不可との訪問報告あり。チェーン全店に青山店の記録を適用しない。\n",
-        "本記録は外部ウェブ/利用者記録。直接電話・現地での現況確認は未実施。"
+        "本記録は外部ウェブ/利用者記録。直接電話・現地での現況確認は未実施。",
+        "【2026-12-05第151次】2023年の券売機導入記事はPayPay継続利用可能と記載。2024年訪問でもPayPay利用。2026年11月口コミにより店舗営業実績は確認できるが、PayPay決済の現在の経路は未確認。弁天橋店に横展開しない。"
       ],
       "orderClass": "ticket",
       "orderClassLabel": "🎫 券売機",
@@ -5885,8 +5925,8 @@
       "alternativeLabel": "✅ 券売機注文の実績",
       "registrationCode": "unknown",
       "registrationLabel": "LINE友達登録要否未確認",
-      "paymentCode": "unknown",
-      "paymentLabel": "⚠️ 決済経路差・矛盾の可能性",
+      "paymentCode": "cashless",
+      "paymentLabel": "💳 PayPay対応の2023・2024年記録／2026年継続と会計経路は未確認",
       "walletOnly": "unknown",
       "phoneOnly": "unknown",
       "lineAvoid": "unknown",
@@ -5894,11 +5934,21 @@
       "confidenceCode": "research",
       "confidenceLabel": "△ 過去調査資料",
       "researchOnly": false,
-      "researchStatus": "原資料記録・現況確認未了",
+      "researchStatus": "2026年11月利用口コミで営業状況補強、PayPayは2023-24年の過去情報につき再確認",
       "source_rounds": [
         "第8弾"
       ],
-      "sourceArchive": "第8弾"
+      "sourceArchive": "第8弾",
+      "verification_history": [
+        {
+          "checked": "2026-12-05",
+          "summary": "2023年の券売機導入記事はPayPay継続利用可能と記載。2024年訪問でもPayPay利用。2026年11月口コミにより店舗営業実績は確認できるが、PayPay決済の現在の経路は未確認。弁天橋店に横展開しない。",
+          "sources": [
+            "https://ameblo.jp/nii-gata-0130/entry-12819513942.html",
+            "https://tabelog.com/niigata/A1501/A150101/15012501/"
+          ]
+        }
+      ]
     },
     {
       "id": "NII-REC-20261205-098",
@@ -6684,6 +6734,86 @@
       "researchStatus": "経路別支払・現況一部保留",
       "source_rounds": [
         "2026-12-05-D"
+      ]
+    },
+    {
+      "id": "NII-151-20261205-001",
+      "chain": "個店",
+      "name": "手仕事 らぁめん 八 本店",
+      "pref": "新潟県",
+      "city": "新潟市",
+      "address": "新潟県新潟市中央区堀之内南1-1-17",
+      "orderType": "ticket",
+      "orderClass": "ticket",
+      "orderLabel": "タッチパネル式券売機で注文（口コミ記録）",
+      "orderClassLabel": "🎫 券売機",
+      "icon": "🎫",
+      "flow": [],
+      "verified": "2026-12-05",
+      "sourceKind": "ウェブ訪問口コミ",
+      "sourceLabel": "第151次新潟県再調査",
+      "source": "https://www.ramen-walker.com/kuti?vid=4812",
+      "notes": [
+        "口コミ本文が券売機への変更とPayPay等で直接会計可能と説明。口コミの日付と2026年現在の継続運用は未照合。"
+      ],
+      "smartphoneNeed": "not-needed",
+      "smartphoneNeedLabel": "🟢 スマホ不要の券売機注文",
+      "alternativeCode": "yes",
+      "alternativeLabel": "✅ 店舗備え付け券売機",
+      "registrationCode": "unknown",
+      "registrationLabel": "スマホ注文を確認せず・LINEは該当未確認",
+      "paymentCode": "cashless",
+      "paymentLabel": "タッチパネル券売機でPayPay等キャッシュレス決済対応との訪問口コミ",
+      "walletOnly": "unknown",
+      "phoneOnly": "unknown",
+      "lineAvoid": "unknown",
+      "locopi": false,
+      "confidenceCode": "research",
+      "confidenceLabel": "△ 利用記録（現況確認要）",
+      "researchOnly": false,
+      "researchStatus": "訪問口コミ記録。現在の会計詳細・店員別会計は未確認",
+      "source_rounds": [
+        "第151次"
+      ]
+    },
+    {
+      "id": "NII-151-20261205-002",
+      "chain": "個店",
+      "name": "麺屋 しゃがら 新潟駅前店",
+      "pref": "新潟県",
+      "city": "新潟市",
+      "address": "新潟県新潟市中央区東大通1-2-9 神田ビル1F",
+      "orderType": "ticket",
+      "orderClass": "ticket",
+      "orderLabel": "券売機で注文した訪問口コミあり",
+      "orderClassLabel": "🎫 券売機",
+      "icon": "🎫",
+      "flow": [],
+      "verified": "2026-12-05",
+      "sourceKind": "ウェブ訪問口コミ",
+      "sourceLabel": "第151次新潟県再調査",
+      "source": "https://tabelog.com/niigata/A1501/A150101/15024035/dtlrvwlst/B493862411/",
+      "notes": [
+        "駅前店の券売機に現金とPayPay対応の利用者口コミ。青山店・競馬場インター店・弁天橋店の支払条件を混同しない。"
+      ],
+      "smartphoneNeed": "not-needed",
+      "smartphoneNeedLabel": "🟢 スマホ不要の券売機注文",
+      "alternativeCode": "yes",
+      "alternativeLabel": "✅ 店舗備え付け券売機",
+      "registrationCode": "unknown",
+      "registrationLabel": "スマホ注文を確認せず・LINEは該当未確認",
+      "paymentCode": "cashless",
+      "paymentLabel": "券売機で現金とPayPayが利用可能という口コミあり（訪問日要確認）",
+      "walletOnly": "unknown",
+      "phoneOnly": "unknown",
+      "lineAvoid": "unknown",
+      "locopi": false,
+      "confidenceCode": "research",
+      "confidenceLabel": "△ 利用記録（現況確認要）",
+      "researchOnly": false,
+      "researchStatus": "訪問口コミ記録。現在の会計詳細・店員別会計は未確認",
+      "source_rounds": [
+        "第151次"
       ]
     }
   ]
