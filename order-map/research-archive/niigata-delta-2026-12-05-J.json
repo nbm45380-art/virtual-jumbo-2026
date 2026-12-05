@@ -1,0 +1,33 @@
+{
+  "round": 156,
+  "date": "2026-12-05",
+  "prefecture": "新潟県",
+  "previous_total": 165,
+  "total": 170,
+  "added": [
+    "お食事処 清水屋",
+    "うさぎ家（弥彦おもてなし広場）",
+    "寿恵吉食堂",
+    "大衆食堂 正広",
+    "レストハウス旅路"
+  ],
+  "skipped_duplicates": [],
+  "research_only": [
+    "寿恵吉食堂",
+    "レストハウス旅路"
+  ],
+  "continued_holds": [
+    "清水屋：券売機の決済現況",
+    "うさぎ家：現行券売機の決済ブランド",
+    "寿恵吉食堂：PayPay掲載との矛盾",
+    "レストハウス旅路：現金のみ報告の日付・注文方式"
+  ],
+  "sources": [
+    "https://tabelog.com/niigata/A1501/A150102/15005699/dtlrvwlst/B520484851/",
+    "https://tabelog.com/niigata/A1501/A150102/15019187/dtlrvwlst/B408005566/",
+    "https://tabelog.com/niigata/A1501/A150102/15014937/",
+    "https://retty.me/area/PRE15/ARE498/SUB49801/100001211901/",
+    "https://ramen-muscle.com/79684.html/",
+    "https://tabelog.com/niigata/A1502/A150201/15004733/"
+  ]
+}
