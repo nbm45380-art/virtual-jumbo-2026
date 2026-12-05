@@ -61,17 +61,17 @@
     },
     "latest_audit": {
       "date": "2026-12-05",
-      "round": 156,
-      "new_records": 5,
-      "modified_records": 0,
-      "scope": "弥彦の券売機と決済更新、吉田の決済矛盾、三条呼び鈴口頭注文、見附現金候補"
+      "round": 157,
+      "new_records": 2,
+      "modified_records": 2,
+      "scope": "三条の現金口頭注文、寺泊公式PayPay、既存店情報矛盾の再点検"
     }
   },
   "counts": {
     "baseline": 40,
     "uploaded_document_unique": 95,
-    "new_web_research": 35,
-    "total": 170
+    "new_web_research": 37,
+    "total": 172
   },
   "records": [
     {
@@ -3653,11 +3653,20 @@
       "confidenceCode": "research",
       "confidenceLabel": "△ 過去調査資料",
       "researchOnly": false,
-      "researchStatus": "原資料記録・現況確認未了",
+      "researchStatus": "口頭注文・後払いの来店情報あり。現金のみは推測を含み要再確認",
       "source_rounds": [
         "第2弾相当・続編"
       ],
-      "sourceArchive": "第2弾相当・続編"
+      "sourceArchive": "第2弾相当・続編",
+      "verification_history": [
+        {
+          "checked": "2026-12-05",
+          "summary": "2026年3月の口頭注文の訪問記録を再確認。現金専用は『思います』の留保付きなので有力判定を超えない。",
+          "sources": [
+            "https://tabelog.com/niigata/A1501/A150102/15007391/dtlrvwlst/B524927284/"
+          ]
+        }
+      ]
     },
     {
       "id": "NII-REC-20261205-044",
@@ -7531,7 +7540,17 @@
         "一方、Retty店舗ページにPayPay決済可との表示あり。利用実例か転載か不明。",
         "支払方法が矛盾するため現金専用確定とはしない。店内注文方式の直接的な記録も未確認。"
       ],
-      "researchStatus": "現金のみ報告とPayPay掲載が矛盾。店への確認待ち"
+      "researchStatus": "QR決済の有無に媒体間矛盾。保留継続",
+      "verification_history": [
+        {
+          "checked": "2026-12-05",
+          "summary": "RettyはPayPay可と掲載。一方食べログはQR決済不可、利用者投稿は現金のみ。矛盾解消ならず保留継続。",
+          "sources": [
+            "https://retty.me/area/PRE15/ARE498/SUB49801/100001211901/",
+            "https://tabelog.com/niigata/A1501/A150102/15014937/"
+          ]
+        }
+      ]
     },
     {
       "chain": "個店",
@@ -7617,6 +7636,93 @@
         "口頭注文・レジ・券売機など方式未確認。現金必須とは断定せず調査保留。"
       ],
       "researchStatus": "現金払いのみとの投稿あり。時期と注文方式が未確認"
+    },
+    {
+      "chain": "個店",
+      "pref": "新潟県",
+      "flow": [],
+      "verified": "2026-12-05",
+      "sourceKind": "店舗公式・来店記録",
+      "sourceLabel": "第157次新潟県調査",
+      "source_rounds": [
+        "第157次"
+      ],
+      "registrationCode": "na",
+      "registrationLabel": "対面注文ではLINE登録不要",
+      "walletOnly": "yes",
+      "phoneOnly": "no",
+      "lineAvoid": "unknown",
+      "locopi": false,
+      "researchOnly": false,
+      "confidenceCode": "probable",
+      "confidenceLabel": "○ 公開資料あり",
+      "id": "niigata-houka-sanjo-20261205",
+      "name": "宝華食堂",
+      "city": "三条市",
+      "address": "新潟県三条市一ノ門1-7-5",
+      "orderType": "oral",
+      "orderClass": "oral",
+      "orderLabel": "🗣️ 店員への口頭注文",
+      "orderClassLabel": "🗣️ 口頭注文",
+      "icon": "🗣",
+      "smartphoneNeed": "not-needed",
+      "smartphoneNeedLabel": "🟢 スマホ不要の口頭注文",
+      "alternativeCode": "yes",
+      "alternativeLabel": "✅ 店員への口頭注文実例",
+      "paymentCode": "cash-only",
+      "paymentLabel": "💴 現金のみ有力（2022年訪問時の決済）",
+      "source": "https://menlife.jp/shop/393",
+      "source2": "https://tabelog.com/niigata/A1501/A150102/15007429/dtlrvwlst/B539817528/",
+      "notes": [
+        "2022年10月11日の実食記録に『メニュー表から店員さんへ注文』、支払い方法『現金のみ（カード・電子マネー・QR不可）』と明記。",
+        "2026年11月の食べログ来店口コミで営業継続の状況を補強。ただし2026年時点の決済手段は直接確認できず、現金のみは訪問時点の有力情報として扱う。",
+        "2026年掲載の新潟県麺類飲食業組合に同住所・電話番号で『宝華』名の店舗情報あり。別店舗として重複登録しない。"
+      ],
+      "researchStatus": "2026年営業継続、口頭注文＋現金のみは2022年訪問記録。最新決済は再確認"
+    },
+    {
+      "chain": "個店",
+      "pref": "新潟県",
+      "flow": [],
+      "verified": "2026-12-05",
+      "sourceKind": "店舗公式・来店記録",
+      "sourceLabel": "第157次新潟県調査",
+      "source_rounds": [
+        "第157次"
+      ],
+      "registrationCode": "unknown",
+      "registrationLabel": "LINE友だち登録の要否未確認",
+      "walletOnly": "no",
+      "phoneOnly": "unknown",
+      "lineAvoid": "unknown",
+      "locopi": false,
+      "researchOnly": false,
+      "confidenceCode": "probable",
+      "confidenceLabel": "○ 公開資料あり",
+      "id": "niigata-komadori-teradomari-20261205",
+      "name": "寺泊こまどり",
+      "city": "長岡市",
+      "address": "新潟県長岡市寺泊上田町7618-23",
+      "orderType": "unknown",
+      "orderClass": "unknown",
+      "orderLabel": "？ 店内注文方式未確認",
+      "orderClassLabel": "？ 注文方法未確認",
+      "icon": "？",
+      "smartphoneNeed": "unknown",
+      "smartphoneNeedLabel": "❔ 店内スマホ注文の要否未確認",
+      "alternativeCode": "unknown",
+      "alternativeLabel": "❔ 店内注文は未確認（持帰りは電話・店頭注文可）",
+      "paymentCode": "cashless",
+      "paymentLabel": "PayPay可・カード不可（店舗公式案内）",
+      "source": "https://r.goope.jp/sr-15-154061s0327/about",
+      "source2": "https://r.goope.jp/sr-15-154061s0327/info/3686929",
+      "notes": [
+        "店舗の公式基本情報でクレジットカード利用不可、PayPay利用可能と明記。",
+        "2026年12月の営業案内あり。2026年11月15日の来店記事でも営業実績を確認。",
+        "公式持ち帰りメニュー案内は『店頭注文、電話注文お待ちしてます』。これは持ち帰りの代替手段であり、店内飲食の口頭注文可否を証明しない。",
+        "巻（新潟市西蒲区）の『こまどり』とは別の寺泊店舗。"
+      ],
+      "researchStatus": "公式PayPay対応、店内注文方式未確認。持帰りは電話・店頭注文の公式根拠あり"
     }
   ]
 }
