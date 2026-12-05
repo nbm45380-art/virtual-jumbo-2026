@@ -1,0 +1,32 @@
+{
+  "round": 161,
+  "date": "2026-12-05",
+  "prefecture": "新潟県",
+  "previous_total": 181,
+  "total": 184,
+  "added": [
+    "和食堂 梅ヶ井",
+    "道の駅 良寛の里わしま もてなし家",
+    "中喜食堂"
+  ],
+  "modified": [
+    "中華亭（分水）"
+  ],
+  "skipped_duplicates": [],
+  "research_only": [
+    "中喜食堂"
+  ],
+  "continued_holds": [
+    "梅ヶ井：口頭注文の実例・キャッシュレス最新運用",
+    "もてなし家：PayPay利用の会計窓口、投稿時期",
+    "中喜食堂：現金のみ口コミの店舗紐付け、2026年現況、注文経路"
+  ],
+  "sources": [
+    "https://tabelog.com/niigata/A1501/A150102/15011719/",
+    "https://www.uxtv.jp/ux-news/%E3%80%90%E6%96%B0%E6%BD%9F%E3%82%B0%E3%83%AB%E3%83%A1%E3%80%91%E3%82%B9%E3%83%BC%E3%83%97%EF%BC%86%E9%87%8E%E8%8F%9C%E3%81%9F%E3%81%A3%E3%81%B7%E3%82%8A%EF%BC%81%E6%96%B0%E6%84%9F%E8%A6%9A%E3%80%8C/",
+    "https://motenashiya.com/%E8%B2%B7%E3%81%86%E3%83%BB%E9%A3%9F%E3%81%B9%E3%82%8B",
+    "https://wanderlog.com/ja/place/details/188684/%E9%81%93%E3%81%AE%E9%A7%85-%E8%89%AF%E5%AF%9B%E3%81%AE%E9%87%8C%E3%82%8F%E3%81%97%E3%81%BE",
+    "https://www.hotpepper.jp/strJ000335777/",
+    "https://tsubame-kankou.jp/ramen/"
+  ]
+}
