@@ -1,0 +1,1944 @@
+{
+  "audit_round": 180,
+  "created_date": "2026-12-05",
+  "source_batch": "新潟県 第167〜179次",
+  "github_base_file": "order-map/niigata-research-v261.js",
+  "github_base_sha": "c6362e7f32a69e4d350bd88b4840f3998ebfa363",
+  "github_base_records": 197,
+  "raw_records": 64,
+  "distinct_candidate_names": 63,
+  "matched_normalized_name": 27,
+  "possible_alias": 4,
+  "not_found_by_name": 32,
+  "publication_status": "監査のみ。通常掲載には未投入。住所・営業・矛盾精査前に自動投入しない",
+  "candidates": [
+    {
+      "name": "フレンド（モバイルオーダー対応店舗）",
+      "records": [
+        {
+          "batch": 167,
+          "position": 1,
+          "data": {
+            "name": "フレンド（モバイルオーダー対応店舗）",
+            "area": "長岡市・柏崎市",
+            "order_context": "テイクアウト事前注文と店内注文を区別",
+            "line_order": true,
+            "line_friend_add_for_line_route": "公式案内上は友だち登録の手順あり。WEB注文には不要",
+            "web_order": true,
+            "web_membership_required": true,
+            "guest_browser_order": false,
+            "staff_order": "店内飲食について従来どおり店頭注文という案内あり（2023年記事）",
+            "mobile_payment": [
+              "クレジットカード",
+              "PayPay"
+            ],
+            "confidence": "公式サイト確認。ただし店内店頭注文は過去の外部記事",
+            "sources": [
+              "https://www.e-friend.co.jp/mobile-order",
+              "https://www.week.co.jp/localnews/e659b3d5c889debbe02ca1fe754521d4/"
+            ]
+          }
+        },
+        {
+          "batch": 170,
+          "position": 5,
+          "data": {
+            "name": "フレンド（モバイルオーダー対応店舗）",
+            "record_type": "第167次の補強",
+            "line_route": "公式FAQにLINE経由はお客様登録不要との記載。注文案内にはLINE友だち登録手順あり",
+            "web_route": "WEB経由はメール・パスワードのお客様登録が必要",
+            "payment": "事前決済のみ。クレジットカードまたはPayPay。モバイルオーダーは現地払い・現金払い不可",
+            "source": "https://www.e-friend.co.jp/archives/faq"
+          }
+        }
+      ],
+      "status": "統合候補・全国マスタ未照合",
+      "review_flag": "チェーン共通の注文方式。店舗数に加算不可。LINE友だち追加の必須性は未確定",
+      "github_match_type": "not-found-by-name",
+      "github_match": [],
+      "has_address": false,
+      "ready_for_publication": false
+    },
+    {
+      "name": "うまいものダイニング 大志麻",
+      "records": [
+        {
+          "batch": 167,
+          "position": 2,
+          "data": {
+            "name": "うまいものダイニング 大志麻",
+            "area": "柏崎市",
+            "order_context": "店内飲食",
+            "line_order": "未確認（QRブラウザ注文が確認されている）",
+            "line_friend_add_required": false,
+            "web_membership_required": false,
+            "guest_browser_order": true,
+            "staff_order": true,
+            "payment": "未確認",
+            "confidence": "公式サイトの2025-04-04案内",
+            "sources": [
+              "https://oshima-kashiwazaki.com/news/mobile-oreder-start/"
+            ]
+          }
+        }
+      ],
+      "status": "統合候補・全国マスタ未照合",
+      "github_match_type": "possible-alias",
+      "github_match": [
+        {
+          "id": "NII-REC-20261205-053",
+          "name": "大志麻",
+          "address": "新潟県柏崎市（正確な住所は原資料で未照合）"
+        }
+      ],
+      "has_address": false,
+      "ready_for_publication": false
+    },
+    {
+      "name": "Cafe Rob 新潟店",
+      "records": [
+        {
+          "batch": 167,
+          "position": 3,
+          "data": {
+            "name": "Cafe Rob 新潟店",
+            "address": "新潟県新潟市秋葉区矢代田1974-6",
+            "order_context": "店内飲食",
+            "line_order": "2022年頃の取材記事で確認",
+            "line_friend_add_required": "ポイント特典付きLINE登録の案内あり。必須かは未確認",
+            "web_membership_required": "未確認",
+            "guest_browser_order": "未確認",
+            "staff_order": "取材当時は可能。2026年現在は未確認",
+            "payment": "未確認",
+            "confidence": "古い取材記事につき現行方式要確認",
+            "sources": [
+              "https://cocomo-mag.jp/spot/cafe-rob-%E6%96%B0%E6%BD%9F%E5%BA%97/"
+            ]
+          }
+        }
+      ],
+      "status": "統合候補・全国マスタ未照合",
+      "github_match_type": "not-found-by-name",
+      "github_match": [],
+      "has_address": true,
+      "ready_for_publication": false
+    },
+    {
+      "name": "肉玉中華そば一",
+      "records": [
+        {
+          "batch": 167,
+          "position": 4,
+          "data": {
+            "name": "肉玉中華そば一",
+            "address": "新潟県新潟市中央区東大通1-7-7 IMAⅢビル B1F",
+            "listing": "新規登録保留",
+            "reason": "食べログの掲載保留表示。営業状況未確認",
+            "ticket_machine": "2026年7月口コミで確認",
+            "accepted_banknotes": "1000円札のみとの2026年7月口コミ",
+            "change_method": "その他の札はスタッフに依頼して両替可能との2026年7月口コミ",
+            "current_status": "要再確認。過去の設備情報を現行仕様とみなさない",
+            "sources": [
+              "https://tabelog.com/niigata/A1501/A150101/15025713/"
+            ]
+          }
+        }
+      ],
+      "status": "新規登録保留",
+      "github_match_type": "not-found-by-name",
+      "github_match": [],
+      "has_address": true,
+      "ready_for_publication": false
+    },
+    {
+      "name": "中華そば 煮干屋",
+      "records": [
+        {
+          "batch": 168,
+          "position": 1,
+          "data": {
+            "name": "中華そば 煮干屋",
+            "address": "新潟県上越市藤野新田375-1",
+            "order_type": "卓上QRコードからのLINE利用注文とスタッフ注文",
+            "registration_required": false,
+            "line_friend_registration_required": "記事に『特別な登録不要』との記載。友だち登録も不要と解釈できるが現在の操作画面は未検証",
+            "app_install_required": false,
+            "staff_order": true,
+            "evidence_date": "2023-05-23",
+            "current_status": "要再確認",
+            "source": "https://joetsu.yukiguni.town/gourmet/215871/"
+          }
+        }
+      ],
+      "status": "統合候補・全国マスタ未照合",
+      "github_match_type": "not-found-by-name",
+      "github_match": [],
+      "has_address": true,
+      "ready_for_publication": false
+    },
+    {
+      "name": "クマリダイニング上越店",
+      "records": [
+        {
+          "batch": 168,
+          "position": 2,
+          "data": {
+            "name": "クマリダイニング上越店",
+            "area": "新潟県上越市大日・だいにちスローライフビレッジ",
+            "order_type": "卓上QR注文と店員への直接注文",
+            "line_friend_registration_required": false,
+            "web_membership_required": "未確認",
+            "staff_order": true,
+            "checkout": "店内レジ",
+            "evidence_date": "2026-05-07",
+            "source": "https://minimalist-iori.blog/%E3%80%90%E4%B8%8A%E8%B6%8A-new-open%E3%80%91%E6%9C%AC%E5%A0%B4%E3%82%B9%E3%83%91%E3%82%A4%E3%82%B9%E3%81%8C%E5%8A%B9%E3%81%8F%E3%83%8D%E3%83%91%E3%83%BC%E3%83%AB%E6%96%99%E7%90%86%E3%80%8C%E3%82%AF/"
+          }
+        }
+      ],
+      "status": "統合候補・全国マスタ未照合",
+      "github_match_type": "not-found-by-name",
+      "github_match": [],
+      "has_address": false,
+      "ready_for_publication": false
+    },
+    {
+      "name": "ホテル飛鳥（オーダービュッフェプラン）",
+      "records": [
+        {
+          "batch": 168,
+          "position": 3,
+          "data": {
+            "name": "ホテル飛鳥（オーダービュッフェプラン）",
+            "area": "新潟県長岡市寺泊野積",
+            "order_type": "2025-10-29からモバイルオーダー導入との公式案内",
+            "prior_order": "注文用紙",
+            "staff_order": "未確認",
+            "paper_order_current": "未確認",
+            "registration": "未確認",
+            "source": "https://hotel-asuka.jp/2158/"
+          }
+        }
+      ],
+      "status": "統合候補・全国マスタ未照合",
+      "github_match_type": "not-found-by-name",
+      "github_match": [],
+      "has_address": false,
+      "ready_for_publication": false
+    },
+    {
+      "name": "関屋 福来亭",
+      "records": [
+        {
+          "batch": 168,
+          "position": 4,
+          "data": {
+            "name": "関屋 福来亭",
+            "area": "新潟県新潟市",
+            "ticket_machine": true,
+            "5000_yen_bill": false,
+            "10000_yen_bill": false,
+            "change_method": "未確認",
+            "evidence_date": "2026-07",
+            "source": "https://tabelog.com/niigata/A1501/A150101/15025561/dtlrvwlst/B532243649/"
+          }
+        }
+      ],
+      "status": "統合候補・全国マスタ未照合",
+      "github_match_type": "not-found-by-name",
+      "github_match": [],
+      "has_address": false,
+      "ready_for_publication": false
+    },
+    {
+      "name": "らーめん みずさわ 燕三条店",
+      "records": [
+        {
+          "batch": 168,
+          "position": 5,
+          "data": {
+            "name": "らーめん みずさわ 燕三条店",
+            "area": "新潟県燕三条地域",
+            "ticket_machine": true,
+            "accepted_bills": "1000円・2000円（新紙幣対応との過去の口コミ）",
+            "5000_10000": "両替機利用との過去の口コミ",
+            "current_status": "要再確認",
+            "source": "https://tabelog.com/niigata/A1501/A150102/15022881/dtlrvwlst/B489015250/"
+          }
+        }
+      ],
+      "status": "統合候補・全国マスタ未照合",
+      "github_match_type": "normalized-name",
+      "github_match": [
+        {
+          "id": "NII-REC-20261205-092",
+          "name": "らーめん みずさわ 燕三条店",
+          "address": "燕市井土巻3-88"
+        }
+      ],
+      "has_address": false,
+      "ready_for_publication": false
+    },
+    {
+      "name": "食堂 ミサ ピア万代店",
+      "records": [
+        {
+          "batch": 168,
+          "position": 6,
+          "data": {
+            "name": "食堂 ミサ ピア万代店",
+            "area": "新潟県新潟市",
+            "ticket_machine": true,
+            "new_banknotes_accepted": "2024-12時点で非対応。現在は不明",
+            "staff_change": "2024-12の利用記録では可能",
+            "evidence_date": "2024-12-05",
+            "source": "https://tabelog.com/niigata/A1501/A150101/15023825/dtlrvwlst/B496814220/"
+          }
+        }
+      ],
+      "status": "統合候補・全国マスタ未照合",
+      "github_match_type": "not-found-by-name",
+      "github_match": [],
+      "has_address": false,
+      "ready_for_publication": false
+    },
+    {
+      "name": "らーめん亭 松茶屋",
+      "records": [
+        {
+          "batch": 169,
+          "position": 1,
+          "data": {
+            "name": "らーめん亭 松茶屋",
+            "address": "新潟県妙高市柳井田町4-11-23",
+            "order": "卓上QRスマホ注文",
+            "staff_order": "可能との2026年頃の個人訪問記録",
+            "line_friend_required": "未確認",
+            "web_registration_required": "未確認",
+            "confidence": "個人ブログによる観察・公式未確認",
+            "source": "https://8446.blog.fc2.com/blog-entry-6650.html"
+          }
+        }
+      ],
+      "status": "統合候補・全国マスタ未照合",
+      "github_match_type": "possible-alias",
+      "github_match": [
+        {
+          "id": "NII-26-002",
+          "name": "松茶屋",
+          "address": "新潟県妙高市柳井田町4-11-23"
+        }
+      ],
+      "has_address": true,
+      "ready_for_publication": false
+    },
+    {
+      "name": "サイゼリヤ イオンスタイル新潟黒埼店",
+      "records": [
+        {
+          "batch": 169,
+          "position": 2,
+          "data": {
+            "name": "サイゼリヤ イオンスタイル新潟黒埼店",
+            "address": "新潟県新潟市西区山田19-1 イオンスタイル黒埼2F",
+            "order": "QRセルフ注文",
+            "staff_order": "可能との2025年7月訪問口コミ",
+            "line_friend_required": "未確認・LINE注文の証拠なし",
+            "confidence": "個人口コミ・現行運用未確認",
+            "source": "https://map.yahoo.co.jp/v3/place/iUOdi64eLu6/review/mLMVi0YQQPOW95wOBtrHkw"
+          }
+        }
+      ],
+      "status": "統合候補・全国マスタ未照合",
+      "github_match_type": "normalized-name",
+      "github_match": [
+        {
+          "id": "NII-ROUND-20261205-B-002",
+          "name": "サイゼリヤ イオンスタイル新潟黒埼店",
+          "address": "新潟県新潟市西区山田（詳細番地要確認）"
+        }
+      ],
+      "has_address": true,
+      "ready_for_publication": false
+    },
+    {
+      "name": "だるまや NIIGATA BASE",
+      "records": [
+        {
+          "batch": 169,
+          "position": 3,
+          "data": {
+            "name": "だるまや NIIGATA BASE",
+            "address": "新潟県新潟市中央区花園1-1-1 CoCoLo新潟",
+            "order": "券売機",
+            "ticket_machine_card_payment": "不可との2026年6月訪問口コミ",
+            "staff_credit_card_checkout": "店員への申出で可能との伝聞（実決済未検証）",
+            "confidence": "個人口コミ・要店頭確認",
+            "sources": [
+              "https://tabelog.com/niigata/A1501/A150101/15023802/dtlrvwlst/B529662167/",
+              "https://darumaya-group.jp/shop/darumaya.php"
+            ]
+          }
+        }
+      ],
+      "status": "統合候補・全国マスタ未照合",
+      "github_match_type": "normalized-name",
+      "github_match": [
+        {
+          "id": "NII-R20261205-D-001",
+          "name": "だるまや NIIGATA BASE",
+          "address": "新潟県新潟市中央区花園1-1-1 CoCoLo新潟 EAST SIDE 2F"
+        }
+      ],
+      "has_address": true,
+      "ready_for_publication": false
+    },
+    {
+      "name": "オレたちのラーメンちょび吉",
+      "records": [
+        {
+          "batch": 169,
+          "position": 4,
+          "data": {
+            "name": "オレたちのラーメンちょび吉",
+            "address": "新潟県新潟市中央区春日町3-4",
+            "listing": "新規登録保留",
+            "reason": "食べログに掲載保留表示。別名「ちょび吉２」（東区）とは別店舗",
+            "ticket_machine": "過去の訪問口コミで確認",
+            "high_value_bills": "使用不可との古い訪問口コミ",
+            "staff_change": "可能との古い口コミ",
+            "confidence": "営業未確認・現行仕様として扱わない",
+            "source": "https://tabelog.com/niigata/A1501/A150101/15011072/"
+          }
+        }
+      ],
+      "status": "新規登録保留",
+      "github_match_type": "normalized-name",
+      "github_match": [
+        {
+          "id": "NII-WEB-20261205-006",
+          "name": "オレたちのラーメンちょび吉",
+          "address": "新潟県新潟市中央区春日町3-4"
+        }
+      ],
+      "has_address": true,
+      "ready_for_publication": false
+    },
+    {
+      "name": "麺処祥吉",
+      "records": [
+        {
+          "batch": 169,
+          "position": 5,
+          "data": {
+            "name": "麺処祥吉",
+            "address": "新潟県十日町市寿町1-1-21",
+            "listing": "新規登録保留",
+            "reason": "食べログ掲載保留",
+            "ticket_machine": "2024年11月時点利用口コミ",
+            "new_banknotes": "2024年11月は非対応",
+            "staff_change": "旧札への両替を受けたとの2024年11月口コミ",
+            "confidence": "古い仕様・現行営業未確認",
+            "source": "https://tabelog.com/niigata/A1504/A150403/15024212/"
+          }
+        }
+      ],
+      "status": "新規登録保留",
+      "github_match_type": "normalized-name",
+      "github_match": [
+        {
+          "id": "NII-REC-20261205-040",
+          "name": "麺処祥吉",
+          "address": "十日町市"
+        }
+      ],
+      "has_address": true,
+      "ready_for_publication": false
+    },
+    {
+      "name": "海老寿 DELUX",
+      "records": [
+        {
+          "batch": 169,
+          "position": 6,
+          "data": {
+            "name": "海老寿 DELUX",
+            "area": "新潟市",
+            "order": "2026年10月訪問口コミでは現金払いは券売機",
+            "cashless_order_path": "未確認",
+            "bill_denomination": "未確認",
+            "confidence": "訪問口コミ。現金用券売機という事実のみ",
+            "source": "https://tabelog.com/niigata/A1501/A150101/15016693/dtlrvwlst/B536870002/"
+          }
+        }
+      ],
+      "status": "統合候補・全国マスタ未照合",
+      "github_match_type": "normalized-name",
+      "github_match": [
+        {
+          "id": "NII-REC-20261205-071",
+          "name": "海老寿 DELUX",
+          "address": "新潟県新潟市中央区西厩島町2337-1"
+        }
+      ],
+      "has_address": false,
+      "ready_for_publication": false
+    },
+    {
+      "name": "せきとり 女池店",
+      "records": [
+        {
+          "batch": 170,
+          "position": 1,
+          "data": {
+            "name": "せきとり 女池店",
+            "area": "新潟県新潟市中央区女池",
+            "order_type": "初回は店員への口頭注文、追加は卓上QRからスマホ注文との訪問記録",
+            "initial_staff_order": true,
+            "additional_staff_order": "未確認（訪問記録では追加はQR注文と説明）",
+            "line_friend_required": "未確認・LINE注文と断定しない",
+            "payment": "当時の訪問記録にカード・電子マネー・QR決済可の記述",
+            "evidence": "個人の訪問口コミ",
+            "source": "https://map.yahoo.co.jp/v3/place/8VmpK7TWvKk/review/jhoG6sWdQES_CkyxpVCVkg",
+            "current_status": "要再確認"
+          }
+        }
+      ],
+      "status": "統合候補・全国マスタ未照合",
+      "github_match_type": "not-found-by-name",
+      "github_match": [],
+      "has_address": false,
+      "ready_for_publication": false
+    },
+    {
+      "name": "銀だこ ハイボール酒場 新潟駅前店",
+      "records": [
+        {
+          "batch": 170,
+          "position": 2,
+          "data": {
+            "name": "銀だこ ハイボール酒場 新潟駅前店",
+            "address": "新潟県新潟市中央区弁天1-3-29",
+            "order_type": "QR注文と口頭注文の併用",
+            "staff_order": true,
+            "payment": "店舗掲載欄にQR会計・PayPay利用例。カード不可、電子マネー可の記載もあり",
+            "cash_accepted": "未確認",
+            "line_friend_required": "未確認・LINE注文の証拠なし",
+            "source": "https://tabelog.com/niigata/A1501/A150101/15023291/",
+            "current_status": "現行運用要再確認"
+          }
+        }
+      ],
+      "status": "統合候補・全国マスタ未照合",
+      "github_match_type": "normalized-name",
+      "github_match": [
+        {
+          "id": "NII-REC-20261205-062",
+          "name": "銀だこハイボール酒場 新潟駅前店",
+          "address": "新潟市中央区弁天1-3-29"
+        }
+      ],
+      "has_address": true,
+      "ready_for_publication": false
+    },
+    {
+      "name": "AY food＆wine cafe＆sweets",
+      "records": [
+        {
+          "batch": 170,
+          "position": 3,
+          "data": {
+            "name": "AY food＆wine cafe＆sweets",
+            "area": "新潟県新潟市",
+            "order_type": "QR注文と店主への直接口頭注文",
+            "staff_order": true,
+            "evidence_date": "2026-09",
+            "line_friend_required": "未確認・LINE注文の証拠なし",
+            "source": "https://tabelog.com/niigata/A1501/A150101/15023954/dtlrvwlst/B535727522/",
+            "confidence": "2026年9月の個人訪問口コミ"
+          }
+        }
+      ],
+      "status": "統合候補・全国マスタ未照合",
+      "github_match_type": "normalized-name",
+      "github_match": [
+        {
+          "id": "NII-26-001",
+          "name": "AY food＆wine cafe＆sweets",
+          "address": "新潟県新潟市東区粟山1-22-1"
+        }
+      ],
+      "has_address": false,
+      "ready_for_publication": false
+    },
+    {
+      "name": "四季彩 新潟駅前店",
+      "records": [
+        {
+          "batch": 170,
+          "position": 4,
+          "data": {
+            "name": "四季彩 新潟駅前店",
+            "area": "新潟県新潟市中央区天神",
+            "order_type": "紙メニューから初回口頭注文、以後QR注文との個人訪問記録",
+            "initial_staff_order": true,
+            "additional_staff_order": "未確認",
+            "payment": "2026年7月訪問記録でPayPayとクレジットカード利用可",
+            "line_friend_required": "未確認・LINE注文の証拠なし",
+            "evidence_date": "2026-07",
+            "source": "https://map.yahoo.co.jp/v3/place/dNIVTzaC8dY/review/v53OrOKWT9ifxuxZGX8fVA"
+          }
+        }
+      ],
+      "status": "統合候補・全国マスタ未照合",
+      "github_match_type": "normalized-name",
+      "github_match": [
+        {
+          "id": "NII-REC-20261205-085",
+          "name": "四季彩 新潟駅前店",
+          "address": ""
+        }
+      ],
+      "has_address": false,
+      "ready_for_publication": false
+    },
+    {
+      "name": "煮干し中華八",
+      "records": [
+        {
+          "batch": 170,
+          "position": 6,
+          "data": {
+            "name": "煮干し中華八",
+            "record_type": "券売機の過去履歴・現行仕様としない",
+            "historical_fact": "2024-07-03の新潟ニュースNSTの取材時、新紙幣非対応。運営側は券売機交換・キャッシュレス対応の意向",
+            "current_new_banknotes": "未確認",
+            "current_cashless": "未確認",
+            "source": "https://news.nsttv.com/post/20240703-00000006-nst/"
+          }
+        }
+      ],
+      "status": "過去設備履歴（現行分類不可）",
+      "github_match_type": "not-found-by-name",
+      "github_match": [],
+      "has_address": false,
+      "ready_for_publication": false
+    },
+    {
+      "name": "壱真（長岡市）",
+      "records": [
+        {
+          "batch": 170,
+          "position": 7,
+          "data": {
+            "name": "壱真（長岡市）",
+            "record_type": "券売機の過去履歴・現行仕様としない",
+            "historical_fact": "2024-07-04のテレビ報道では新紙幣を旧紙幣に両替して対応",
+            "current_new_banknotes": "未確認",
+            "current_change": "未確認",
+            "source": "https://www.youtube.com/watch?v=rEylJRchvZE"
+          }
+        }
+      ],
+      "status": "過去設備履歴（現行分類不可）",
+      "github_match_type": "not-found-by-name",
+      "github_match": [],
+      "has_address": false,
+      "ready_for_publication": false
+    },
+    {
+      "name": "炭火と煮込み ひとたらし 万代店",
+      "records": [
+        {
+          "batch": 171,
+          "position": 1,
+          "data": {
+            "name": "炭火と煮込み ひとたらし 万代店",
+            "area": "新潟市中央区・万代周辺",
+            "order_type": "卓上QR注文",
+            "staff_order": "QR読み取り先でエラー発生時、口頭注文を実際に受け付け",
+            "staff_scope": "障害時の対応を確認。平常時全メニュー口頭可とは断定しない",
+            "line_friend_required": "未確認",
+            "evidence_date": "2026-08-04公開",
+            "evidence_strength": "個人利用記録",
+            "source": "https://niigatalife.hatenablog.jp/entry/2026/08/04/175000",
+            "duplicate_name_in_batches_167_170": false
+          }
+        }
+      ],
+      "status": "統合候補・全国マスタ未照合",
+      "github_match_type": "normalized-name",
+      "github_match": [
+        {
+          "id": "NII-REC-20261205-084",
+          "name": "炭火と煮込み ひとたらし 万代店",
+          "address": ""
+        }
+      ],
+      "has_address": false,
+      "ready_for_publication": false
+    },
+    {
+      "name": "さかなや道場 新潟駅前1号店",
+      "records": [
+        {
+          "batch": 171,
+          "position": 2,
+          "data": {
+            "name": "さかなや道場 新潟駅前1号店",
+            "area": "新潟市中央区・新潟駅周辺",
+            "order_type": "卓上QR注文",
+            "staff_order": "QRメニューにない料理を口頭注文できた",
+            "staff_scope": "掲載外メニューに限定して実績あり。全品口頭対応は未確認",
+            "line_friend_required": "未確認",
+            "evidence_date": "2026-09-19来店",
+            "evidence_strength": "利用者口コミ",
+            "source": "https://www.hotpepper.jp/strJ000724234/report/detail_om0002808309_rn20260920A11465/",
+            "duplicate_name_in_batches_167_170": false
+          }
+        }
+      ],
+      "status": "統合候補・全国マスタ未照合",
+      "github_match_type": "normalized-name",
+      "github_match": [
+        {
+          "id": "NII-REC-20261205-086",
+          "name": "さかなや道場 新潟駅前1号店",
+          "address": ""
+        }
+      ],
+      "has_address": false,
+      "ready_for_publication": false
+    },
+    {
+      "name": "カプリチョーザ 新潟万代シティ店",
+      "records": [
+        {
+          "batch": 171,
+          "position": 3,
+          "data": {
+            "name": "カプリチョーザ 新潟万代シティ店",
+            "area": "新潟市中央区・万代",
+            "order_type": "スマホQR注文",
+            "staff_order": "店員が客の注文変更に対応したという観察",
+            "staff_scope": "注文の変更に限定。最初から口頭注文可能とは判断しない",
+            "line_friend_required": "未確認",
+            "evidence_date": "2026-09-11頃",
+            "evidence_strength": "利用者口コミ",
+            "source": "https://www.hotpepper.jp/strJ000331619/report/detail_om0003048444_rn20260911A07111/",
+            "duplicate_name_in_batches_167_170": false
+          }
+        }
+      ],
+      "status": "統合候補・全国マスタ未照合",
+      "github_match_type": "not-found-by-name",
+      "github_match": [],
+      "has_address": false,
+      "ready_for_publication": false
+    },
+    {
+      "name": "越後のうまいもん小屋 蒲原甚八",
+      "records": [
+        {
+          "batch": 171,
+          "position": 4,
+          "data": {
+            "name": "越後のうまいもん小屋 蒲原甚八",
+            "area": "新潟市",
+            "order_type": "QR注文可能",
+            "staff_order": "口頭注文にも快く対応",
+            "staff_scope": "一般の口頭注文対応を2026年8月利用記録で確認",
+            "line_friend_required": "未確認",
+            "evidence_date": "2026-08-11来店",
+            "evidence_strength": "利用者口コミ",
+            "source": "https://www.hotpepper.jp/strJ001154243/report/detail_om0001265402_rn20260820A09857/",
+            "duplicate_name_in_batches_167_170": false
+          }
+        }
+      ],
+      "status": "統合候補・全国マスタ未照合",
+      "github_match_type": "normalized-name",
+      "github_match": [
+        {
+          "id": "NII-26-003",
+          "name": "越後のうまいもん小屋 蒲原甚八",
+          "address": ""
+        }
+      ],
+      "has_address": false,
+      "ready_for_publication": false
+    },
+    {
+      "name": "東横 新潟駅前店",
+      "records": [
+        {
+          "batch": 171,
+          "position": 5,
+          "data": {
+            "name": "東横 新潟駅前店",
+            "area": "新潟市中央区・新潟駅周辺",
+            "order_type": "食券券売機",
+            "staff_order": "券売機がQR決済非対応のため、QR決済希望時は口頭注文可という利用記録",
+            "payment": "QRコード決済の券売機対応なし。店員経由支払いの可否・利用可能なQR決済ブランドは現行再確認",
+            "bill_support": "未確認",
+            "line_friend_required": "該当なし（券売機）",
+            "evidence_date": "2026-10訪問と表示された口コミ",
+            "evidence_strength": "利用者口コミ・検索結果",
+            "source": "https://tabelog.com/niigata/A1501/A150101/15022976/dtlrvwlst/",
+            "duplicate_name_in_batches_167_170": false
+          }
+        }
+      ],
+      "status": "統合候補・全国マスタ未照合",
+      "github_match_type": "normalized-name",
+      "github_match": [
+        {
+          "id": "NII-REC-20261205-089",
+          "name": "東横 新潟駅前店",
+          "address": "新潟市中央区花園1-3-10"
+        }
+      ],
+      "has_address": false,
+      "ready_for_publication": false
+    },
+    {
+      "name": "豚と野菜らーめん ベジ太郎",
+      "records": [
+        {
+          "batch": 171,
+          "position": 6,
+          "data": {
+            "name": "豚と野菜らーめん ベジ太郎",
+            "area": "新潟市東区逢谷内",
+            "order_type": "券売機で食券＋紙の好み記入",
+            "cash": "2026年5月の口コミで旧千円札のみ受付。店員による両替あり",
+            "bill_support": "旧千円札のみとの利用者記録。高額紙幣・新紙幣は両替を要すると見られるが最新は要確認",
+            "staff_order": "紙で注文の好みを指定、全品口頭注文は未確認",
+            "evidence_date": "2026-05-06来店",
+            "evidence_strength": "利用者口コミ",
+            "source": "https://map.yahoo.co.jp/v3/place/6F2QiePQ8WU/review/qCjRfWKXQ7qIz417Fg5rMw",
+            "duplicate_name_in_batches_167_170": false
+          }
+        }
+      ],
+      "status": "統合候補・全国マスタ未照合",
+      "github_match_type": "not-found-by-name",
+      "github_match": [],
+      "has_address": false,
+      "ready_for_publication": false
+    },
+    {
+      "name": "旬彩食堂 みち乃／炭火焼き道-michi-",
+      "records": [
+        {
+          "batch": 172,
+          "position": 1,
+          "data": {
+            "name": "旬彩食堂 みち乃／炭火焼き道-michi-",
+            "prefecture": "新潟県",
+            "city": "長岡市",
+            "address": "新潟県長岡市堀金1-4-26",
+            "order_classification": "qr_and_staff",
+            "evidence": "2026年9月更新ランチ案内にスタッフ呼び出し注文。2025年3月にQRとスタッフ直接注文確認。2026年3月昼夜二業態へ変更。",
+            "source_url": "https://www.hotpepper.jp/strJ004090813/lunch/",
+            "evidence_date": "2026-09-02",
+            "confidence": "supported_with_recent_listing",
+            "open_questions": "LINE登録は未確認",
+            "line_friend_required": null,
+            "web_account_required": null,
+            "all_orders_orally_possible": null
+          }
+        }
+      ],
+      "status": "統合候補・全国マスタ未照合",
+      "github_match_type": "possible-alias",
+      "github_match": [
+        {
+          "id": "NII-REC-20261205-052",
+          "name": "旬彩食堂 みち乃",
+          "address": "長岡市堀金"
+        }
+      ],
+      "has_address": true,
+      "ready_for_publication": false
+    },
+    {
+      "name": "極力手作り食堂 一の家",
+      "records": [
+        {
+          "batch": 172,
+          "position": 2,
+          "data": {
+            "name": "極力手作り食堂 一の家",
+            "prefecture": "新潟県",
+            "city": "柏崎市",
+            "address": "新潟県柏崎市東長浜町3-22",
+            "order_classification": "customer_smartphone_order",
+            "evidence": "2026年6月の柏崎日報記事にスマホによるモバイルオーダー導入記載。旧ビストロ・クーマカッツから業態変更。",
+            "source_url": "https://www.nippo-kashiwazaki.co.jp/9379/",
+            "evidence_date": "2026-06-01",
+            "confidence": "reported",
+            "open_questions": "店員への口頭代替、LINE登録、支払方法未確認",
+            "line_friend_required": null,
+            "web_account_required": null,
+            "all_orders_orally_possible": null
+          }
+        }
+      ],
+      "status": "統合候補・全国マスタ未照合",
+      "github_match_type": "normalized-name",
+      "github_match": [
+        {
+          "id": "NII-REC-20261205-054",
+          "name": "極力手作り食堂 一の家",
+          "address": "柏崎市東長浜町3-22"
+        }
+      ],
+      "has_address": true,
+      "ready_for_publication": false
+    },
+    {
+      "name": "焼鳥 どん 新潟長岡店",
+      "records": [
+        {
+          "batch": 172,
+          "position": 3,
+          "data": {
+            "name": "焼鳥 どん 新潟長岡店",
+            "prefecture": "新潟県",
+            "city": "長岡市",
+            "address": "新潟県長岡市城内町2-甲749-11",
+            "order_classification": "oral_order_observed",
+            "evidence": "2026年2月訪問の口コミで高齢者グループが口頭注文したとの報告。カード可・QR決済不可という店舗欄。",
+            "source_url": "https://tabelog.com/niigata/A1502/A150201/15024916/dtlrvwlst/B524659915/?type=0",
+            "evidence_date": "2026-02",
+            "confidence": "review_single",
+            "open_questions": "常時口頭受付か未確認。注文用QRの仕様未確定",
+            "line_friend_required": null,
+            "web_account_required": null,
+            "all_orders_orally_possible": null
+          }
+        }
+      ],
+      "status": "統合候補・全国マスタ未照合",
+      "github_match_type": "normalized-name",
+      "github_match": [
+        {
+          "id": "NII-REC-20261205-002",
+          "name": "焼鳥 どん 新潟長岡店",
+          "address": ""
+        }
+      ],
+      "has_address": true,
+      "ready_for_publication": false
+    },
+    {
+      "name": "中華蕎麦 たか橋",
+      "records": [
+        {
+          "batch": 172,
+          "position": 4,
+          "data": {
+            "name": "中華蕎麦 たか橋",
+            "prefecture": "新潟県",
+            "city": "柏崎市",
+            "address": "新潟県柏崎市豊町1-18",
+            "order_classification": "qr_error_oral_fallback",
+            "evidence": "2026年9月口コミでQR反応せず口頭注文した旨。",
+            "source_url": "https://tabelog.com/niigata/A1502/A150202/15024640/",
+            "evidence_date": "2026-09",
+            "confidence": "review_single",
+            "open_questions": "通常時の口頭注文可否未確認",
+            "line_friend_required": null,
+            "web_account_required": null,
+            "all_orders_orally_possible": null
+          }
+        }
+      ],
+      "status": "統合候補・全国マスタ未照合",
+      "github_match_type": "normalized-name",
+      "github_match": [
+        {
+          "id": "NII-REC-20261205-055",
+          "name": "中華蕎麦 たか橋",
+          "address": "新潟県柏崎市豊町1-18"
+        }
+      ],
+      "has_address": true,
+      "ready_for_publication": false
+    },
+    {
+      "name": "海鮮ダイニング まぐろや はなの夢 ホテルルートインコート柏崎店",
+      "records": [
+        {
+          "batch": 172,
+          "position": 5,
+          "data": {
+            "name": "海鮮ダイニング まぐろや はなの夢 ホテルルートインコート柏崎店",
+            "prefecture": "新潟県",
+            "city": "柏崎市",
+            "address": "新潟県柏崎市",
+            "order_classification": "mobile_order",
+            "evidence": "予約情報サイトで卓上QRスマホオーダー導入、QR決済各種可。",
+            "source_url": "https://www.hotpepper.jp/strJ000335940/",
+            "evidence_date": "2026",
+            "confidence": "listed",
+            "open_questions": "LINE登録要否・スマホ不要の注文方法未確認",
+            "line_friend_required": null,
+            "web_account_required": null,
+            "all_orders_orally_possible": null
+          }
+        }
+      ],
+      "status": "統合候補・全国マスタ未照合",
+      "github_match_type": "not-found-by-name",
+      "github_match": [],
+      "has_address": true,
+      "ready_for_publication": false
+    },
+    {
+      "name": "鯛乃や",
+      "records": [
+        {
+          "batch": 172,
+          "position": 6,
+          "data": {
+            "name": "鯛乃や",
+            "prefecture": "新潟県",
+            "city": "柏崎市",
+            "address": "新潟県柏崎市半田1-1-8 柏崎魚市場",
+            "order_classification": "payment_cash_only_candidate",
+            "evidence": "店舗情報でカード・電子マネー・QR不可。2026年7月訪問あり。",
+            "source_url": "https://tabelog.com/niigata/A1502/A150202/15022996/",
+            "evidence_date": "2026-07",
+            "confidence": "listed_payment_recheck",
+            "open_questions": "他決済の導入可能性を再確認。注文方法未確認",
+            "line_friend_required": null,
+            "web_account_required": null,
+            "all_orders_orally_possible": null
+          }
+        }
+      ],
+      "status": "統合候補・全国マスタ未照合",
+      "github_match_type": "not-found-by-name",
+      "github_match": [],
+      "has_address": true,
+      "ready_for_publication": false
+    },
+    {
+      "name": "日本海とうまい酒 あか佐渡",
+      "records": [
+        {
+          "batch": 172,
+          "position": 7,
+          "data": {
+            "name": "日本海とうまい酒 あか佐渡",
+            "prefecture": "新潟県",
+            "city": "長岡市",
+            "address": "新潟県長岡市城内町1-611-1 CoCoLo長岡 1F",
+            "order_classification": "mobile_order_review",
+            "evidence": "2026年3月開業。口コミ一覧要約にモバイルオーダー記載。カード・電子マネー・QR決済可。",
+            "source_url": "https://tabelog.com/niigata/A1502/A150201/15025334/",
+            "evidence_date": "2026",
+            "confidence": "weak_review_and_listing",
+            "open_questions": "モバイルオーダーの詳細、口頭代替は未確認",
+            "line_friend_required": null,
+            "web_account_required": null,
+            "all_orders_orally_possible": null
+          }
+        }
+      ],
+      "status": "統合候補・全国マスタ未照合",
+      "github_match_type": "normalized-name",
+      "github_match": [
+        {
+          "id": "NII-REC-20261205-005",
+          "name": "日本海とうまい酒 あか佐渡",
+          "address": ""
+        }
+      ],
+      "has_address": true,
+      "ready_for_publication": false
+    },
+    {
+      "name": "焼とりやじま 東大通店",
+      "records": [
+        {
+          "batch": 173,
+          "position": 1,
+          "data": {
+            "name": "焼とりやじま 東大通店",
+            "address": "新潟県佐渡市東大通866-1",
+            "region": "佐渡市",
+            "category": "スマホQR注文＋店員呼出あり",
+            "order_method": "卓上QRからスマホ注文（2025年5月訪問記録）",
+            "staff_call": "インターホンでスタッフを呼べる。売切れの確認等で店員対応の事例あり",
+            "oral_order": "一般料理を全件口頭注文できるか未確認",
+            "line_friend_required": "未確認",
+            "web_member_required": "未確認",
+            "payment": "第三者掲載でカード・電子マネー・QR決済不可。現在の現金限定は未確定",
+            "status": "2026年検索時公式店情報あり",
+            "confidence": "注文：2025年利用記録／営業：公式掲載",
+            "sources": [
+              "https://tabelog.com/niigata/A1501/A150103/15010985/dtlrvwlst/B507404371/",
+              "https://yajima.world/",
+              "https://tabelog.com/niigata/A1501/A150103/15010985/"
+            ],
+            "followup": "スタッフ呼出が注文代行になるか、現行決済を確認。本店とは別店舗"
+          }
+        }
+      ],
+      "status": "統合候補・全国マスタ未照合",
+      "github_match_type": "normalized-name",
+      "github_match": [
+        {
+          "id": "NII-REC-20261205-067",
+          "name": "焼とりやじま 東大通店",
+          "address": "新潟県佐渡市東大通866-1"
+        }
+      ],
+      "has_address": true,
+      "ready_for_publication": false
+    },
+    {
+      "name": "焼肉 赤ちょうちん",
+      "records": [
+        {
+          "batch": 173,
+          "position": 2,
+          "data": {
+            "name": "焼肉 赤ちょうちん",
+            "address": "新潟県佐渡市河原田諏訪町208-82",
+            "region": "佐渡市",
+            "category": "スマホQR注文＋呼び鈴あり",
+            "order_method": "QRを読み取ってスマホで注文（2026年5月訪問）",
+            "staff_call": "スマホ操作が分からない時にベルで店員を呼べる",
+            "oral_order": "注文代行・全件口頭注文の可否は未確認",
+            "line_friend_required": "未確認",
+            "web_member_required": "未確認",
+            "payment": "未確認",
+            "status": "2026年5月来店記録あり",
+            "confidence": "2026年利用記録",
+            "sources": [
+              "https://tabelog.com/niigata/A1501/A150103/15011714/dtlrvwlst/?type=0"
+            ],
+            "followup": "呼び鈴後にスマホなしで注文可能か"
+          }
+        }
+      ],
+      "status": "統合候補・全国マスタ未照合",
+      "github_match_type": "normalized-name",
+      "github_match": [
+        {
+          "id": "NII-REC-20261205-066",
+          "name": "焼肉 赤ちょうちん",
+          "address": "新潟県佐渡市河原田諏訪町208-82"
+        }
+      ],
+      "has_address": true,
+      "ready_for_publication": false
+    },
+    {
+      "name": "キッチン よろこんで 原黒店",
+      "records": [
+        {
+          "batch": 173,
+          "position": 3,
+          "data": {
+            "name": "キッチン よろこんで 原黒店",
+            "address": "新潟県佐渡市原黒109",
+            "region": "佐渡市",
+            "category": "スマホQR注文",
+            "order_method": "卓上QR注文（2026年7・9・10月の利用記録）",
+            "staff_call": "未確認",
+            "oral_order": "未確認",
+            "line_friend_required": "未確認",
+            "web_member_required": "未確認",
+            "payment": "カード・電子マネー・QR決済可との店舗掲載あり",
+            "status": "2026年10月来店記録あり",
+            "confidence": "2026年複数利用記録",
+            "sources": [
+              "https://tabelog.com/niigata/A1501/A150103/15020064/dtlrvwlst/",
+              "https://tabelog.com/niigata/A1501/A150103/15020064/"
+            ],
+            "followup": "LINE/WEB登録、口頭注文の可否"
+          }
+        }
+      ],
+      "status": "統合候補・全国マスタ未照合",
+      "github_match_type": "normalized-name",
+      "github_match": [
+        {
+          "id": "NII-REC-20261205-068",
+          "name": "キッチン よろこんで 原黒店",
+          "address": "新潟県佐渡市原黒109"
+        }
+      ],
+      "has_address": true,
+      "ready_for_publication": false
+    },
+    {
+      "name": "炭火ステーキ重 月夜に米と牛",
+      "records": [
+        {
+          "batch": 173,
+          "position": 4,
+          "data": {
+            "name": "炭火ステーキ重 月夜に米と牛",
+            "address": "新潟県南魚沼市山崎新田95-6",
+            "region": "南魚沼市",
+            "category": "スマホなしでタブレット注文可＋現金必須",
+            "order_method": "卓上タブレットによる注文。口コミではバーコードからの注文にも言及",
+            "staff_call": "未確認",
+            "oral_order": "未確認（スマホなしでも卓上タブレットを使える）",
+            "line_friend_required": "タブレット利用時には不要／スマホ注文経路は未確認",
+            "web_member_required": "タブレット利用時には不要／スマホ注文経路は未確認",
+            "payment": "公式Q&Aに現金のみと明記。利用記録では現金専用セルフレジ",
+            "status": "2026年時点で公式サイト掲載、利用記録あり",
+            "confidence": "現金：公式明記／タブレット：複数利用記録",
+            "sources": [
+              "https://tukiyonikometousi.com/",
+              "https://tukiyonikometousi.com/voice/"
+            ],
+            "history": "初期には入口券売機＋キャッシュレス対応との古い口コミがあるが、後に廃止され現金のみのセルフレジへ変更",
+            "followup": "セルフレジの紙幣対応と店員両替"
+          }
+        }
+      ],
+      "status": "統合候補・全国マスタ未照合",
+      "github_match_type": "normalized-name",
+      "github_match": [
+        {
+          "id": "niigata-tsukiyo-20261205",
+          "name": "炭火ステーキ重 月夜に米と牛",
+          "address": "新潟県南魚沼市山崎新田95-6"
+        }
+      ],
+      "has_address": true,
+      "ready_for_publication": false
+    },
+    {
+      "name": "ちゃわんめし たっぽ家",
+      "records": [
+        {
+          "batch": 173,
+          "position": 5,
+          "data": {
+            "name": "ちゃわんめし たっぽ家",
+            "address": "新潟県南魚沼市下一日市855 道の駅南魚沼 雪あかり",
+            "region": "南魚沼市",
+            "category": "現金必須候補",
+            "order_method": "未確認",
+            "staff_call": "未確認",
+            "oral_order": "未確認",
+            "line_friend_required": "未確認",
+            "web_member_required": "未確認",
+            "payment": "2026年9月来店口コミで現金のみ、店舗掲載でもカード・電子マネー・QR決済不可",
+            "status": "2026年9月来店記録あり",
+            "confidence": "現金のみ：2026年口コミと掲載情報の整合",
+            "sources": [
+              "https://tabelog.com/niigata/A1504/A150402/15012980/dtlrvwlst/B536149429/"
+            ],
+            "followup": "注文方式、現金券売機の有無、高額紙幣と両替"
+          }
+        }
+      ],
+      "status": "統合候補・全国マスタ未照合",
+      "github_match_type": "normalized-name",
+      "github_match": [
+        {
+          "id": "niigata-tappoya-20261205",
+          "name": "ちゃわんめし たっぽ家",
+          "address": "新潟県南魚沼市下一日市855 道の駅南魚沼内"
+        }
+      ],
+      "has_address": true,
+      "ready_for_publication": false
+    },
+    {
+      "name": "三面川ドライブイン",
+      "records": [
+        {
+          "batch": 174,
+          "position": 1,
+          "data": {
+            "name": "三面川ドライブイン",
+            "city": "村上市",
+            "address": "新潟県村上市塩野町",
+            "order_method": "紙・壁メニューを見て口頭注文",
+            "staff_order": "confirmed",
+            "payment": "現金のみ（訪問記事）",
+            "banknotes": "未確認",
+            "confidence": "2026年公開の訪問記事",
+            "sources": [
+              "https://ramen-muscle.com/82804.html/"
+            ]
+          }
+        }
+      ],
+      "status": "統合候補・全国マスタ未照合",
+      "github_match_type": "not-found-by-name",
+      "github_match": [],
+      "has_address": true,
+      "ready_for_publication": false
+    },
+    {
+      "name": "カネサ食堂（かねさ食堂）",
+      "records": [
+        {
+          "batch": 174,
+          "position": 2,
+          "data": {
+            "name": "カネサ食堂（かねさ食堂）",
+            "city": "村上市",
+            "address": "新潟県村上市金屋2097",
+            "order_method": "備え付けメニューを見て口頭注文",
+            "staff_order": "confirmed",
+            "payment": "現金のみ（訪問記事）",
+            "banknotes": "未確認",
+            "confidence": "2025年10月公開、2026年1月更新の訪問記事",
+            "sources": [
+              "https://ramen-muscle.com/80654.html/"
+            ]
+          }
+        }
+      ],
+      "status": "統合候補・全国マスタ未照合",
+      "github_match_type": "not-found-by-name",
+      "github_match": [],
+      "has_address": true,
+      "ready_for_publication": false
+    },
+    {
+      "name": "喜びラーメン 小太喜屋",
+      "records": [
+        {
+          "batch": 174,
+          "position": 3,
+          "data": {
+            "name": "喜びラーメン 小太喜屋",
+            "city": "村上市",
+            "address": "新潟県村上市塩町6-28",
+            "order_method": "券売機",
+            "staff_order": "unknown",
+            "payment": "現金のみ（訪問記事）",
+            "banknotes": "額面・新旧紙幣・両替方法とも未確認",
+            "confidence": "訪問記事、現行設備変更未確認",
+            "sources": [
+              "https://ramen-muscle.com/80639.html/"
+            ]
+          }
+        }
+      ],
+      "status": "統合候補・全国マスタ未照合",
+      "github_match_type": "not-found-by-name",
+      "github_match": [],
+      "has_address": true,
+      "ready_for_publication": false
+    },
+    {
+      "name": "Teatime Gallery ぺこり",
+      "records": [
+        {
+          "batch": 174,
+          "position": 4,
+          "data": {
+            "name": "Teatime Gallery ぺこり",
+            "city": "村上市",
+            "address": "新潟県村上市山居町",
+            "order_method": "メニューあり・注文方法未確認",
+            "staff_order": "unknown",
+            "payment": "現金のみ（2025-08-25時点の観光協会取材）",
+            "banknotes": "券売機の有無不明",
+            "confidence": "村上市観光協会の2025年取材",
+            "sources": [
+              "https://www.sake3.com/murakamichelin/category/genre/togo"
+            ]
+          }
+        }
+      ],
+      "status": "統合候補・全国マスタ未照合",
+      "github_match_type": "not-found-by-name",
+      "github_match": [],
+      "has_address": true,
+      "ready_for_publication": false
+    },
+    {
+      "name": "製麺屋食堂 胎内店",
+      "records": [
+        {
+          "batch": 174,
+          "position": 5,
+          "data": {
+            "name": "製麺屋食堂 胎内店",
+            "city": "胎内市",
+            "address": "新潟県胎内市中条2993-1",
+            "order_method": "客のスマホによる注文（2026年4月口コミ）",
+            "staff_order": "unknown",
+            "payment": "カード・電子マネー・QR決済可（掲載情報）",
+            "line_registration": "未確認",
+            "web_registration": "未確認",
+            "confidence": "2026年4月来店口コミと店舗掲載情報",
+            "sources": [
+              "https://tabelog.com/niigata/A1505/A150503/15016604/dtlrvwlst/?type=0",
+              "https://tabelog.com/niigata/A1505/A150503/15016604/"
+            ]
+          }
+        }
+      ],
+      "status": "統合候補・全国マスタ未照合",
+      "github_match_type": "not-found-by-name",
+      "github_match": [],
+      "has_address": true,
+      "ready_for_publication": false
+    },
+    {
+      "name": "麺屋しゃがら 新発田店",
+      "records": [
+        {
+          "batch": 174,
+          "position": 6,
+          "data": {
+            "name": "麺屋しゃがら 新発田店",
+            "city": "新発田市",
+            "address": "新潟県新発田市東塚ノ目1007-1",
+            "order_method": "券売機（2026年4月の食券購入口コミ）",
+            "staff_order": "unknown",
+            "payment": "カード・電子マネー・QR決済不可（店舗掲載情報）",
+            "banknotes": "額面・新旧紙幣・両替方法とも未確認",
+            "confidence": "2026年4月訪問と店舗掲載情報。現金必須は有力で確定ではない",
+            "sources": [
+              "https://tabelog.com/niigata/A1505/A150502/15024295/"
+            ]
+          }
+        }
+      ],
+      "status": "統合候補・全国マスタ未照合",
+      "github_match_type": "not-found-by-name",
+      "github_match": [],
+      "has_address": true,
+      "ready_for_publication": false
+    },
+    {
+      "name": "とくとく 阿賀野川サービスエリア店",
+      "records": [
+        {
+          "batch": 174,
+          "position": 7,
+          "data": {
+            "name": "とくとく 阿賀野川サービスエリア店",
+            "city": "阿賀町",
+            "address": "新潟県東蒲原郡阿賀町熊渡2035-23 阿賀野川SA上り線",
+            "order_method": "食券購入により自動注文（掲載情報）",
+            "staff_order": "unknown",
+            "payment": "未確認",
+            "banknotes": "未確認",
+            "confidence": "ぐるなび掲載情報。現行テナント・運用確認必要",
+            "sources": [
+              "https://r.gnavi.co.jp/dj6k41560000/"
+            ]
+          }
+        }
+      ],
+      "status": "統合候補・全国マスタ未照合",
+      "github_match_type": "not-found-by-name",
+      "github_match": [],
+      "has_address": true,
+      "ready_for_publication": false
+    },
+    {
+      "name": "にぎり米 新潟駅前店",
+      "records": [
+        {
+          "batch": 175,
+          "position": 1,
+          "data": {
+            "name": "にぎり米 新潟駅前店",
+            "municipality": "新潟市",
+            "address": "新潟県新潟市中央区東大通2-8-4",
+            "order": "券売機",
+            "payment": "現金のみ",
+            "banknotes": "新500円硬貨対応。紙幣額面・両替は未確認",
+            "alternatives": "電話で持ち帰り予約可（受け付けられない場合あり）。店内の口頭注文は未確認",
+            "line_friend_required": "未確認（LINE注文の根拠なし）",
+            "confidence": "公式サイト",
+            "source_urls": [
+              "https://www.nigirimai.com/"
+            ],
+            "exact_name_match_in_batches_167_174": []
+          }
+        }
+      ],
+      "status": "統合候補・全国マスタ未照合",
+      "github_match_type": "not-found-by-name",
+      "github_match": [],
+      "has_address": true,
+      "ready_for_publication": false
+    },
+    {
+      "name": "九つ屋",
+      "records": [
+        {
+          "batch": 175,
+          "position": 2,
+          "data": {
+            "name": "九つ屋",
+            "municipality": "上越市",
+            "address": "新潟県上越市土橋832",
+            "order": "卓上QRスマホ注文または口頭注文",
+            "payment": "カード・電子マネー・QR決済不可との店舗掲載情報。現金のみ有力",
+            "banknotes": "未確認",
+            "alternatives": "口頭注文可能（2026年6月訪問記録）",
+            "line_friend_required": "未確認（LINE連携の根拠なし）",
+            "confidence": "2026年訪問口コミ＋店舗掲載情報",
+            "source_urls": [
+              "https://tabelog.com/niigata/A1503/A150301/15023286/"
+            ],
+            "notes": "旧所在地 上越市春日山町3-4-20 から移転。旧住所との重複禁止",
+            "exact_name_match_in_batches_167_174": []
+          }
+        }
+      ],
+      "status": "統合候補・全国マスタ未照合",
+      "github_match_type": "not-found-by-name",
+      "github_match": [],
+      "has_address": true,
+      "ready_for_publication": false
+    },
+    {
+      "name": "新潟ラーメン なみ福 角田浜本店",
+      "records": [
+        {
+          "batch": 175,
+          "position": 3,
+          "data": {
+            "name": "新潟ラーメン なみ福 角田浜本店",
+            "municipality": "新潟市",
+            "address": "新潟県新潟市西蒲区角田浜1069-1",
+            "order": "券売機",
+            "payment": "現金のみ（2026年5月訪問時）",
+            "banknotes": "未確認",
+            "alternatives": "未確認",
+            "line_friend_required": "不明",
+            "confidence": "2026年5月訪問・8月公開記事",
+            "source_urls": [
+              "https://useak8m.com/entry/ramen/2608/namifuku"
+            ],
+            "notes": "例年12月中旬〜3月中旬冬季休業。休業は閉店ではない。新大店とは別店舗",
+            "exact_name_match_in_batches_167_174": []
+          }
+        }
+      ],
+      "status": "統合候補・全国マスタ未照合",
+      "github_match_type": "not-found-by-name",
+      "github_match": [],
+      "has_address": true,
+      "ready_for_publication": false
+    },
+    {
+      "name": "みそやん",
+      "records": [
+        {
+          "batch": 175,
+          "position": 4,
+          "data": {
+            "name": "みそやん",
+            "municipality": "上越市",
+            "address": "新潟県上越市黒井（詳細未確認）",
+            "order": "券売機",
+            "payment": "現金のみ（訪問記事）",
+            "banknotes": "未確認",
+            "alternatives": "未確認",
+            "line_friend_required": "不明",
+            "confidence": "2026年の訪問記事",
+            "source_urls": [
+              "https://note.com/yusukekubono/n/n97d605fe5639",
+              "https://tabelog.com/niigata/A1503/A150301/15025500/"
+            ],
+            "notes": "2026年4月開業。旧「食堂ミサ はまや店」跡地の別店舗",
+            "exact_name_match_in_batches_167_174": []
+          }
+        }
+      ],
+      "status": "統合候補・全国マスタ未照合",
+      "github_match_type": "normalized-name",
+      "github_match": [
+        {
+          "id": "NII-REC-20261205-012",
+          "name": "みそやん",
+          "address": ""
+        }
+      ],
+      "has_address": true,
+      "ready_for_publication": false
+    },
+    {
+      "name": "すし道楽 十日町店",
+      "records": [
+        {
+          "batch": 175,
+          "position": 5,
+          "data": {
+            "name": "すし道楽 十日町店",
+            "municipality": "十日町市",
+            "address": "新潟県十日町市丑596-17",
+            "order": "持ち帰りWEB注文あり（店内注文とは別）",
+            "payment": "WEB持ち帰り注文はクレジットカード事前決済",
+            "banknotes": "店内決済は未確認",
+            "alternatives": "持ち帰りWEB注文の電話代替可否は未確認",
+            "line_friend_required": "WEB注文の公式手順にLINE記述なし。ただし注文時会員登録要否は未確認",
+            "confidence": "運営会社公式ガイド",
+            "source_urls": [
+              "https://www.takinogawa-group.co.jp/sushidouraku/shopguide/",
+              "https://sd-tokamachi.com/"
+            ],
+            "notes": "店内飲食でWEB決済が必要と誤記しない",
+            "exact_name_match_in_batches_167_174": []
+          }
+        }
+      ],
+      "status": "統合候補・全国マスタ未照合",
+      "github_match_type": "not-found-by-name",
+      "github_match": [],
+      "has_address": true,
+      "ready_for_publication": false
+    },
+    {
+      "name": "すし道楽 宮内店",
+      "records": [
+        {
+          "batch": 175,
+          "position": 6,
+          "data": {
+            "name": "すし道楽 宮内店",
+            "municipality": "長岡市",
+            "address": "新潟県長岡市曲新町541-1",
+            "order": "持ち帰りWEB注文あり（店内注文とは別）",
+            "payment": "WEB持ち帰り注文はクレジットカード事前決済",
+            "banknotes": "店内決済は未確認",
+            "alternatives": "持ち帰りWEB注文の電話代替可否は未確認",
+            "line_friend_required": "WEB注文の公式手順にLINE記述なし。ただし注文時会員登録要否は未確認",
+            "confidence": "運営会社公式ガイド",
+            "source_urls": [
+              "https://www.takinogawa-group.co.jp/sushidouraku/shopguide/",
+              "https://sd-miyauchi.com/"
+            ],
+            "notes": "十日町店とは別店舗",
+            "exact_name_match_in_batches_167_174": []
+          }
+        }
+      ],
+      "status": "統合候補・全国マスタ未照合",
+      "github_match_type": "not-found-by-name",
+      "github_match": [],
+      "has_address": true,
+      "ready_for_publication": false
+    },
+    {
+      "name": "燕三条らーめん潤 中山店",
+      "records": [
+        {
+          "batch": 176,
+          "position": 1,
+          "data": {
+            "name": "燕三条らーめん潤 中山店",
+            "address": "新潟県新潟市東区中山6-21",
+            "order_method": "先払い券売機",
+            "payment": "2026年訪問で現金購入。掲載情報でカード・電子マネー・QR決済不可",
+            "classification": "現金必須有力",
+            "banknotes": "未確認",
+            "exchange": "未確認",
+            "evidence_date": "2026年訪問",
+            "evidence_type": "来店口コミ＋店舗情報",
+            "source_urls": [
+              "https://tabelog.com/niigata/A1501/A150101/15020847/"
+            ]
+          }
+        }
+      ],
+      "status": "統合候補・全国マスタ未照合",
+      "github_match_type": "not-found-by-name",
+      "github_match": [],
+      "has_address": true,
+      "ready_for_publication": false
+    },
+    {
+      "name": "会津喜多方ラーメン 坂新",
+      "records": [
+        {
+          "batch": 176,
+          "position": 2,
+          "data": {
+            "name": "会津喜多方ラーメン 坂新",
+            "address": "新潟県新潟市江南区鵜ノ子",
+            "order_method": "券売機",
+            "payment": "2026年3月の訪問者が、以前使用できたコード決済が使えず現金のみになったと報告",
+            "classification": "現金専用有力・変更履歴注意",
+            "banknotes": "未確認",
+            "exchange": "未確認",
+            "evidence_date": "2026-03",
+            "evidence_type": "来店口コミ",
+            "source_urls": [
+              "https://map.yahoo.co.jp/v3/place/vMPpjVyhf6I/review/ByMrbydqQY6qfJWSTnKdig"
+            ]
+          }
+        }
+      ],
+      "status": "統合候補・全国マスタ未照合",
+      "github_match_type": "not-found-by-name",
+      "github_match": [],
+      "has_address": true,
+      "ready_for_publication": false
+    },
+    {
+      "name": "麺処 清水 三条店",
+      "records": [
+        {
+          "batch": 176,
+          "position": 3,
+          "data": {
+            "name": "麺処 清水 三条店",
+            "address": "新潟県三条市上保内乙289",
+            "order_method": "券売機",
+            "payment": "券売機現金のみの口コミと、店舗情報「QRコード決済可」が併存",
+            "classification": "決済矛盾・現金必須としない",
+            "banknotes": "未確認",
+            "exchange": "未確認",
+            "evidence_date": "口コミ2025年8月・店舗情報取得2026年12月",
+            "evidence_type": "来店口コミ＋店舗掲載情報",
+            "source_urls": [
+              "https://tabelog.com/niigata/A1501/A150102/15018491/"
+            ]
+          }
+        }
+      ],
+      "status": "統合候補・全国マスタ未照合",
+      "review_flag": "現金専用という記録とQR決済情報を要照合",
+      "github_match_type": "normalized-name",
+      "github_match": [
+        {
+          "id": "NII-REC-20261205-024",
+          "name": "麺処 清水 三条店",
+          "address": "新潟県三条市上保内乙289"
+        }
+      ],
+      "has_address": true,
+      "ready_for_publication": false
+    },
+    {
+      "name": "限界を超えろ新潟",
+      "records": [
+        {
+          "batch": 176,
+          "position": 4,
+          "data": {
+            "name": "限界を超えろ新潟",
+            "address": "新潟県新潟市東区河渡本町22-16",
+            "order_method": "券売機",
+            "payment": "2026年10月の現金券売機利用、カード・電子マネー・QR決済不可の掲載",
+            "classification": "現金必須有力",
+            "banknotes": "未確認",
+            "exchange": "未確認",
+            "history": "旧店名ラーメン釘宮、旧住所は新潟市西区五十嵐1の町6669。移転と改称を重複判定",
+            "evidence_date": "2026-10",
+            "evidence_type": "来店口コミ＋店舗掲載情報",
+            "source_urls": [
+              "https://tabelog.com/niigata/A1501/A150101/15023880/"
+            ]
+          }
+        }
+      ],
+      "status": "統合候補・全国マスタ未照合",
+      "github_match_type": "not-found-by-name",
+      "github_match": [],
+      "has_address": true,
+      "ready_for_publication": false
+    },
+    {
+      "name": "ラーメン いっとうや",
+      "records": [
+        {
+          "batch": 176,
+          "position": 5,
+          "data": {
+            "name": "ラーメン いっとうや",
+            "address": "新潟県新潟市中央区紫竹山3-5-23",
+            "order_method": "券売機",
+            "payment": "2026年5月の来店口コミで現金のみとの記載",
+            "classification": "現金専用有力",
+            "banknotes": "未確認",
+            "exchange": "未確認",
+            "history": "新潟市西区小新西3丁目3-1からの移転情報あり",
+            "evidence_date": "2026-05",
+            "evidence_type": "来店口コミ",
+            "source_urls": [
+              "https://tabelog.com/niigata/A1501/A150101/15000840/dtlrvwlst/B260041952/"
+            ]
+          }
+        }
+      ],
+      "status": "統合候補・全国マスタ未照合",
+      "github_match_type": "possible-alias",
+      "github_match": [
+        {
+          "id": "NII-WEB-20261205-007",
+          "name": "ラーメン いっとうや CoCoLo新潟店",
+          "address": "新潟県新潟市中央区花園1-1-1 CoCoLo新潟"
+        }
+      ],
+      "has_address": true,
+      "ready_for_publication": false
+    },
+    {
+      "name": "名物 万代そば",
+      "records": [
+        {
+          "batch": 176,
+          "position": 6,
+          "data": {
+            "name": "名物 万代そば",
+            "address": "新潟県新潟市中央区万代1-6-1 バスセンタービル1F",
+            "order_method": "券売機",
+            "payment": "2026年9月の口コミで券売機は現金のみ",
+            "classification": "現金必須有力・店舗全体の例外未確認",
+            "banknotes": "未確認",
+            "exchange": "未確認",
+            "evidence_date": "2026-09",
+            "evidence_type": "来店口コミ",
+            "source_urls": [
+              "https://tabelog.com/niigata/A1501/A150101/15002517/dtlrvwlst/B535126138/"
+            ]
+          }
+        }
+      ],
+      "status": "統合候補・全国マスタ未照合",
+      "github_match_type": "normalized-name",
+      "github_match": [
+        {
+          "id": "NII-ROUND-20261205-B-001",
+          "name": "名物 万代そば",
+          "address": "新潟県新潟市中央区万代1-6-1 バスセンタービル 1F"
+        }
+      ],
+      "has_address": true,
+      "ready_for_publication": false
+    },
+    {
+      "name": "佐渡のすし 弁慶 イオン新潟青山店",
+      "records": [
+        {
+          "batch": 176,
+          "position": 7,
+          "data": {
+            "name": "佐渡のすし 弁慶 イオン新潟青山店",
+            "address": "新潟県新潟市西区青山 イオン新潟青山店",
+            "order_method": "公式サイトはQRコードからも注文可能と案内",
+            "payment": "未確認",
+            "classification": "QR注文併用・口頭注文未確認",
+            "line_friend_required": "未確認",
+            "web_registration_required": "未確認",
+            "evidence_date": "2026-12-05サイト閲覧",
+            "evidence_type": "公式サイト",
+            "source_urls": [
+              "https://sado-benkei.com/aeon-aoyama/"
+            ]
+          }
+        }
+      ],
+      "status": "統合候補・全国マスタ未照合",
+      "github_match_type": "normalized-name",
+      "github_match": [
+        {
+          "id": "NII-REC-20261205-075",
+          "name": "佐渡のすし 弁慶 イオン新潟青山店",
+          "address": "新潟県新潟市西区青山2-5-1 イオン新潟青山SC内"
+        }
+      ],
+      "has_address": true,
+      "ready_for_publication": false
+    },
+    {
+      "name": "大むら食堂",
+      "records": [
+        {
+          "batch": 177,
+          "position": 1,
+          "data": {
+            "name": "大むら食堂",
+            "address": "新潟県燕市小高810-4",
+            "order_method": "口頭注文",
+            "payment": "現金のみ",
+            "confidence": "2025年訪問記録と2026年11月訪問口コミ",
+            "line_friend_requirement": "未確認",
+            "sources": [
+              "https://ramen-muscle.com/78499.html/",
+              "https://tabelog.com/niigata/A1501/A150102/15001593/dtlrvwlst/B539529714/"
+            ]
+          }
+        }
+      ],
+      "status": "統合候補・全国マスタ未照合",
+      "github_match_type": "normalized-name",
+      "github_match": [
+        {
+          "id": "NII-WEB-20261205-002",
+          "name": "大むら食堂",
+          "address": "新潟県燕市小高810-4"
+        }
+      ],
+      "has_address": true,
+      "ready_for_publication": false
+    },
+    {
+      "name": "欧風食堂 ファミーユ",
+      "records": [
+        {
+          "batch": 177,
+          "position": 2,
+          "data": {
+            "name": "欧風食堂 ファミーユ",
+            "address": "新潟県新潟市東区石山団地10-3",
+            "order_method": "未確認",
+            "payment": "現金のみ",
+            "confidence": "2026年4月27日地元メディア訪問記事",
+            "line_friend_requirement": "未確認",
+            "sources": [
+              "https://www.niikei.jp/2067478/",
+              "https://tabelog.com/niigata/A1501/A150101/15009793/"
+            ]
+          }
+        }
+      ],
+      "status": "統合候補・全国マスタ未照合",
+      "github_match_type": "not-found-by-name",
+      "github_match": [],
+      "has_address": true,
+      "ready_for_publication": false
+    },
+    {
+      "name": "目利きの銀次 長岡店",
+      "records": [
+        {
+          "batch": 177,
+          "position": 3,
+          "data": {
+            "name": "目利きの銀次 長岡店",
+            "address": "新潟県長岡市東坂之上町2-3-7",
+            "order_method": "QR注文の利用記録あり",
+            "staff_order": "未確認",
+            "line_friend_requirement": "未確認",
+            "payment": "今回未確認",
+            "confidence": "2026年訪問口コミ",
+            "sources": [
+              "https://tabelog.com/niigata/A1502/A150201/15024816/"
+            ]
+          }
+        }
+      ],
+      "status": "統合候補・全国マスタ未照合",
+      "github_match_type": "not-found-by-name",
+      "github_match": [],
+      "has_address": true,
+      "ready_for_publication": false
+    }
+  ]
+}
