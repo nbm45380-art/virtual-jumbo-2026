@@ -61,17 +61,17 @@
     },
     "latest_audit": {
       "date": "2026-12-05",
-      "round": 158,
-      "new_records": 4,
-      "modified_records": 0,
-      "scope": "寺泊公式現金専用、与板のランチ現金制限、与板・三島のキャッシュレス対応"
+      "round": 159,
+      "new_records": 3,
+      "modified_records": 2,
+      "scope": "分水の口頭現金と券売機、寺泊の過去現金払い保留、既存三条券売機住所と燕三条現金実例"
     }
   },
   "counts": {
     "baseline": 40,
     "uploaded_document_unique": 95,
-    "new_web_research": 41,
-    "total": 176
+    "new_web_research": 44,
+    "total": 179
   },
   "records": [
     {
@@ -2800,7 +2800,7 @@
       "name": "麺処 清水 三条店",
       "pref": "新潟県",
       "city": "三条市",
-      "address": "",
+      "address": "新潟県三条市上保内乙289",
       "orderType": "ticket",
       "orderLabel": "券売機（資料記録）",
       "icon": "🎫",
@@ -2809,10 +2809,11 @@
       "sourceKind": "過去調査ログ",
       "sourceLabel": "第1弾相当・追加調査",
       "source": "https://tabelog.com/niigata/A1501/A150102/15018491/dtlrvwlst/",
-      "source2": "",
+      "source2": "https://tabelog.com/niigata/A1501/A150102/15018491/dtlrvwlst/",
       "notes": [
         "原文（調査記録より）：25｜麺処 清水 三条店｜三条市保内（番地要追跡）\n　2025年8月に現金専用券売機、2026年9月にも食券制の利用記録。現在の現金専用継続は要再確認。\n　区分：食券制／現金のみ有力・更新要確認\n　出典：",
-        "本記録は外部ウェブ/利用者記録。直接電話・現地での現況確認は未実施。"
+        "本記録は外部ウェブ/利用者記録。直接電話・現地での現況確認は未実施。",
+        "【第159次照合】店舗掲載に『三条市上保内乙289』と住所が明記。2026年9月の訪問記録で食券制、券売機は現金のみとの訪問記録も検索結果に掲載。現金専用の現況は直接未確認。"
       ],
       "orderClass": "ticket",
       "orderClassLabel": "🎫 券売機",
@@ -2831,7 +2832,7 @@
       "confidenceCode": "research",
       "confidenceLabel": "△ 過去調査資料",
       "researchOnly": false,
-      "researchStatus": "原資料記録・現況確認未了",
+      "researchStatus": "所在地を確認。券売機の現金のみ利用例あり、実機現況要確認",
       "source_rounds": [
         "第1弾相当・追加調査"
       ],
@@ -5803,10 +5804,11 @@
       "sourceKind": "過去調査ログ",
       "sourceLabel": "第7弾",
       "source": "https://tabelog.com/niigata/A1501/A150102/15022881/dtlrvwlst/B473665657/",
-      "source2": "https://tabelog.com/niigata/A1501/A150102/15022881/",
+      "source2": "https://yujin-blog.com/ramen-mizusawa-syougasyoyu/",
       "notes": [
         "原文（調査記録より）：(17) らーめん みずさわ 燕三条店〔県央比較〕\n住所：燕市井土巻3-88\n現金券売機という過去実例と、カード・電子マネー・QR決済不可の店舗情報が一致。\n判定：現金必須有力。別会計は確認できず。\n資料：\n資料：",
-        "本記録は外部ウェブ/利用者記録。直接電話・現地での現況確認は未実施。"
+        "本記録は外部ウェブ/利用者記録。直接電話・現地での現況確認は未実施。",
+        "【第159次照合】2026年公開の実食ブログで券売機の食券購入には現金が必要と記載。過去の現金券売機報告と整合。別会計は未確認。"
       ],
       "orderClass": "ticket",
       "orderClassLabel": "🎫 券売機",
@@ -5816,8 +5818,8 @@
       "alternativeLabel": "✅ 券売機注文の実績",
       "registrationCode": "unknown",
       "registrationLabel": "LINE友達登録要否未確認",
-      "paymentCode": "unknown",
-      "paymentLabel": "⚠️ 決済経路差・矛盾の可能性",
+      "paymentCode": "cash-only",
+      "paymentLabel": "💴 現金券売機有力（2026年訪問記事）",
       "walletOnly": "unknown",
       "phoneOnly": "unknown",
       "lineAvoid": "unknown",
@@ -5825,7 +5827,7 @@
       "confidenceCode": "research",
       "confidenceLabel": "△ 過去調査資料",
       "researchOnly": false,
-      "researchStatus": "原資料記録・現況確認未了",
+      "researchStatus": "2026年の現金券売機利用記録と過去資料が整合。別経路は不明",
       "source_rounds": [
         "第7弾"
       ],
@@ -7895,6 +7897,137 @@
         "現金専用候補から除外。"
       ],
       "researchStatus": "決済媒体の掲載情報。口頭注文の確認待ち"
+    },
+    {
+      "chain": "個店",
+      "pref": "新潟県",
+      "flow": [],
+      "verified": "2026-12-05",
+      "sourceKind": "訪問記録・店舗掲載",
+      "sourceLabel": "新潟県第159次調査",
+      "source_rounds": [
+        "第159次"
+      ],
+      "registrationCode": "na",
+      "registrationLabel": "通常注文のLINE登録不要（スマホ注文なし）",
+      "walletOnly": "yes",
+      "phoneOnly": "no",
+      "lineAvoid": "unknown",
+      "locopi": false,
+      "researchOnly": false,
+      "confidenceCode": "probable",
+      "confidenceLabel": "○ 公開資料あり",
+      "id": "niigata-chukatei-bunsui-20261205",
+      "name": "中華亭（分水）",
+      "city": "燕市",
+      "address": "新潟県燕市分水大武1-4-3",
+      "orderType": "oral",
+      "orderClass": "oral",
+      "orderLabel": "🗣️ 店員へ口頭注文",
+      "orderClassLabel": "🗣️ 口頭注文",
+      "icon": "🗣",
+      "smartphoneNeed": "not-needed",
+      "smartphoneNeedLabel": "🟢 口頭注文でスマホ不要",
+      "alternativeCode": "yes",
+      "alternativeLabel": "✅ 壁メニューから口頭注文",
+      "paymentCode": "cash-only",
+      "paymentLabel": "💴 現金のみ有力（2025年訪問記録）",
+      "source": "https://ramen-muscle.com/80779.html/",
+      "source2": "https://menlife.jp/shop/392",
+      "notes": [
+        "2025年公開・2026年1月更新の訪問記事に壁貼りメニューから口頭注文し、支払いは現金のみと明記。",
+        "別の来店記録では厨房に声をかけて注文・会計する方式。席で店員が来るとは限らない。",
+        "『三条中華亭→龍華亭』とは別店舗。分水大武1-4-3で同一性を確認。",
+        "現況は電話等で再確認が望ましい。"
+      ],
+      "researchStatus": "2025年の口頭注文＋現金のみ利用記録。2026年の運用変更未確認"
+    },
+    {
+      "chain": "個店",
+      "pref": "新潟県",
+      "flow": [],
+      "verified": "2026-12-05",
+      "sourceKind": "訪問記録・店舗掲載",
+      "sourceLabel": "新潟県第159次調査",
+      "source_rounds": [
+        "第159次"
+      ],
+      "registrationCode": "na",
+      "registrationLabel": "通常注文のLINE登録不要（スマホ注文なし）",
+      "walletOnly": "yes",
+      "phoneOnly": "no",
+      "lineAvoid": "unknown",
+      "locopi": false,
+      "researchOnly": false,
+      "confidenceCode": "probable",
+      "confidenceLabel": "○ 公開資料あり",
+      "id": "niigata-kumanoya-bunsui-20261205",
+      "name": "らぁめん くまの家",
+      "city": "燕市",
+      "address": "新潟県燕市熊森1526-1",
+      "orderType": "ticket",
+      "orderClass": "ticket",
+      "orderLabel": "🎫 店舗券売機",
+      "orderClassLabel": "🎫 券売機",
+      "icon": "🎫",
+      "smartphoneNeed": "not-needed",
+      "smartphoneNeedLabel": "🟢 スマホ不要の券売機注文",
+      "alternativeCode": "yes",
+      "alternativeLabel": "✅ 券売機で注文",
+      "paymentCode": "cash-only",
+      "paymentLabel": "💴 現金券売機（店舗紹介掲載）",
+      "source": "https://furimo-app.com/store/YHfuKsuPu7qROUSQ1UAz",
+      "notes": [
+        "店舗紹介で『お支払い方法：現金（券売機）』と掲載。",
+        "券売機以外の会計窓口とキャッシュレス利用の可否は未確認。",
+        "掲載内容の更新時期が不明で、2026年12月の実機状況は未確認。"
+      ],
+      "researchStatus": "現金券売機の店舗紹介あり。実機の現在の仕様は再確認"
+    },
+    {
+      "chain": "個店",
+      "pref": "新潟県",
+      "flow": [],
+      "verified": "2026-12-05",
+      "sourceKind": "訪問記録・店舗掲載",
+      "sourceLabel": "新潟県第159次調査",
+      "source_rounds": [
+        "第159次"
+      ],
+      "registrationCode": "unknown",
+      "registrationLabel": "LINE登録要否未確認",
+      "walletOnly": "unknown",
+      "phoneOnly": "unknown",
+      "lineAvoid": "unknown",
+      "locopi": false,
+      "researchOnly": true,
+      "confidenceCode": "research",
+      "confidenceLabel": "△ 現況と住所を再確認",
+      "id": "niigata-ryugutei-teradomari-20261205",
+      "name": "レストラン 龍宮亭",
+      "city": "長岡市",
+      "address": "新潟県長岡市寺泊下荒町9772-27 角上新館2F",
+      "orderType": "unknown",
+      "orderClass": "unknown",
+      "orderLabel": "？ 注文方式未確認",
+      "orderClassLabel": "？ 注文方法未確認",
+      "icon": "？",
+      "smartphoneNeed": "unknown",
+      "smartphoneNeedLabel": "❔ 注文方式未確認",
+      "alternativeCode": "unknown",
+      "alternativeLabel": "❔ 未確認",
+      "paymentCode": "unknown",
+      "paymentLabel": "💴 過去は現金のみ／現況再確認",
+      "source": "https://menlife.jp/shop/492",
+      "source2": "https://tabelog.com/niigata/A1502/A150201/15002490/dtlrvwlst/",
+      "notes": [
+        "2022年頃の実食記録ではカード・電子マネー・QR決済不可、現金のみ。",
+        "2026年7月の来店口コミがあり営業継続の参考となる。",
+        "2022年の決済条件が2026年も継続しているかは不明。現金専用店と確定しない。",
+        "取材媒体は『寺泊下荒町9772-37』、食べログは『9772-27 角上新館2F』と記載。所在地表記の差異を要確認。",
+        "角上魚類の売り場会計と2階食堂の会計は区別する。"
+      ],
+      "researchStatus": "現金のみは古い訪問記録。2026営業情報あり、住所末尾にも矛盾がある"
     }
   ]
 }
