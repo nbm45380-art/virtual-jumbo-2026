@@ -61,17 +61,17 @@
     },
     "latest_audit": {
       "date": "2026-12-05",
-      "round": 151,
+      "round": 152,
       "new_records": 2,
-      "modified_records": 5,
-      "scope": "佐渡QR注文と呼出、キャッシュレス券売機、2026営業継続・QR決済と注文QRの区別"
+      "modified_records": 1,
+      "scope": "南魚沼の現金券売機、長岡QR注文の口頭代替、魚沼の食券購入"
     }
   },
   "counts": {
     "baseline": 40,
     "uploaded_document_unique": 95,
-    "new_web_research": 17,
-    "total": 152
+    "new_web_research": 19,
+    "total": 154
   },
   "records": [
     {
@@ -189,7 +189,7 @@
       "notes": [
         "所在地：魚沼市下田15-1",
         "支払い：現金のみと「まいぷれ」の店舗情報に掲載。食べログでもカード・電子マネー・QR決済不可。",
-        "注文：未確認。券売機の有無も不明。"
+        "注文：2025年の実食記事に玄関右手の券売機で食券を購入した明記あり。店舗紹介にも『食券を渡す際に』とあり券売機方式を補強。"
       ],
       "orderClass": "ticket",
       "orderClassLabel": "🎫 券売機",
@@ -207,7 +207,19 @@
       "phoneOnly": "no",
       "lineAvoid": "unknown",
       "locopi": false,
-      "researchOnly": false
+      "researchOnly": false,
+      "source2": "https://panapana.blog.jp/archives/29879475.html",
+      "verification_history": [
+        {
+          "checked": "2026-12-05",
+          "summary": "券売機方式を利用記録と店舗案内で補強。現金のみは従来の店舗案内による有力判定を維持。",
+          "sources": [
+            "https://panapana.blog.jp/archives/29879475.html",
+            "https://uonuma.mypl.net/shop/00000378588/"
+          ]
+        }
+      ],
+      "researchStatus": "券売機利用記録あり。現金専用の最新状況は再確認"
     },
     {
       "id": "niigata-3hrnsw",
@@ -6815,6 +6827,94 @@
       "source_rounds": [
         "第151次"
       ]
+    },
+    {
+      "chain": "個店",
+      "pref": "新潟県",
+      "flow": [],
+      "verified": "2026-12-05",
+      "sourceKind": "公式資料・利用記録再調査",
+      "sourceLabel": "新潟第152次調査",
+      "smartphoneNeed": "not-needed",
+      "smartphoneNeedLabel": "🟢 スマホ不要の注文方式あり",
+      "alternativeCode": "yes",
+      "alternativeLabel": "✅ スマホ不要",
+      "registrationCode": "unknown",
+      "registrationLabel": "LINE友だち登録の要否未確認",
+      "walletOnly": "yes",
+      "phoneOnly": "no",
+      "lineAvoid": "unknown",
+      "locopi": false,
+      "confidenceCode": "probable",
+      "confidenceLabel": "○ 公開資料あり",
+      "researchOnly": false,
+      "source_rounds": [
+        "第152次"
+      ],
+      "id": "niigata-tappoya-20261205",
+      "name": "ちゃわんめし たっぽ家",
+      "city": "南魚沼市",
+      "address": "新潟県南魚沼市下一日市855 道の駅南魚沼内",
+      "orderType": "ticket",
+      "orderClass": "ticket",
+      "orderLabel": "🎫 券売機",
+      "orderClassLabel": "🎫 券売機",
+      "icon": "🎫",
+      "source": "https://snow-food.jp/tappoya/",
+      "source2": "https://gastronomy.or.jp/member/tappoya/",
+      "notes": [
+        "公式サイトに『券売機で食券をお買い求めください』と明記。",
+        "ローカル・ガストロミー協会の店舗情報では支払い方法『現金のみ』。",
+        "2026-12-05閲覧時点の掲載に基づく。実機のキャッシュレス機能は現場未確認。"
+      ],
+      "paymentCode": "cash-only",
+      "paymentLabel": "💴 現金のみ（店舗掲載）",
+      "researchStatus": "公式券売機案内・団体の現金のみ掲載を突合。現況再確認対象"
+    },
+    {
+      "chain": "個店",
+      "pref": "新潟県",
+      "flow": [],
+      "verified": "2026-12-05",
+      "sourceKind": "公式資料・利用記録再調査",
+      "sourceLabel": "新潟第152次調査",
+      "smartphoneNeed": "optional",
+      "smartphoneNeedLabel": "🟢 QR注文＋口頭注文実例あり",
+      "alternativeCode": "yes",
+      "alternativeLabel": "✅ 口頭注文の利用記録あり",
+      "registrationCode": "unknown",
+      "registrationLabel": "LINE友だち登録の要否未確認",
+      "walletOnly": "no",
+      "phoneOnly": "no",
+      "lineAvoid": "unknown",
+      "locopi": false,
+      "confidenceCode": "probable",
+      "confidenceLabel": "○ 公開資料あり",
+      "researchOnly": false,
+      "source_rounds": [
+        "第152次"
+      ],
+      "id": "niigata-chiboo-20261205",
+      "name": "越後炉ばたと雪国地酒 ちぃぼう",
+      "city": "長岡市",
+      "address": "新潟県長岡市堀金1-3-13",
+      "orderType": "smartphone",
+      "orderClass": "smartphone",
+      "orderLabel": "📱 QR/モバイル注文＋口頭注文の実例",
+      "orderClassLabel": "📱 QR/モバイル注文",
+      "icon": "📱",
+      "source": "https://chiboo.owst.jp/",
+      "source2": "https://wanderlog.com/ja/place/details/3498901",
+      "notes": [
+        "店公式にモバイルオーダーによる注文の記載。",
+        "利用者の体験談に、QR注文を利用できない人が口頭で注文し現金で支払っていたという事例。",
+        "店公式・店舗情報ではカード・電子マネー・QR決済にも対応。現金専用としない。",
+        "LINE公式アカウントの存在と、通常注文にLINE友だち登録が必要かどうかは別。登録必須とは断定しない。",
+        "以前の掲載店名『おれっちの炙家 ちぃぼう』は同住所の旧称の可能性があり別店扱いしない。"
+      ],
+      "paymentCode": "cashless",
+      "paymentLabel": "現金／カード・電子マネー・QR決済掲載",
+      "researchStatus": "口頭注文の体験談あり。恒常的対応・LINE登録要否は再確認"
     }
   ]
 }
