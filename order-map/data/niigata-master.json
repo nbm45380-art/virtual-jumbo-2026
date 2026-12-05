@@ -61,17 +61,17 @@
     },
     "latest_audit": {
       "date": "2026-12-05",
-      "round": 161,
+      "round": 162,
       "new_records": 3,
       "modified_records": 1,
-      "scope": "三条下田キャッシュレス掲載、長岡和島食券とPayPay利用、燕分水現金のみ候補"
+      "scope": "和島の良寛堂・大崎屋の保留登録、三条原泉の現金のみ有力、施設内ひふみ食堂の名称照合"
     }
   },
   "counts": {
     "baseline": 40,
     "uploaded_document_unique": 95,
-    "new_web_research": 49,
-    "total": 184
+    "new_web_research": 52,
+    "total": 187
   },
   "records": [
     {
@@ -8235,9 +8235,19 @@
         "口コミ集約サイトに『食堂は食券タイプで現金の他にPayPay使えました』との利用記録あり。投稿時期とPayPayの具体的な会計窓口は未確認。",
         "食券機そのものがPayPayを受け付けるとまでは断定せず、券売機・レジ・別会計の経路を要確認。",
         "食堂と道の駅物産販売の決済を同一視しない。",
-        "個人店ではなく地域施設。今回の重点地域の参考例として記録。"
+        "個人店ではなく地域施設。今回の重点地域の参考例として記録。",
+        "【第162次照合】施設公式2026年12月閲覧の『買う・食べる』で地域交流センター『もてなし家』内の飲食店名は『ひふみ食堂』と明記。施設全体と食堂を二重登録しない。過去の食券・PayPay口コミは店内食堂または施設のどの決済経路か未確定のまま保持。"
       ],
-      "researchStatus": "食券方式・現金/PayPayの口コミあり。実際の会計経路と運用変更を再確認"
+      "researchStatus": "施設内食堂は公式表記『ひふみ食堂』。過去のPayPay・食券の対象部門と現行注文経路は未確認",
+      "verification_history": [
+        {
+          "checked": "2026-12-05",
+          "summary": "公式サイトで施設『もてなし家』と店内『ひふみ食堂』を区別。食券・PayPay口コミの対象窓口は保留",
+          "sources": [
+            "https://motenashiya.com/%E8%B2%B7%E3%81%86%E3%83%BB%E9%A3%9F%E3%81%B9%E3%82%8B"
+          ]
+        }
+      ]
     },
     {
       "chain": "個店",
@@ -8281,6 +8291,136 @@
         "直接の注文方式と現金のみの2026年継続は不明。確定店舗ではなく要検証の記録とする。"
       ],
       "researchStatus": "2025年現金のみ報告。注文経路と口コミの店舗紐付けが未確定"
+    },
+    {
+      "chain": "個店",
+      "pref": "新潟県",
+      "flow": [],
+      "verified": "2026-12-05",
+      "sourceKind": "自治体・店舗掲載・訪問記録",
+      "sourceLabel": "新潟県第162次",
+      "source_rounds": [
+        "第162次"
+      ],
+      "registrationCode": "unknown",
+      "registrationLabel": "LINE友だち登録の要否未確認",
+      "walletOnly": "unknown",
+      "phoneOnly": "unknown",
+      "lineAvoid": "unknown",
+      "locopi": false,
+      "confidenceCode": "research",
+      "confidenceLabel": "△ 現況確認待ち",
+      "researchOnly": true,
+      "smartphoneNeed": "unknown",
+      "smartphoneNeedLabel": "❔ 注文経路未確認",
+      "alternativeCode": "unknown",
+      "alternativeLabel": "❔ スマホ以外の注文経路未確認",
+      "orderType": "unknown",
+      "orderClass": "unknown",
+      "orderLabel": "？ 注文方法未確認",
+      "orderClassLabel": "？ 注文方法未確認",
+      "icon": "？",
+      "paymentCode": "unknown",
+      "paymentLabel": "決済方法未確認",
+      "id": "niigata-ryokando-washima-20261205",
+      "name": "良寛堂ドライブイン",
+      "city": "長岡市",
+      "address": "新潟県長岡市両高2283",
+      "source": "https://qa.city.nagaoka.niigata.jp/faq/show/1756",
+      "source2": "https://www.mail.hotpepper.jp/strJ000903233/",
+      "notes": [
+        "長岡市公式Q&Aで両高地区の食堂として紹介。楽天ぐるなびとホットペッパーに両高2283の所在地が掲載。",
+        "ホットペッパーでは電子マネー・QRコード決済不可と表示されるが、カード可否は掲載の読み取りが不十分。現金専用と確定しない。",
+        "店員への口頭注文、券売機、2026年の実際の支払い方法は未確認。"
+      ],
+      "researchStatus": "市公式に所在地掲載。電子・QR不可の媒体情報はあるが、現金必須の直接証拠なし。保留"
+    },
+    {
+      "chain": "個店",
+      "pref": "新潟県",
+      "flow": [],
+      "verified": "2026-12-05",
+      "sourceKind": "自治体・店舗掲載・訪問記録",
+      "sourceLabel": "新潟県第162次",
+      "source_rounds": [
+        "第162次"
+      ],
+      "registrationCode": "unknown",
+      "registrationLabel": "LINE友だち登録の要否未確認",
+      "walletOnly": "unknown",
+      "phoneOnly": "unknown",
+      "lineAvoid": "unknown",
+      "locopi": false,
+      "confidenceCode": "research",
+      "confidenceLabel": "△ 現況確認待ち",
+      "researchOnly": true,
+      "smartphoneNeed": "unknown",
+      "smartphoneNeedLabel": "❔ 注文経路未確認",
+      "alternativeCode": "unknown",
+      "alternativeLabel": "❔ スマホ以外の注文経路未確認",
+      "orderType": "unknown",
+      "orderClass": "unknown",
+      "orderLabel": "？ 注文方法未確認",
+      "orderClassLabel": "？ 注文方法未確認",
+      "icon": "？",
+      "paymentCode": "unknown",
+      "paymentLabel": "決済方法未確認",
+      "id": "niigata-osakiya-washima-20261205",
+      "name": "割烹大崎屋",
+      "city": "長岡市",
+      "address": "新潟県長岡市小島谷3415-4",
+      "source": "https://qa.city.nagaoka.niigata.jp/faq/show/1756",
+      "source2": "https://retty.me/area/PRE15/ARE301/SUB30101/100000467790/",
+      "notes": [
+        "長岡市公式Q&Aで小島谷地区の食事場所『大崎屋』として案内。Retty・エキテンで割烹大崎屋、小島谷3415-4の店舗所在地を掲載。",
+        "2026年の営業時間・決済実例の根拠が見つからず、現役営業の実態も確認を継続。",
+        "注文方法・現金専用性・スマホ代替はいずれも未確認。確定店として扱わない。"
+      ],
+      "researchStatus": "所在地と店舗名を照合。営業現況と注文決済は未確認・調査保留"
+    },
+    {
+      "chain": "個店",
+      "pref": "新潟県",
+      "flow": [],
+      "verified": "2026-12-05",
+      "sourceKind": "自治体・店舗掲載・訪問記録",
+      "sourceLabel": "新潟県第162次",
+      "source_rounds": [
+        "第162次"
+      ],
+      "registrationCode": "unknown",
+      "registrationLabel": "LINE友だち登録の要否未確認",
+      "walletOnly": "unknown",
+      "phoneOnly": "unknown",
+      "lineAvoid": "unknown",
+      "locopi": false,
+      "confidenceCode": "research",
+      "confidenceLabel": "△ 現況確認待ち",
+      "researchOnly": true,
+      "smartphoneNeed": "unknown",
+      "smartphoneNeedLabel": "❔ 注文経路未確認",
+      "alternativeCode": "unknown",
+      "alternativeLabel": "❔ スマホ以外の注文経路未確認",
+      "orderType": "unknown",
+      "orderClass": "unknown",
+      "orderLabel": "？ 注文方法未確認",
+      "orderClassLabel": "？ 注文方法未確認",
+      "icon": "？",
+      "paymentCode": "cash-only",
+      "paymentLabel": "💴 現金のみ有力（2025年取材）・2026年現況要確認",
+      "id": "niigata-harasen-20261205",
+      "name": "原泉食堂",
+      "city": "三条市",
+      "address": "新潟県三条市直江町3-1-32",
+      "source": "https://www.niigata-gate.com/sanjo-harasen-dekamori/",
+      "source2": "https://tabelog.com/niigata/A1501/A150102/15006125/",
+      "notes": [
+        "2025年の地域グルメ取材記事に『現金のみ（カード・電子マネー不可）』と明記。QR決済については別途現況確認。",
+        "2026年10月訪問の食べログ口コミで営業継続を補強。",
+        "三条市地産地消推進店一覧と新潟県麺類飲食業生活衛生同業組合の登録店舗に同住所で記載。『原泉』と『原泉食堂』は同一店舗として扱う。",
+        "2026年の決済実例と口頭/券売機の注文方式は未確認。"
+      ],
+      "researchStatus": "現金のみ取材あり・2026年営業継続あり、2026年の決済と注文方法を再確認"
     }
   ]
 }
