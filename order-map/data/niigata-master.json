@@ -61,17 +61,17 @@
     },
     "latest_audit": {
       "date": "2026-12-05",
-      "round": 159,
-      "new_records": 3,
+      "round": 160,
+      "new_records": 2,
       "modified_records": 2,
-      "scope": "分水の口頭現金と券売機、寺泊の過去現金払い保留、既存三条券売機住所と燕三条現金実例"
+      "scope": "分水現金専用候補・吉田公式現金案内・三条券売機QR決済矛盾修正"
     }
   },
   "counts": {
     "baseline": 40,
     "uploaded_document_unique": 95,
-    "new_web_research": 44,
-    "total": 179
+    "new_web_research": 46,
+    "total": 181
   },
   "records": [
     {
@@ -2813,7 +2813,8 @@
       "notes": [
         "原文（調査記録より）：25｜麺処 清水 三条店｜三条市保内（番地要追跡）\n　2025年8月に現金専用券売機、2026年9月にも食券制の利用記録。現在の現金専用継続は要再確認。\n　区分：食券制／現金のみ有力・更新要確認\n　出典：",
         "本記録は外部ウェブ/利用者記録。直接電話・現地での現況確認は未実施。",
-        "【第159次照合】店舗掲載に『三条市上保内乙289』と住所が明記。2026年9月の訪問記録で食券制、券売機は現金のみとの訪問記録も検索結果に掲載。現金専用の現況は直接未確認。"
+        "【第159次照合】店舗掲載に『三条市上保内乙289』と住所が明記。2026年9月の訪問記録で食券制、券売機は現金のみとの訪問記録も検索結果に掲載。現金専用の現況は直接未確認。",
+        "【第160次再照合】2026年9月来店口コミで券売機は現金のみ。しかし食べログ店舗欄はQRコード決済可と掲載。同じ支払い経路か、別窓口か、掲載の誤りかは未確認。『店舗全体が現金必須』とは断定せず決済矛盾として保留する。"
       ],
       "orderClass": "ticket",
       "orderClassLabel": "🎫 券売機",
@@ -2823,8 +2824,8 @@
       "alternativeLabel": "✅ 券売機注文の実績",
       "registrationCode": "unknown",
       "registrationLabel": "LINE友達登録要否未確認",
-      "paymentCode": "cash-only",
-      "paymentLabel": "💴 現金のみ記録（時点要確認）",
+      "paymentCode": "conflict",
+      "paymentLabel": "⚠️ 券売機は現金専用との実例／店全体はQR決済可の掲載・別経路未確認",
       "walletOnly": "unknown",
       "phoneOnly": "unknown",
       "lineAvoid": "unknown",
@@ -2832,11 +2833,20 @@
       "confidenceCode": "research",
       "confidenceLabel": "△ 過去調査資料",
       "researchOnly": false,
-      "researchStatus": "所在地を確認。券売機の現金のみ利用例あり、実機現況要確認",
+      "researchStatus": "現金券売機の利用実例とQR決済可掲載が矛盾。別経路の有無は保留",
       "source_rounds": [
         "第1弾相当・追加調査"
       ],
-      "sourceArchive": "第1弾相当・追加調査"
+      "sourceArchive": "第1弾相当・追加調査",
+      "verification_history": [
+        {
+          "checked": "2026-12-05",
+          "summary": "2026年訪問の券売機現金のみと掲載QR決済可の不一致を検出し、店舗全体の現金のみを保留",
+          "sources": [
+            "https://tabelog.com/niigata/A1501/A150102/15018491/dtlrvwlst/?type=0"
+          ]
+        }
+      ]
     },
     {
       "id": "NII-REC-20261205-025",
@@ -7364,9 +7374,21 @@
       "notes": [
         "食べログではQRコード決済PayPay可、カード・電子マネー不可。現金のみと誤分類しない。",
         "新潟県麺類飲食業生活衛生同業組合に三条市興野1-6-6で掲載。",
-        "料理を口頭注文したと断定できる直接の注文方式資料は今回得られず保留。"
+        "料理を口頭注文したと断定できる直接の注文方式資料は今回得られず保留。",
+        "【第160次照合】別の古い飲食店紹介には『現金のみ』とあるが、食べログやRettyの現行掲載はPayPay可。現金必須とせずQR決済対応掲載を優先して保持。ただし実決済は未確認。"
       ],
-      "researchStatus": "PayPay掲載。注文方式未確認"
+      "researchStatus": "PayPay掲載。注文方式未確認",
+      "verification_history": [
+        {
+          "checked": "2026-12-05",
+          "summary": "現金のみという旧掲載と、PayPay可の複数媒体掲載を比較。現金必須の判定はしない。",
+          "sources": [
+            "https://nlab.itmedia.co.jp/research/catalog/2869289/",
+            "https://tabelog.com/niigata/A1501/A150102/15007042/",
+            "https://retty.me/area/PRE15/ARE498/SUB49802/100000469420/"
+          ]
+        }
+      ]
     },
     {
       "chain": "個店",
@@ -8028,6 +8050,94 @@
         "角上魚類の売り場会計と2階食堂の会計は区別する。"
       ],
       "researchStatus": "現金のみは古い訪問記録。2026営業情報あり、住所末尾にも矛盾がある"
+    },
+    {
+      "chain": "個店",
+      "pref": "新潟県",
+      "flow": [],
+      "verified": "2026-12-05",
+      "sourceKind": "店舗案内・利用者記録",
+      "sourceLabel": "新潟県第160次",
+      "source_rounds": [
+        "第160次"
+      ],
+      "registrationCode": "unknown",
+      "registrationLabel": "LINE登録の要否未確認",
+      "walletOnly": "yes",
+      "phoneOnly": "unknown",
+      "lineAvoid": "unknown",
+      "locopi": false,
+      "researchOnly": false,
+      "confidenceCode": "probable",
+      "confidenceLabel": "○ 公開資料あり",
+      "id": "niigata-grillookura-20261205",
+      "name": "グリルおおくら",
+      "city": "燕市",
+      "address": "新潟県燕市分水新町1-7-9",
+      "orderType": "unknown",
+      "orderClass": "unknown",
+      "orderLabel": "？ 注文方法未確認",
+      "orderClassLabel": "？ 注文方法未確認",
+      "icon": "？",
+      "smartphoneNeed": "unknown",
+      "smartphoneNeedLabel": "❔ 注文方法未確認",
+      "alternativeCode": "unknown",
+      "alternativeLabel": "❔ 口頭注文の方法未確認",
+      "paymentCode": "cash-only",
+      "paymentLabel": "💴 現金のみ有力（来店口コミ・サイト掲載）",
+      "source": "https://restaurantguru.jp/Grill-Okura-Tsubame",
+      "source2": "https://rubese.net/gurucomi/?id=1317606",
+      "notes": [
+        "レストラン掲載サイトに『現金のみ』と表示。利用者レビューにも『現金支払いのみ』の報告あり。",
+        "燕市観光協会・飲食情報サイトで燕市分水新町1-7-9の同一店舗を確認。",
+        "注文を店員に口頭で行ったと断定できる記録は今回不十分。現時点では注文方法未確認。",
+        "最新のキャッシュレス導入有無は未確認。"
+      ],
+      "researchStatus": "現金専用の複数掲載・口コミあり。注文方法と2026年12月の決済現況は再確認"
+    },
+    {
+      "chain": "個店",
+      "pref": "新潟県",
+      "flow": [],
+      "verified": "2026-12-05",
+      "sourceKind": "店舗案内・利用者記録",
+      "sourceLabel": "新潟県第160次",
+      "source_rounds": [
+        "第160次"
+      ],
+      "registrationCode": "unknown",
+      "registrationLabel": "LINE登録の要否未確認",
+      "walletOnly": "yes",
+      "phoneOnly": "unknown",
+      "lineAvoid": "unknown",
+      "locopi": false,
+      "researchOnly": false,
+      "confidenceCode": "probable",
+      "confidenceLabel": "○ 公開資料あり",
+      "id": "niigata-karintei-20261205",
+      "name": "村の洋食屋 かりん亭",
+      "city": "燕市",
+      "address": "新潟県燕市吉田鴻巣405-3",
+      "orderType": "unknown",
+      "orderClass": "unknown",
+      "orderLabel": "？ 注文方法未確認",
+      "orderClassLabel": "？ 注文方法未確認",
+      "icon": "？",
+      "smartphoneNeed": "unknown",
+      "smartphoneNeedLabel": "❔ 注文経路未確認",
+      "alternativeCode": "unknown",
+      "alternativeLabel": "❔ 店員口頭注文の直接根拠未確認",
+      "paymentCode": "cash-only",
+      "paymentLabel": "💴 現金のみ（店SNSの自己紹介）",
+      "source": "https://www13.twstalker.com/karin_1985",
+      "source2": "https://tabelog.com/niigata/A1501/A150102/15000937/",
+      "notes": [
+        "店舗SNS（@karin_1985）のプロフィールに『お支払いは現金のみです』と明記され、掲載サイトもカード・電子マネー・QR決済不可。",
+        "2026年4月来店の口コミあり。2026年12月の現地決済の直接確認ではない。",
+        "SNSに『LINEスタンプも販売中』とあるが、LINE友だち登録が通常注文に必要という根拠ではない。",
+        "注文方法は口頭・レジ注文等を断定しない。"
+      ],
+      "researchStatus": "店舗発信の現金のみ案内と2026年営業記録。注文方式は未確認"
     }
   ]
 }
