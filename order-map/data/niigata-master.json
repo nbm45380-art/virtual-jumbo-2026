@@ -61,17 +61,17 @@
     },
     "latest_audit": {
       "date": "2026-12-05",
-      "round": 154,
+      "round": 155,
       "new_records": 4,
-      "modified_records": 0,
-      "scope": "中越現金専用セルフレジ、十日町券売機、加茂の対人口頭注文、魚沼決済保留"
+      "modified_records": 1,
+      "scope": "弥彦現金のみ新店、燕の現金口頭店・条件付き現金会計、三条PayPay掲載、大むら2026補強"
     }
   },
   "counts": {
     "baseline": 40,
     "uploaded_document_unique": 95,
-    "new_web_research": 26,
-    "total": 161
+    "new_web_research": 30,
+    "total": 165
   },
   "records": [
     {
@@ -6183,7 +6183,8 @@
       "notes": [
         "会計が現金のみである一方、注文にタブレットを利用する事例。階・席種による運用差に注意。",
         "原資料の支払い：現金のみとの店舗掲載と2026年利用者報告",
-        "原資料のスマホ条件：店側備付タブレット利用。自分のスマホを要する証拠なし"
+        "原資料のスマホ条件：店側備付タブレット利用。自分のスマホを要する証拠なし",
+        "【第155次照合】2026年11月来店の食べログ口コミに『会計が現金のみ』と明記。旧タブレット注文記録と合わせ、現金専用・店内タブレットを区別して維持。以前の訪問ブログでは店員への口頭注文の利用例もあるが、常時対応は未確認。"
       ],
       "orderClass": "tablet",
       "orderClassLabel": "🖥️ 店側タブレット",
@@ -6205,6 +6206,17 @@
       "researchStatus": "2026年再調査・未確認事項あり",
       "source_rounds": [
         "2026-12-05再調査"
+      ],
+      "source2": "https://tabelog.com/niigata/A1501/A150102/15001593/dtlrvwlst/B539529714/",
+      "verification_history": [
+        {
+          "checked": "2026-12-05",
+          "summary": "2026年11月の現金のみ利用報告で決済補強、口頭注文は過去の利用例で現況保留",
+          "sources": [
+            "https://tabelog.com/niigata/A1501/A150102/15001593/dtlrvwlst/B539529714/",
+            "https://niigata-ramen-blog.com/?p=14907"
+          ]
+        }
       ]
     },
     {
@@ -7214,6 +7226,180 @@
       "confidenceCode": "research",
       "confidenceLabel": "△ 決済掲載のみ",
       "researchOnly": true
+    },
+    {
+      "chain": "個店",
+      "pref": "新潟県",
+      "flow": [],
+      "verified": "2026-12-05",
+      "sourceKind": "店舗公式・2026訪問記録・掲載情報",
+      "sourceLabel": "新潟県第155次",
+      "source_rounds": [
+        "第155次"
+      ],
+      "lineAvoid": "unknown",
+      "locopi": false,
+      "registrationCode": "unknown",
+      "registrationLabel": "通常注文のLINE登録要否未確認",
+      "walletOnly": "yes",
+      "phoneOnly": "unknown",
+      "researchOnly": false,
+      "confidenceCode": "probable",
+      "confidenceLabel": "○ 公開根拠あり",
+      "id": "niigata-oyahiko-20261205",
+      "name": "おやひこカフェ",
+      "city": "弥彦村",
+      "address": "新潟県西蒲原郡弥彦村大字弥彦959-10",
+      "orderType": "unknown",
+      "orderClass": "unknown",
+      "orderLabel": "？ 注文方法未確認",
+      "orderClassLabel": "？ 注文方法未確認",
+      "icon": "？",
+      "smartphoneNeed": "unknown",
+      "smartphoneNeedLabel": "❔ 注文方法未確認",
+      "alternativeCode": "unknown",
+      "alternativeLabel": "❔ 口頭注文未確認",
+      "paymentCode": "cash-only",
+      "paymentLabel": "💴 現金のみ（公式）",
+      "source": "https://sites.google.com/view/oyahikocafe/",
+      "source2": "https://gatachira.com/local/open-close/10223368/",
+      "notes": [
+        "店舗公式サイトが支払いは現金のみと明記。",
+        "2026年10月8日開業。2026年12月1日の新店記事に現役営業情報あり。",
+        "不定期営業。店舗のInstagram等で営業日確認が必要。",
+        "注文は店員への口頭・レジ・卓上など方式未確認のため、推測しない。"
+      ],
+      "researchStatus": "2026年新店・公式現金専用。注文経路は調査継続"
+    },
+    {
+      "chain": "個店",
+      "pref": "新潟県",
+      "flow": [],
+      "verified": "2026-12-05",
+      "sourceKind": "店舗公式・2026訪問記録・掲載情報",
+      "sourceLabel": "新潟県第155次",
+      "source_rounds": [
+        "第155次"
+      ],
+      "lineAvoid": "unknown",
+      "locopi": false,
+      "registrationCode": "na",
+      "registrationLabel": "口頭注文にLINE登録不要",
+      "walletOnly": "yes",
+      "phoneOnly": "no",
+      "researchOnly": false,
+      "confidenceCode": "probable",
+      "confidenceLabel": "○ 公開根拠あり",
+      "id": "niigata-kadoya-tsubame-20261205",
+      "name": "食堂 かどや",
+      "city": "燕市",
+      "address": "新潟県燕市南5-7-19",
+      "orderType": "oral",
+      "orderClass": "oral",
+      "orderLabel": "🗣️ 口頭注文",
+      "orderClassLabel": "🗣️ 口頭注文",
+      "icon": "🗣",
+      "smartphoneNeed": "not-needed",
+      "smartphoneNeedLabel": "🟢 店員への口頭注文",
+      "alternativeCode": "yes",
+      "alternativeLabel": "✅ 口頭注文確認",
+      "paymentCode": "cash-only",
+      "paymentLabel": "💴 現金のみ（2026年訪問記録）",
+      "source": "https://ramen-muscle.com/87822.html/",
+      "source2": "https://tabelog.com/niigata/A1501/A150102/15006603/",
+      "notes": [
+        "2026年11月末公開の実食記事に『壁貼り＆卓上メニューを見て口頭でオーダー』『支払いは現金のみ』と明記。",
+        "食べログ掲載はカード・電子マネー・QR決済不可。",
+        "燕市の公式クーポン取扱店一覧にも同住所で掲載。電子クーポン等の期間限定施策は通常の現金専用性と別管理。"
+      ],
+      "researchStatus": "2026年の口頭注文・現金のみ利用記録、決済掲載で補強"
+    },
+    {
+      "chain": "個店",
+      "pref": "新潟県",
+      "flow": [],
+      "verified": "2026-12-05",
+      "sourceKind": "店舗公式・2026訪問記録・掲載情報",
+      "sourceLabel": "新潟県第155次",
+      "source_rounds": [
+        "第155次"
+      ],
+      "lineAvoid": "unknown",
+      "locopi": false,
+      "registrationCode": "unknown",
+      "registrationLabel": "通常注文のLINE登録要否未確認",
+      "walletOnly": "no",
+      "phoneOnly": "unknown",
+      "researchOnly": false,
+      "confidenceCode": "probable",
+      "confidenceLabel": "○ 公開根拠あり",
+      "id": "niigata-marutake-sanjo-20261205",
+      "name": "丸竹食堂",
+      "city": "三条市",
+      "address": "新潟県三条市興野1-6-6",
+      "orderType": "unknown",
+      "orderClass": "unknown",
+      "orderLabel": "？ 注文方法未確認",
+      "orderClassLabel": "？ 注文方法未確認",
+      "icon": "？",
+      "smartphoneNeed": "unknown",
+      "smartphoneNeedLabel": "❔ 未確認",
+      "alternativeCode": "unknown",
+      "alternativeLabel": "❔ 未確認",
+      "paymentCode": "cashless",
+      "paymentLabel": "PayPay対応の店舗掲載あり（カード・電子マネー不可）",
+      "source": "https://tabelog.com/niigata/A1501/A150102/15007042/",
+      "source2": "https://www.chuokai-niigata.or.jp/niigata-kenmen/shops.html",
+      "notes": [
+        "食べログではQRコード決済PayPay可、カード・電子マネー不可。現金のみと誤分類しない。",
+        "新潟県麺類飲食業生活衛生同業組合に三条市興野1-6-6で掲載。",
+        "料理を口頭注文したと断定できる直接の注文方式資料は今回得られず保留。"
+      ],
+      "researchStatus": "PayPay掲載。注文方式未確認"
+    },
+    {
+      "chain": "個店",
+      "pref": "新潟県",
+      "flow": [],
+      "verified": "2026-12-05",
+      "sourceKind": "店舗公式・2026訪問記録・掲載情報",
+      "sourceLabel": "新潟県第155次",
+      "source_rounds": [
+        "第155次"
+      ],
+      "lineAvoid": "unknown",
+      "locopi": false,
+      "registrationCode": "unknown",
+      "registrationLabel": "通常注文のLINE登録要否未確認",
+      "walletOnly": "conditional",
+      "phoneOnly": "unknown",
+      "researchOnly": false,
+      "confidenceCode": "probable",
+      "confidenceLabel": "○ 公開根拠あり",
+      "id": "niigata-washoku-en-20261205",
+      "name": "和食カフェ えん",
+      "city": "燕市",
+      "address": "新潟県燕市水道町3-19-21",
+      "orderType": "unknown",
+      "orderClass": "unknown",
+      "orderLabel": "？ 注文方法未確認",
+      "orderClassLabel": "？ 注文方法未確認",
+      "icon": "？",
+      "smartphoneNeed": "unknown",
+      "smartphoneNeedLabel": "❔ 未確認",
+      "alternativeCode": "unknown",
+      "alternativeLabel": "❔ 未確認",
+      "paymentCode": "conditional-cash",
+      "paymentLabel": "⚠️ 1,000円以下は現金払いのみ／超過時はキャッシュレス掲載",
+      "source": "https://tabelog.com/niigata/A1501/A150102/15019254/",
+      "source2": "https://washokucafe-en.com/",
+      "notes": [
+        "食べログ備考『1000円以下は現金払いのみ』。金額依存の現金必須のため全決済現金専用としない。",
+        "カード・交通系電子マネー・iD・QUICPay・PayPay・d払い・楽天ペイ・au PAYの掲載あり。",
+        "2026年3月・5月の利用口コミがあり営業継続の証拠。",
+        "注文方式は未確認。1,000円ちょうどは『以下』条件に含む。"
+      ],
+      "researchStatus": "支払額1,000円以下は現金のみ掲載。最新運用確認待ち"
     }
   ]
 }
