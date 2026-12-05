@@ -61,17 +61,17 @@
     },
     "latest_audit": {
       "date": "2026-12-05",
-      "round": 157,
-      "new_records": 2,
-      "modified_records": 2,
-      "scope": "三条の現金口頭注文、寺泊公式PayPay、既存店情報矛盾の再点検"
+      "round": 158,
+      "new_records": 4,
+      "modified_records": 0,
+      "scope": "寺泊公式現金専用、与板のランチ現金制限、与板・三島のキャッシュレス対応"
     }
   },
   "counts": {
     "baseline": 40,
     "uploaded_document_unique": 95,
-    "new_web_research": 37,
-    "total": 172
+    "new_web_research": 41,
+    "total": 176
   },
   "records": [
     {
@@ -7723,6 +7723,178 @@
         "巻（新潟市西蒲区）の『こまどり』とは別の寺泊店舗。"
       ],
       "researchStatus": "公式PayPay対応、店内注文方式未確認。持帰りは電話・店頭注文の公式根拠あり"
+    },
+    {
+      "chain": "個店",
+      "pref": "新潟県",
+      "flow": [],
+      "verified": "2026-12-05",
+      "sourceKind": "公式サイト・店舗掲載",
+      "sourceLabel": "第158次新潟県調査",
+      "source_rounds": [
+        "第158次"
+      ],
+      "registrationCode": "unknown",
+      "registrationLabel": "LINE友だち登録の要否未確認",
+      "walletOnly": "yes",
+      "phoneOnly": "unknown",
+      "lineAvoid": "unknown",
+      "locopi": false,
+      "researchOnly": false,
+      "confidenceCode": "probable",
+      "confidenceLabel": "○ 公開資料あり",
+      "id": "niigata-laportablu-20261205",
+      "name": "ラ・ポルタブルー",
+      "city": "長岡市",
+      "address": "新潟県長岡市寺泊野積107-117",
+      "orderType": "unknown",
+      "orderClass": "unknown",
+      "orderLabel": "？ 店内注文方法未確認",
+      "orderClassLabel": "？ 注文方法未確認",
+      "icon": "？",
+      "smartphoneNeed": "unknown",
+      "smartphoneNeedLabel": "❔ 店内注文経路未確認",
+      "alternativeCode": "unknown",
+      "alternativeLabel": "❔ 店内の口頭注文未確認／持帰りは電話事前注文可",
+      "paymentCode": "cash-only",
+      "paymentLabel": "💴 現金のみ（公式案内）",
+      "source": "https://www.la-porta-blu.com/shop-info",
+      "source2": "https://www.teradomari-kankou.com/%E5%AF%BA%E6%B3%8A%E3%82%92%E6%BA%80%E5%96%AB/%E9%A3%9F%E3%81%B9%E3%82%8B/",
+      "notes": [
+        "公式店舗案内で『お支払方法：現金のみでお願いいたします』と明記。2026-12-05閲覧。",
+        "店舗公式は持ち帰りの事前注文・予約を電話で受付と案内。ただし店内通常注文の口頭対応を確定する根拠とはしない。",
+        "寺泊観光協会に所在地・営業案内が掲載。臨時休業・天候変更あり。"
+      ],
+      "researchStatus": "公式現金のみ。店内注文手段とスマホ代替は保留"
+    },
+    {
+      "chain": "個店",
+      "pref": "新潟県",
+      "flow": [],
+      "verified": "2026-12-05",
+      "sourceKind": "公式サイト・店舗掲載",
+      "sourceLabel": "第158次新潟県調査",
+      "source_rounds": [
+        "第158次"
+      ],
+      "registrationCode": "unknown",
+      "registrationLabel": "LINE友だち登録の要否未確認",
+      "walletOnly": "conditional",
+      "phoneOnly": "unknown",
+      "lineAvoid": "unknown",
+      "locopi": false,
+      "researchOnly": false,
+      "confidenceCode": "probable",
+      "confidenceLabel": "○ 公開資料あり",
+      "id": "niigata-hisanoya-20261205",
+      "name": "久廼弥",
+      "city": "長岡市",
+      "address": "新潟県長岡市与板町与板甲271",
+      "orderType": "unknown",
+      "orderClass": "unknown",
+      "orderLabel": "？ 注文方法未確認",
+      "orderClassLabel": "？ 注文方法未確認",
+      "icon": "？",
+      "smartphoneNeed": "unknown",
+      "smartphoneNeedLabel": "❔ 未確認",
+      "alternativeCode": "unknown",
+      "alternativeLabel": "❔ 未確認",
+      "paymentCode": "conditional-cash",
+      "paymentLabel": "⚠️ ランチは現金のみ／QR決済掲載あり（時間帯差）",
+      "source": "https://tabelog.com/niigata/A1502/A150201/15012940/",
+      "source2": "https://tabelog.com/niigata/A1502/A150201/15012940/dtlrvwlst/B457334328/",
+      "notes": [
+        "店舗掲載欄でカード不可・電子マネー不可・QR決済可（PayPay,d払い,楽天ペイ,au PAY）。",
+        "同じ店舗欄に『ランチは現金のみ可』と掲載されるため、通常のQR可とランチ限定の制限を別管理。",
+        "掲載更新欄は2025年11月。2026年の実決済報告は未確認。",
+        "注文経路は確認できず、推測で口頭注文には分類しない。"
+      ],
+      "researchStatus": "店舗媒体の時間帯別決済制限。現在の運用確認待ち"
+    },
+    {
+      "chain": "個店",
+      "pref": "新潟県",
+      "flow": [],
+      "verified": "2026-12-05",
+      "sourceKind": "公式サイト・店舗掲載",
+      "sourceLabel": "第158次新潟県調査",
+      "source_rounds": [
+        "第158次"
+      ],
+      "registrationCode": "unknown",
+      "registrationLabel": "LINE友だち登録の要否未確認",
+      "walletOnly": "no",
+      "phoneOnly": "unknown",
+      "lineAvoid": "unknown",
+      "locopi": false,
+      "researchOnly": false,
+      "confidenceCode": "probable",
+      "confidenceLabel": "○ 公開資料あり",
+      "id": "niigata-fujishokudo-nagaoka-20261205",
+      "name": "お食事処 冨士食堂",
+      "city": "長岡市",
+      "address": "新潟県長岡市上岩井6479",
+      "orderType": "unknown",
+      "orderClass": "unknown",
+      "orderLabel": "？ 店内注文方式未確認",
+      "orderClassLabel": "？ 注文方法未確認",
+      "icon": "？",
+      "smartphoneNeed": "unknown",
+      "smartphoneNeedLabel": "❔ 未確認",
+      "alternativeCode": "unknown",
+      "alternativeLabel": "❔ 未確認",
+      "paymentCode": "cashless",
+      "paymentLabel": "PayPay対応（店舗公式）",
+      "source": "https://fujishokudo.jimdofree.com/%E5%BA%97%E8%88%97%E6%A1%88%E5%86%85/",
+      "notes": [
+        "公式店舗案内に『PayPayでのお支払いも可能です』と明記。",
+        "店内通常注文が口頭・券売機・スマホなどのいずれかは資料から判断できない。",
+        "現金必須の分類には入れない。"
+      ],
+      "researchStatus": "PayPayは公式情報。注文方式を継続調査"
+    },
+    {
+      "chain": "個店",
+      "pref": "新潟県",
+      "flow": [],
+      "verified": "2026-12-05",
+      "sourceKind": "公式サイト・店舗掲載",
+      "sourceLabel": "第158次新潟県調査",
+      "source_rounds": [
+        "第158次"
+      ],
+      "registrationCode": "unknown",
+      "registrationLabel": "LINE友だち登録の要否未確認",
+      "walletOnly": "no",
+      "phoneOnly": "unknown",
+      "lineAvoid": "unknown",
+      "locopi": false,
+      "researchOnly": false,
+      "confidenceCode": "probable",
+      "confidenceLabel": "○ 公開資料あり",
+      "id": "niigata-hanayoshi-yoita-20261205",
+      "name": "和食 花吉",
+      "city": "長岡市",
+      "address": "新潟県長岡市与板町与板401",
+      "orderType": "unknown",
+      "orderClass": "unknown",
+      "orderLabel": "？ 注文方式未確認",
+      "orderClassLabel": "？ 注文方法未確認",
+      "icon": "？",
+      "smartphoneNeed": "unknown",
+      "smartphoneNeedLabel": "❔ 未確認",
+      "alternativeCode": "unknown",
+      "alternativeLabel": "❔ 未確認",
+      "paymentCode": "cashless",
+      "paymentLabel": "カード・交通系IC・iD・QUICPay利用可の店舗掲載",
+      "source": "https://tabelog.com/niigata/A1502/A150201/15020325/",
+      "source2": "https://gourmet.level-001.com/shop00224610/",
+      "notes": [
+        "食べログ店舗情報でカード（JCB、AMEX）と電子マネー（交通系、iD、QUICPay）可と掲載。",
+        "支払い実機の最新情報や店内注文方式は未確認。",
+        "現金専用候補から除外。"
+      ],
+      "researchStatus": "決済媒体の掲載情報。口頭注文の確認待ち"
     }
   ]
 }
