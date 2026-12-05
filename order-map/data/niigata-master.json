@@ -61,16 +61,16 @@
     },
     "latest_audit": {
       "date": "2026-12-05",
-      "modified_records": 7,
-      "new_records": 4,
-      "scope": "注文が店内個人スマホか、口頭代替が全品か、券売機現金専用かを精査"
+      "modified_records": 6,
+      "new_records": 1,
+      "scope": "開店新店の口頭代替判明・QR注文のスタッフ説明と代替区分・チェーン店別決済の照合・2026年8/9月QR注文運用差"
     }
   },
   "counts": {
     "baseline": 40,
     "uploaded_document_unique": 95,
-    "new_web_research": 12,
-    "total": 147
+    "new_web_research": 13,
+    "total": 148
   },
   "records": [
     {
@@ -1000,7 +1000,7 @@
       "city": "阿賀野市",
       "address": "新潟県阿賀野市窪川原553-2",
       "orderType": "ticket",
-      "orderLabel": "🎫 券売機",
+      "orderLabel": "共通券売機による食券注文（複数飲食テナント）",
       "icon": "🎫",
       "flow": [],
       "verified": "2026-11-15",
@@ -1012,25 +1012,38 @@
         "注文：2025年現地訪問記録で、共通のタッチパネル式券売機2台で複数店分を購入・番号呼出。",
         "決済：同記録では現金またはPayPay。",
         "保留：2026年のその他電子決済の対応状況。",
-        "判定：共通券売機／現金・PayPayの過去実績。"
+        "判定：共通券売機／現金・PayPayの過去実績。",
+        "【2026-12-05再確認】食の広場は駅そばあがの等の複数テナントを持つ。訪問記録では共通券売機の現金またはPayPay。おにぎり等を売る『あがのおいしい調理室』は別売場・会計経路のため混同禁止。"
       ],
       "orderClass": "ticket",
-      "orderClassLabel": "🎫 券売機",
+      "orderClassLabel": "🎫 共通券売機",
       "smartphoneNeed": "not-needed",
       "smartphoneNeedLabel": "🟢 スマホ不要の注文方式あり",
       "alternativeCode": "yes",
       "alternativeLabel": "✅ スマホ不要",
       "registrationCode": "na",
       "registrationLabel": "LINE登録不要（通常注文に関する記録）",
-      "paymentCode": "cash-and-cashless",
-      "paymentLabel": "💳 現金＋キャッシュレス情報あり",
+      "paymentCode": "route-split",
+      "paymentLabel": "💴 現金またはPayPay（2025年訪問記録）／2026年の他手段は未確認",
       "confidenceCode": "probable",
       "confidenceLabel": "○ 公開資料あり",
       "walletOnly": "unknown",
       "phoneOnly": "no",
       "lineAvoid": "unknown",
       "locopi": false,
-      "researchOnly": false
+      "researchOnly": false,
+      "researchStatus": "公式サイトで食の広場の店舗構成継続を確認。券売機現金＋PayPayは2025年実例で2026年運用未確認",
+      "verification_history": [
+        {
+          "checked": "2026-12-05",
+          "summary": "食の広場は駅そばあがの等の複数テナントを持つ。訪問記録では共通券売機の現金またはPayPay。おにぎり等を売る『あがのおいしい調理室』は別売場・会計経路のため混同禁止。",
+          "sources": [
+            "https://agano.co.jp/eatspace/",
+            "https://tenkin-higupi.com/michinoeki_agano/"
+          ]
+        }
+      ],
+      "source2": "https://tenkin-higupi.com/michinoeki_agano/"
     },
     {
       "id": "niigata-1y161qz",
@@ -1089,7 +1102,8 @@
       "notes": [
         "決済：カード・QR決済対応、電子マネー不可との掲載。",
         "注文：未確認。系列他店のQR注文を自動適用しない。",
-        "判定：キャッシュレス対応／注文方法未確認。"
+        "判定：キャッシュレス対応／注文方法未確認。",
+        "【2026-12-05再確認】店舗公式の阿賀野店情報で現役店を確認。店舗掲載でAMEXとQR決済利用可、電子マネー不可。系列長岡店のQR＋口頭併用を自動的に引き継がない。2026年の訪問記事に直接の注文端末記述はなし。"
       ],
       "orderClass": "smartphone",
       "orderClassLabel": "📱 QR/モバイル注文",
@@ -1099,15 +1113,27 @@
       "alternativeLabel": "⏸ 代替手段未確認",
       "registrationCode": "unknown",
       "registrationLabel": "LINE友だち登録必須か未確認",
-      "paymentCode": "unknown",
-      "paymentLabel": "決済確認中",
+      "paymentCode": "cashless",
+      "paymentLabel": "💳 カード（AMEX）・QR決済対応／電子マネー不可（店舗掲載）",
       "confidenceCode": "probable",
       "confidenceLabel": "○ 公開資料あり",
       "walletOnly": "unknown",
       "phoneOnly": "unknown",
       "lineAvoid": "unknown",
       "locopi": false,
-      "researchOnly": false
+      "researchOnly": false,
+      "researchStatus": "2026年訪問記録と公式店舗ページで現役店を確認／店内注文の端末・口頭注文は未確認",
+      "verification_history": [
+        {
+          "checked": "2026-12-05",
+          "summary": "店舗公式の阿賀野店情報で現役店を確認。店舗掲載でAMEXとQR決済利用可、電子マネー不可。系列長岡店のQR＋口頭併用を自動的に引き継がない。2026年の訪問記事に直接の注文端末記述はなし。",
+          "sources": [
+            "https://sakurafoods.jp/seimenyaagano/",
+            "https://tabelog.com/niigata/A1505/A150501/15013952/"
+          ]
+        }
+      ],
+      "source2": "https://tabelog.com/niigata/A1505/A150501/15013952/"
     },
     {
       "id": "niigata-wk8hsr",
@@ -1473,7 +1499,8 @@
         "判定：キャッシュレス対応／注文方法・LINE登録要否・代替注文は未確認。",
         "",
         "【横断的に確認した項目】",
-        "A. 粟島のAWA島ペイは、確認した公式情報に飲食店での取扱いがなく、島の各飲食店のキャッシュレス対応と同一視しない。"
+        "A. 粟島のAWA島ペイは、確認した公式情報に飲食店での取扱いがなく、島の各飲食店のキャッシュレス対応と同一視しない。",
+        "【2026-12-05再確認】店舗情報にカード・電子マネー・QR決済対応、住所を確認。決済用QRを注文用QRと取り違えない。別店舗長岡店のQR＋口頭併用を村上店に適用しない。"
       ],
       "orderClass": "smartphone",
       "orderClassLabel": "📱 QR/モバイル注文",
@@ -1483,15 +1510,26 @@
       "alternativeLabel": "⏸ 代替手段未確認",
       "registrationCode": "unknown",
       "registrationLabel": "LINE友だち登録必須か未確認",
-      "paymentCode": "cash-and-cashless",
-      "paymentLabel": "💳 現金＋キャッシュレス情報あり",
+      "paymentCode": "cashless",
+      "paymentLabel": "💳 カード・電子マネー・QR決済対応（店舗掲載）",
       "confidenceCode": "probable",
       "confidenceLabel": "○ 公開資料あり",
       "walletOnly": "unknown",
       "phoneOnly": "unknown",
       "lineAvoid": "unknown",
       "locopi": false,
-      "researchOnly": false
+      "researchOnly": false,
+      "researchStatus": "店舗掲載で各種キャッシュレス対応／QR注文の有無・店内口頭代替は未確認",
+      "verification_history": [
+        {
+          "checked": "2026-12-05",
+          "summary": "店舗情報にカード・電子マネー・QR決済対応、住所を確認。決済用QRを注文用QRと取り違えない。別店舗長岡店のQR＋口頭併用を村上店に適用しない。",
+          "sources": [
+            "https://tabelog.com/niigata/A1505/A150504/15024969/"
+          ]
+        }
+      ],
+      "source2": ""
     },
     {
       "id": "NII-26-001",
@@ -2037,26 +2075,27 @@
       "name": "みんなの食堂 ちょっといっさく",
       "pref": "新潟県",
       "city": "新潟市",
-      "address": "",
+      "address": "新潟県新潟市江南区下早通柳田1-1-1 イオンモール新潟亀田インター1F",
       "orderType": "smartphone",
-      "orderLabel": "スマホ/QR注文（資料記録）",
+      "orderLabel": "卓上QRから客自身のスマホで注文（2026年の複数口コミ）",
       "icon": "📱",
       "flow": [],
       "verified": "2026-11-15原資料（2026-12-05再整理）",
       "sourceKind": "過去調査ログ",
       "sourceLabel": "第1弾相当・追加調査",
       "source": "https://tabelog.com/niigata/A1501/A150101/15025492/dtlrvwlst/B530721280/",
-      "source2": "",
+      "source2": "https://tabelog.com/niigata/A1501/A150101/15025492/dtlrvwlst/B534731927/",
       "notes": [
         "原文（調査記録より）：08｜みんなの食堂 ちょっといっさく｜新潟市江南区下早通柳田1-1-1 イオンモール新潟亀田インター1F\n　2026年4月24日開業。訪問口コミで客のスマホからQRを読んで注文。カード対応掲載。代替・現金・LINE未確認。\n　区分：スマホQR注文／代替未確認\n　出典：",
-        "本記録は外部ウェブ/利用者記録。直接電話・現地での現況確認は未実施。"
+        "本記録は外部ウェブ/利用者記録。直接電話・現地での現況確認は未実施。",
+        "【2026-12-05再確認】運営元の公式店舗一覧で2026年4月24日開店を確認。2026年8月の訪問口コミで自分のスマホからQRコード注文。代替手段は記録なし。LINE公式アカウントの存在のみで登録要件を推定しない。"
       ],
       "orderClass": "smartphone",
-      "orderClassLabel": "📱 QR・スマホ注文",
+      "orderClassLabel": "📱 QRスマホ注文",
       "smartphoneNeed": "optional-unknown",
-      "smartphoneNeedLabel": "🔵 スマホ注文の記録・代替未確定",
+      "smartphoneNeedLabel": "🔵 スマホ注文確認／口頭代替未確認",
       "alternativeCode": "unknown",
-      "alternativeLabel": "？ 代替未確認",
+      "alternativeLabel": "？ 口頭・店側端末の代替方法未確認",
       "registrationCode": "unknown",
       "registrationLabel": "LINE友達登録要否未確認",
       "paymentCode": "unknown",
@@ -2068,11 +2107,21 @@
       "confidenceCode": "research",
       "confidenceLabel": "△ 過去調査資料",
       "researchOnly": false,
-      "researchStatus": "原資料記録・現況確認未了",
+      "researchStatus": "店舗公式の開店（2026年4月24日）＋2026年8月の自スマホQR注文を照合",
       "source_rounds": [
         "第1弾相当・追加調査"
       ],
-      "sourceArchive": "第1弾相当・追加調査"
+      "sourceArchive": "第1弾相当・追加調査",
+      "verification_history": [
+        {
+          "checked": "2026-12-05",
+          "summary": "運営元の公式店舗一覧で2026年4月24日開店を確認。2026年8月の訪問口コミで自分のスマホからQRコード注文。代替手段は記録なし。LINE公式アカウントの存在のみで登録要件を推定しない。",
+          "sources": [
+            "https://issaku.jp/shop/shop08/index.html",
+            "https://tabelog.com/niigata/A1501/A150101/15025492/dtlrvwlst/B534731927/"
+          ]
+        }
+      ]
     },
     {
       "id": "NII-REC-20261205-009",
@@ -4465,30 +4514,31 @@
       "name": "スパゲッティーのパンチョ 新潟赤道店",
       "pref": "新潟県",
       "city": "新潟市",
-      "address": "新潟市東区上王瀬町2-56",
+      "address": "新潟県新潟市東区上王瀬町2-56",
       "orderType": "smartphone",
-      "orderLabel": "スマホ/QR注文（資料記録）",
+      "orderLabel": "店内卓上QRから自身のスマホで注文（2026年7・8月訪問複数）",
       "icon": "📱",
       "flow": [],
       "verified": "2026-11-15原資料（2026-12-05再整理）",
       "sourceKind": "過去調査ログ",
       "sourceLabel": "第4弾",
-      "source": "",
-      "source2": "",
+      "source": "https://tabelog.com/niigata/A1501/A150101/15025722/dtlrvwlst/B531883844/",
+      "source2": "https://tabelog.com/niigata/A1501/A150101/15025722/dtlrvwlst/B534299408/",
       "notes": [
         "原文（調査記録より）：13. スパゲッティーのパンチョ 新潟赤道店（新潟市東区上王瀬町2-56）\n　2026年7月開店。利用記録でスマホ注文と店員による操作説明の実績あり。\n　分類：スマホ注文／操作支援実績あり。\n　未確認：注文の口頭代替、決済、LINE登録。\n　注意：スマホ操作説明だけでスマホ不要とは判定しない。",
-        "本記録は外部ウェブ/利用者記録。直接電話・現地での現況確認は未実施。"
+        "本記録は外部ウェブ/利用者記録。直接電話・現地での現況確認は未実施。",
+        "【2026-12-05再確認】2026年7月の口コミでQRスマホ注文に困った客への店員の操作説明あり、2026年8月もテーブルQR注文を確認。操作支援≠注文代行。公式の持ち帰りモバイル注文は別の注文経路とし、会員登録要否も店内注文へ適用しない。"
       ],
       "orderClass": "smartphone",
-      "orderClassLabel": "📱 QR・スマホ注文",
+      "orderClassLabel": "📱 店内QRスマホ注文",
       "smartphoneNeed": "optional-unknown",
-      "smartphoneNeedLabel": "🔵 スマホ注文の記録・代替未確定",
+      "smartphoneNeedLabel": "🔵 自スマホ注文を確認／スマホなしの注文は未確認",
       "alternativeCode": "unknown",
-      "alternativeLabel": "？ 代替未確認",
+      "alternativeLabel": "？ 店員がスマホ操作を説明した実例／口頭での料理注文の受付は未確認",
       "registrationCode": "unknown",
-      "registrationLabel": "LINE友達登録要否未確認",
+      "registrationLabel": "店内QR注文のLINE・会員登録要否は未確認（持ち帰り別）",
       "paymentCode": "unknown",
-      "paymentLabel": "？ 決済未確認",
+      "paymentLabel": "？ 同店の店内決済経路未確認",
       "walletOnly": "unknown",
       "phoneOnly": "unknown",
       "lineAvoid": "unknown",
@@ -4496,11 +4546,21 @@
       "confidenceCode": "research",
       "confidenceLabel": "△ 過去調査資料",
       "researchOnly": false,
-      "researchStatus": "原資料記録・現況確認未了",
+      "researchStatus": "2026年7・8月に複数の自スマホQR注文実例／スタッフ操作支援あり／口頭代替未確認",
       "source_rounds": [
         "第4弾"
       ],
-      "sourceArchive": "第4弾"
+      "sourceArchive": "第4弾",
+      "verification_history": [
+        {
+          "checked": "2026-12-05",
+          "summary": "2026年7月の口コミでQRスマホ注文に困った客への店員の操作説明あり、2026年8月もテーブルQR注文を確認。操作支援≠注文代行。公式の持ち帰りモバイル注文は別の注文経路とし、会員登録要否も店内注文へ適用しない。",
+          "sources": [
+            "https://tabelog.com/niigata/A1501/A150101/15025722/dtlrvwlst/B531883844/",
+            "https://tabelog.com/niigata/A1501/A150101/15025722/dtlrvwlst/B534299408/"
+          ]
+        }
+      ]
     },
     {
       "id": "NII-REC-20261205-064",
@@ -5965,9 +6025,9 @@
       "name": "中国料理 新東華楼 空港通り店",
       "pref": "新潟県",
       "city": "新潟市",
-      "address": "新潟県新潟市東区河渡甲（番地未確認）",
+      "address": "新潟県新潟市東区河渡甲388",
       "orderType": "smartphone",
-      "orderLabel": "スマホで注文した客の実例（開業初日の2026-12-01）",
+      "orderLabel": "スマホから注文、または店員への口頭注文（開店初日の訪問記事）",
       "icon": "📱",
       "flow": [],
       "verified": "2026-12-05（原記事掲載時期は注記）",
@@ -5978,18 +6038,19 @@
         "2026-12-01開業の訪問記事。高齢客が注文方法に戸惑ったとの記述。スマホ注文の実例があるがスマホ必須かは未確認。",
         "原資料の支払い：会計時に伝票クリップを持参したとの記事。決済手段未確認",
         "原資料のスマホ条件：スマホ以外の注文手段は未確認",
-        "【2026-12-05追加照合】12月1日開店後の来店記事にスマホ注文利用の記述あり。高齢者が操作に戸惑う状況の報告はあるがスマホ必須・LINE登録必須とは断定しない。"
+        "【2026-12-05追加照合】12月1日開店後の来店記事にスマホ注文利用の記述あり。高齢者が操作に戸惑う状況の報告はあるがスマホ必須・LINE登録必須とは断定しない。",
+        "【2026-12-05再確認】2026年12月3日公開、12月1日開店初日の訪問記事で『店員への口頭注文とスマホ注文の2通り』を明記。スマホ注文客の会計時には伝票クリップを持参との記録。予約掲載はPayPay利用可能と案内。店側と個人端末の注文経路を分離する。"
       ],
       "orderClass": "smartphone",
-      "orderClassLabel": "📱 スマホ注文の実例",
-      "smartphoneNeed": "optional-unknown",
-      "smartphoneNeedLabel": "🔵 スマホ注文・必須度未確認",
-      "alternativeCode": "unknown",
-      "alternativeLabel": "？ 未確認",
+      "orderClassLabel": "📱 スマホ注文＋口頭注文",
+      "smartphoneNeed": "not-needed",
+      "smartphoneNeedLabel": "🟢 スマホなしの口頭注文可（2026年12月訪問記事）",
+      "alternativeCode": "yes",
+      "alternativeLabel": "✅ 店員に口頭で注文できる（開店初日の記録）",
       "registrationCode": "unknown",
-      "registrationLabel": "LINE友だち登録要否未確認",
-      "paymentCode": "unknown",
-      "paymentLabel": "会計時に伝票クリップを持参したとの記事。決済手段未確認",
+      "registrationLabel": "スマホ注文のLINE友だち登録は未確認",
+      "paymentCode": "cashless",
+      "paymentLabel": "💳 PayPay対応の掲載あり／現金利用可否は要確認",
       "walletOnly": "unknown",
       "phoneOnly": "unknown",
       "lineAvoid": "unknown",
@@ -5997,7 +6058,7 @@
       "confidenceCode": "research",
       "confidenceLabel": "△ 2026年再調査記録（現況要確認）",
       "researchOnly": false,
-      "researchStatus": "2026-12-01開店後のスマホ注文例確認・代替未確認",
+      "researchStatus": "2026年12月1日開店・12月3日訪問記事で口頭注文とスマホ注文の双方を確認。会計の細部要確認",
       "source_rounds": [
         "2026-12-05再調査"
       ],
@@ -6009,6 +6070,14 @@
           "sources": [
             "https://niigata-ramen-blog.com/?p=24617",
             "https://gatachira.com/local/open-close/10229875/"
+          ]
+        },
+        {
+          "checked": "2026-12-05",
+          "summary": "2026年12月3日公開、12月1日開店初日の訪問記事で『店員への口頭注文とスマホ注文の2通り』を明記。スマホ注文客の会計時には伝票クリップを持参との記録。予約掲載はPayPay利用可能と案内。店側と個人端末の注文経路を分離する。",
+          "sources": [
+            "https://niigata-ramen-blog.com/?p=24617",
+            "https://www.hotpepper.jp/strJ004744304/"
           ]
         }
       ]
@@ -6469,6 +6538,49 @@
       "researchStatus": "2026年追加調査・一部未確認",
       "source_rounds": [
         "2026-12-05-B"
+      ]
+    },
+    {
+      "id": "NII-20261205-NEW-001",
+      "chain": "居酒屋",
+      "name": "村瀬 新潟駅前店",
+      "pref": "新潟県",
+      "city": "新潟市",
+      "address": "新潟県新潟市中央区花園1-2-2 コープシティ花園 GARESSO 3F",
+      "orderType": "smartphone",
+      "orderClass": "smartphone",
+      "orderLabel": "モバイルオーダー案内あり／2026年8月QR注文実例／9月にはQR注文準備中の実例",
+      "orderClassLabel": "📱 QR注文（時期・状況差あり）",
+      "icon": "📱",
+      "flow": [],
+      "verified": "2026-12-05",
+      "sourceKind": "店公式系・2026年利用者口コミ",
+      "sourceLabel": "公式系ページ・ホットペッパー口コミ",
+      "source": "https://tamaya-niigata.owst.jp/",
+      "source2": "https://www.hotpepper.jp/strJ003763613/report/detail_om0028032473_rn20260908A03410/",
+      "notes": [
+        "2026年8月15日来店者はQR注文できたと報告。9月7日の別の来店者はQRコード注文は準備中と言われたと報告。注文方法の時期・席・営業状態による差があり、2026年12月の通常時運用未確認。",
+        "LINE友だち登録の要否は未確認。通信品質の口コミあり、通信不能時の店員口頭対応は今回確認できず。",
+        "カード可・電子マネー不可・QR決済不可との店舗掲載。注文QRとQR決済は別。"
+      ],
+      "smartphoneNeed": "optional-unknown",
+      "smartphoneNeedLabel": "🔵 QR注文実例あり／スマホ必須かは未確認",
+      "alternativeCode": "unknown",
+      "alternativeLabel": "？ QR停止時の注文経路未確認",
+      "registrationCode": "unknown",
+      "registrationLabel": "LINE登録要否未確認",
+      "paymentCode": "cashless",
+      "paymentLabel": "💳 カード可／電子マネー・QR決済不可（店舗掲載）",
+      "walletOnly": "unknown",
+      "phoneOnly": "unknown",
+      "lineAvoid": "unknown",
+      "locopi": false,
+      "confidenceCode": "research",
+      "confidenceLabel": "⚠️ QR注文の時期差・要確認",
+      "researchOnly": false,
+      "researchStatus": "2026年8月QR利用実例・9月QR準備中の相違、口頭代替未確認",
+      "source_rounds": [
+        "2026-12-05"
       ]
     }
   ]
