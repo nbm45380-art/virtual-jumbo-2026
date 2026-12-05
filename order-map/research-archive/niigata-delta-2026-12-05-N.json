@@ -1,0 +1,34 @@
+{
+  "round": 160,
+  "date": "2026-12-05",
+  "prefecture": "新潟県",
+  "previous_total": 179,
+  "total": 181,
+  "added": [
+    "グリルおおくら",
+    "村の洋食屋 かりん亭"
+  ],
+  "modified": [
+    "麺処 清水 三条店",
+    "丸竹食堂"
+  ],
+  "skipped_duplicates": [],
+  "already_present": [
+    "中華蕎麦 おか部：既存登録。2026年10月の食券制現金のみ利用記録あり（再追加せず）"
+  ],
+  "continued_holds": [
+    "グリルおおくら：注文方式・現金のみの現況",
+    "かりん亭：注文方式・現金のみの現況",
+    "麺処 清水 三条店：QR決済掲載と現金専用券売機の別決済経路",
+    "丸竹食堂：PayPay実利用の現況"
+  ],
+  "sources": [
+    "https://restaurantguru.jp/Grill-Okura-Tsubame",
+    "https://rubese.net/gurucomi/?id=1317606",
+    "https://www13.twstalker.com/karin_1985",
+    "https://tabelog.com/niigata/A1501/A150102/15000937/",
+    "https://tabelog.com/niigata/A1501/A150102/15018491/dtlrvwlst/?type=0",
+    "https://tabelog.com/niigata/A1501/A150102/15007042/",
+    "https://littlesroom.com/niigata-tabemono/"
+  ]
+}
