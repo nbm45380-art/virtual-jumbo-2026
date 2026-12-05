@@ -1,0 +1,32 @@
+{
+  "round": 155,
+  "date": "2026-12-05",
+  "prefecture": "新潟県",
+  "previous_total": 161,
+  "total": 165,
+  "added": [
+    "おやひこカフェ",
+    "食堂 かどや",
+    "丸竹食堂",
+    "和食カフェ えん"
+  ],
+  "modified": [
+    "大むら食堂"
+  ],
+  "skipped_duplicates": [],
+  "continued_holds": [
+    "おやひこカフェ：注文方法、不定期営業日",
+    "丸竹食堂：注文方式とPayPay実機の現況",
+    "和食カフェ えん：口頭注文・端末と1,000円以下制限の現行適用",
+    "大むら食堂：口頭注文の恒常対応"
+  ],
+  "sources": [
+    "https://sites.google.com/view/oyahikocafe/",
+    "https://gatachira.com/local/open-close/10223368/",
+    "https://ramen-muscle.com/87822.html/",
+    "https://tabelog.com/niigata/A1501/A150102/15006603/",
+    "https://tabelog.com/niigata/A1501/A150102/15007042/",
+    "https://tabelog.com/niigata/A1501/A150102/15019254/",
+    "https://tabelog.com/niigata/A1501/A150102/15001593/dtlrvwlst/B539529714/"
+  ]
+}
