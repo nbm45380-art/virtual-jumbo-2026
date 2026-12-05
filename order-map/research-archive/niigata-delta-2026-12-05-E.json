@@ -1,0 +1,30 @@
+{
+  "round": 151,
+  "date": "2026-12-05",
+  "prefecture": "新潟県",
+  "previous_total": 150,
+  "total": 152,
+  "added": [
+    "手仕事 らぁめん 八 本店",
+    "麺屋 しゃがら 新潟駅前店"
+  ],
+  "modified": [
+    "角中うどん店 紫竹山店",
+    "麺屋しゃがら 青山店",
+    "焼肉 赤ちょうちん",
+    "焼とりやじま 東大通店",
+    "キッチン よろこんで 原黒店"
+  ],
+  "continued_holds": [
+    "焼肉 赤ちょうちん：カード掲載矛盾",
+    "焼とりやじま 東大通店：LINE登録と店内口頭代替",
+    "キッチン よろこんで 原黒店：店内口頭代替とLINE登録",
+    "麺屋しゃがら 青山店：2026年PayPay継続と別窓口"
+  ],
+  "sources": [
+    "https://www.ramen-walker.com/kuti?vid=4812",
+    "https://tabelog.com/niigata/A1501/A150101/15024035/dtlrvwlst/B493862411/",
+    "https://www.visitsado.com/spot/detail0612/",
+    "https://tabelog.com/niigata/A1501/A150101/15025545/"
+  ]
+}
