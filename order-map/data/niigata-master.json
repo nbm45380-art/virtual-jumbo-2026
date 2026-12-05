@@ -61,16 +61,16 @@
     },
     "latest_audit": {
       "date": "2026-12-05",
-      "modified_records": 6,
-      "new_records": 1,
-      "scope": "開店新店の口頭代替判明・QR注文のスタッフ説明と代替区分・チェーン店別決済の照合・2026年8/9月QR注文運用差"
+      "modified_records": 2,
+      "new_records": 2,
+      "scope": "券売機決済の分離・旧店名の照合・佐渡QR注文は代替保留を継続"
     }
   },
   "counts": {
     "baseline": 40,
     "uploaded_document_unique": 95,
-    "new_web_research": 13,
-    "total": 148
+    "new_web_research": 15,
+    "total": 150
   },
   "records": [
     {
@@ -5541,9 +5541,9 @@
       "name": "燕三条 酒麺亭 潤 CoCoLo新潟店",
       "pref": "新潟県",
       "city": "新潟市",
-      "address": "新潟市中央区花園1-1-1 CoCoLo新潟2階（店名に燕三条が付くが立地は新潟市）",
+      "address": "新潟県新潟市中央区花園1-1-1 CoCoLo新潟 EAST SIDE 2F",
       "orderType": "ticket",
-      "orderLabel": "券売機（資料記録）",
+      "orderLabel": "券売機：現金・交通系IC／その他カード・PayPayなど：スタッフに申し出る",
       "icon": "🎫",
       "flow": [],
       "verified": "2026-11-15原資料（2026-12-05再整理）",
@@ -5553,18 +5553,19 @@
       "source2": "https://tabelog.com/niigata/A1501/A150101/15023804/dtlrvwlst/B535364328/",
       "notes": [
         "原文（調査記録より）：(11) 燕三条 酒麺亭 潤 CoCoLo新潟店〔新規〕\n住所：新潟市中央区花園1-1-1 CoCoLo新潟2階（店名に燕三条が付くが立地は新潟市）\n実例：2026年5～9月、券売機は現金または交通系IC。PayPayやカード等はスタッフに声をかけ別処理。\n判定：券売機現金・交通系／対人カード・PayPay等（詳細対応は店舗で要確認）。\n資料：\n資料：\n資料：",
-        "本記録は外部ウェブ/利用者記録。直接電話・現地での現況確認は未実施。"
+        "本記録は外部ウェブ/利用者記録。直接電話・現地での現況確認は未実施。",
+        "【2026-12-05再確認】2026年取材記事と8月訪問記録で、券売機が現金または交通系IC、PayPay等はスタッフ対応。券売機単独の決済表示だけで現金必須判定をしない。"
       ],
       "orderClass": "ticket",
-      "orderClassLabel": "🎫 券売機",
+      "orderClassLabel": "🎫 券売機＋スタッフ別決済",
       "smartphoneNeed": "fallback",
       "smartphoneNeedLabel": "🟢 スマホなし経路の記録あり",
       "alternativeCode": "yes",
       "alternativeLabel": "✅ 券売機注文の実績",
       "registrationCode": "unknown",
       "registrationLabel": "LINE友達登録要否未確認",
-      "paymentCode": "cashless",
-      "paymentLabel": "💳 キャッシュレス利用/掲載記録",
+      "paymentCode": "route-split",
+      "paymentLabel": "⚠️ 現金・交通系ICは券売機／その他決済はスタッフ対応",
       "walletOnly": "unknown",
       "phoneOnly": "unknown",
       "lineAvoid": "unknown",
@@ -5572,11 +5573,21 @@
       "confidenceCode": "research",
       "confidenceLabel": "△ 過去調査資料",
       "researchOnly": false,
-      "researchStatus": "原資料記録・現況確認未了",
+      "researchStatus": "2025年・2026年の個別訪問記録で会計経路の分離を確認",
       "source_rounds": [
         "第7弾"
       ],
-      "sourceArchive": "第7弾"
+      "sourceArchive": "第7弾",
+      "verification_history": [
+        {
+          "checked": "2026-12-05",
+          "summary": "2026年取材記事と8月訪問記録で、券売機が現金または交通系IC、PayPay等はスタッフ対応。券売機単独の決済表示だけで現金必須判定をしない。",
+          "sources": [
+            "https://ameblo.jp/nii-gata-0130/entry-12957782297.html",
+            "https://tabelog.com/niigata/A1501/A150101/15023804/dtlrvwlst/B534587885/"
+          ]
+        }
+      ]
     },
     {
       "id": "NII-REC-20261205-089",
@@ -5627,9 +5638,9 @@
       "name": "麺屋しゃがら 競馬場インター店",
       "pref": "新潟県",
       "city": "新潟市",
-      "address": "新潟市北区木崎字尾山734-4",
+      "address": "新潟県新潟市北区木崎字尾山734-4",
       "orderType": "ticket",
-      "orderLabel": "券売機（資料記録）",
+      "orderLabel": "入口券売機は現金専用／PayPayは店員に申し出て別会計（2026年9月訪問）",
       "icon": "🎫",
       "flow": [],
       "verified": "2026-11-15原資料（2026-12-05再整理）",
@@ -5639,18 +5650,19 @@
       "source2": "",
       "notes": [
         "原文（調査記録より）：(14) 麺屋しゃがら 競馬場インター店〔過去実績・現況保留〕\n住所：新潟市北区木崎字尾山734-4\n2024年5月の訪問で現金券売機、店員に頼めばPayPay使用可という具体的記録。\n2026年の継続状況は未確認。現在の確定データにはしない。\n資料：",
-        "本記録は外部ウェブ/利用者記録。直接電話・現地での現況確認は未実施。"
+        "本記録は外部ウェブ/利用者記録。直接電話・現地での現況確認は未実施。",
+        "【2026-12-05再確認】2026年9月訪問口コミに『この券売機現金のみ対応ですが、店員さんに声を掛けるとPayPayでの支払いも可能』。2024年実例を補強し、古い記録だけの保留から更新。"
       ],
       "orderClass": "ticket",
-      "orderClassLabel": "🎫 券売機",
+      "orderClassLabel": "🎫 券売機＋対人PayPay",
       "smartphoneNeed": "fallback",
       "smartphoneNeedLabel": "🟢 スマホなし経路の記録あり",
       "alternativeCode": "yes",
       "alternativeLabel": "✅ 券売機注文の実績",
       "registrationCode": "unknown",
       "registrationLabel": "LINE友達登録要否未確認",
-      "paymentCode": "unknown",
-      "paymentLabel": "💳 キャッシュレス利用/掲載記録",
+      "paymentCode": "route-split",
+      "paymentLabel": "⚠️ 券売機は現金／店員への申し出でPayPay利用（2026年9月）",
       "walletOnly": "unknown",
       "phoneOnly": "unknown",
       "lineAvoid": "unknown",
@@ -5658,11 +5670,20 @@
       "confidenceCode": "research",
       "confidenceLabel": "⚠️ 矛盾・現況保留",
       "researchOnly": true,
-      "researchStatus": "要再調査・矛盾あり",
+      "researchStatus": "2024年と2026年の別会計記録が一致、PayPay常時対応は店舗で要確認",
       "source_rounds": [
         "第7弾"
       ],
-      "sourceArchive": "第7弾"
+      "sourceArchive": "第7弾",
+      "verification_history": [
+        {
+          "checked": "2026-12-05",
+          "summary": "2026年9月訪問口コミに『この券売機現金のみ対応ですが、店員さんに声を掛けるとPayPayでの支払いも可能』。2024年実例を補強し、古い記録だけの保留から更新。",
+          "sources": [
+            "https://tabelog.com/niigata/A1501/A150101/15022572/dtlrvwlst/B484783765/"
+          ]
+        }
+      ]
     },
     {
       "id": "NII-REC-20261205-091",
@@ -6581,6 +6602,88 @@
       "researchStatus": "2026年8月QR利用実例・9月QR準備中の相違、口頭代替未確認",
       "source_rounds": [
         "2026-12-05"
+      ]
+    },
+    {
+      "id": "NII-R20261205-D-001",
+      "chain": "個店",
+      "name": "だるまや NIIGATA BASE",
+      "pref": "新潟県",
+      "city": "新潟市",
+      "address": "新潟県新潟市中央区花園1-1-1 CoCoLo新潟 EAST SIDE 2F",
+      "orderType": "ticket",
+      "orderClass": "ticket",
+      "orderLabel": "入口券売機で食券購入／カード等はスタッフによる別会計の訪問報告",
+      "orderClassLabel": "🎫 券売機・別経路の注文記録",
+      "icon": "🎫",
+      "flow": [],
+      "verified": "2026-12-05",
+      "sourceKind": "公開訪問記録・店舗掲載",
+      "sourceLabel": "2026年12月調査",
+      "source": "https://tabelog.com/niigata/A1501/A150101/15023802/dtlrvwlst/B529662167/",
+      "source2": "https://ameblo.jp/nii-gata-0130/entry-12965062537.html",
+      "notes": [
+        "2026年6月の訪問者は券売機でクレジットカードを使えず、店員に申告して店内でカード会計した人を目撃したと記述。2026年記事は交通系ICを券売機で利用可能と記載。具体的カードブランド等は未確認。"
+      ],
+      "smartphoneNeed": "not-needed",
+      "smartphoneNeedLabel": "🟢 券売機または対人注文の実例",
+      "alternativeCode": "yes",
+      "alternativeLabel": "✅ 券売機の利用実績",
+      "registrationCode": "na",
+      "registrationLabel": "スマホ注文の記録なし（LINE条件は該当未確認）",
+      "paymentCode": "route-split",
+      "paymentLabel": "券売機は交通系IC可、他カードはスタッフに申告して決済した客の目撃報告（2026年6月）",
+      "walletOnly": "unknown",
+      "phoneOnly": "unknown",
+      "lineAvoid": "unknown",
+      "locopi": false,
+      "confidenceCode": "research",
+      "confidenceLabel": "△ 過去訪問・現行一部未確認",
+      "researchOnly": false,
+      "researchStatus": "経路別支払・現況一部保留",
+      "source_rounds": [
+        "2026-12-05-D"
+      ]
+    },
+    {
+      "id": "NII-R20261205-D-002",
+      "chain": "個店",
+      "name": "幸福亭（旧・福来亭）",
+      "pref": "新潟県",
+      "city": "燕市",
+      "address": "新潟県燕市白山町1-9-21",
+      "orderType": "ticket",
+      "orderClass": "ticket",
+      "orderLabel": "券売機・食券購入の過去実例／2026年の現行注文方法は未確認",
+      "orderClassLabel": "🎫 券売機・別経路の注文記録",
+      "icon": "🎫",
+      "flow": [],
+      "verified": "2026-12-05",
+      "sourceKind": "公開訪問記録・店舗掲載",
+      "sourceLabel": "2026年12月調査",
+      "source": "https://tabelog.com/niigata/A1501/A150102/15001055/",
+      "source2": "https://www.youtube.com/watch?v=8nRmOk2sPSc",
+      "notes": [
+        "2023年旧店名・福来亭時代の訪問映像で、券売機ではなく店員へメニューを伝えPayPay決済した実例。店名変更があるため同一店舗として記録。2026年の店頭注文・会計経路継続は不明。"
+      ],
+      "smartphoneNeed": "not-needed",
+      "smartphoneNeedLabel": "🟢 券売機または対人注文の実例",
+      "alternativeCode": "yes",
+      "alternativeLabel": "✅ 券売機の利用実績",
+      "registrationCode": "na",
+      "registrationLabel": "スマホ注文の記録なし（LINE条件は該当未確認）",
+      "paymentCode": "cashless",
+      "paymentLabel": "店舗掲載ではカード不可、電子マネー・PayPay・d払い・楽天ペイ・au PAY対応",
+      "walletOnly": "unknown",
+      "phoneOnly": "unknown",
+      "lineAvoid": "unknown",
+      "locopi": false,
+      "confidenceCode": "research",
+      "confidenceLabel": "△ 過去訪問・現行一部未確認",
+      "researchOnly": false,
+      "researchStatus": "経路別支払・現況一部保留",
+      "source_rounds": [
+        "2026-12-05-D"
       ]
     }
   ]
