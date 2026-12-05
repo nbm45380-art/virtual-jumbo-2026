@@ -1,0 +1,33 @@
+{
+  "round": 166,
+  "date": "2026-12-05",
+  "prefecture": "新潟県",
+  "previous_total": 195,
+  "total": 197,
+  "added": [
+    "フレンド 喜多町店",
+    "食堂ミサ ピアBandai店"
+  ],
+  "modified": [
+    "らーめん みずさわ 燕三条店"
+  ],
+  "skipped_duplicates": [],
+  "continued_holds": [
+    "みずさわ燕三条：2026年現在の券売機紙幣対応と両替機",
+    "食堂ミサ：2024年新札不可の2026年への継続可否、住所2-14/2-3の表記差",
+    "フレンド：持帰り以外の注文方法と店舗レジ支払い",
+    "肉玉中華そば一：2026年7月開業の新店だが掲載保留のため収録見送り"
+  ],
+  "sources": [
+    "https://tabelog.com/niigata/A1501/A150102/15022881/dtlrvwlst/B489015250/",
+    "https://www.e-friend.co.jp/mobile-order",
+    "https://www.e-friend.co.jp/shop",
+    "https://tabelog.com/niigata/A1501/A150101/15023825/dtlrvwlst/B496814220/?type=0",
+    "https://niigatacity-ramen.jp/ramen/%E9%A3%9F%E5%A0%82%E3%83%9F%E3%82%B5-%E3%83%94%E3%82%A2bandai%E5%BA%97/"
+  ],
+  "notes": [
+    "LINE友だち登録が必要なのはLINE経路であり、WEB経路ではLINE不要。ただしWEB会員登録あり。",
+    "2024年の新札非対応は2026年の現況を証明しない。",
+    "紙幣両替と現金以外の会計は別概念。"
+  ]
+}
