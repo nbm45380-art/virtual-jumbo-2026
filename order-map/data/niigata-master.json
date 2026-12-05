@@ -61,17 +61,17 @@
     },
     "latest_audit": {
       "date": "2026-12-05",
-      "round": 165,
-      "new_records": 3,
-      "modified_records": 3,
-      "scope": "現金券売機と別窓口でのカード・PayPay決済"
+      "round": 166,
+      "new_records": 2,
+      "modified_records": 1,
+      "scope": "新紙幣・高額紙幣の両替経路とLINE不要のWEB持ち帰り注文"
     }
   },
   "counts": {
     "baseline": 40,
     "uploaded_document_unique": 95,
-    "new_web_research": 60,
-    "total": 195
+    "new_web_research": 62,
+    "total": 197
   },
   "records": [
     {
@@ -5840,11 +5840,12 @@
       "sourceKind": "過去調査ログ",
       "sourceLabel": "第7弾",
       "source": "https://tabelog.com/niigata/A1501/A150102/15022881/dtlrvwlst/B473665657/",
-      "source2": "https://yujin-blog.com/ramen-mizusawa-syougasyoyu/",
+      "source2": "https://tabelog.com/niigata/A1501/A150102/15022881/dtlrvwlst/B489015250/",
       "notes": [
         "原文（調査記録より）：(17) らーめん みずさわ 燕三条店〔県央比較〕\n住所：燕市井土巻3-88\n現金券売機という過去実例と、カード・電子マネー・QR決済不可の店舗情報が一致。\n判定：現金必須有力。別会計は確認できず。\n資料：\n資料：",
         "本記録は外部ウェブ/利用者記録。直接電話・現地での現況確認は未実施。",
-        "【第159次照合】2026年公開の実食ブログで券売機の食券購入には現金が必要と記載。過去の現金券売機報告と整合。別会計は未確認。"
+        "【第159次照合】2026年公開の実食ブログで券売機の食券購入には現金が必要と記載。過去の現金券売機報告と整合。別会計は未確認。",
+        "【第166次】2024年の来店口コミでは券売機2台、千円札・二千円札対応、新紙幣対応、五千円札・一万円札は横の両替機で対応と記載。2026年9月の別口コミで券売機2台の使用が確認できるが、高額紙幣・新紙幣の最新仕様は直接未確認。2026年3月の現金必要との記事とは矛盾しない。"
       ],
       "orderClass": "ticket",
       "orderClassLabel": "🎫 券売機",
@@ -5863,11 +5864,22 @@
       "confidenceCode": "research",
       "confidenceLabel": "△ 過去調査資料",
       "researchOnly": false,
-      "researchStatus": "2026年の現金券売機利用記録と過去資料が整合。別経路は不明",
+      "researchStatus": "現金券売機。過去の利用実例では新紙幣・千円/二千円札対応、五千/一万円は横の両替機。2026年現行仕様要確認",
       "source_rounds": [
         "第7弾"
       ],
-      "sourceArchive": "第7弾"
+      "sourceArchive": "第7弾",
+      "verification_history": [
+        {
+          "checked": "2026-12-05",
+          "summary": "2024年口コミの高額紙幣用両替機・新紙幣利用と2026年の券売機継続を照合",
+          "sources": [
+            "https://tabelog.com/niigata/A1501/A150102/15022881/dtlrvwlst/B489015250/",
+            "https://tabelog.com/niigata/A1501/A150102/15022881/dtlrvwlst/",
+            "https://yujin-blog.com/ramen-mizusawa-syougasyoyu/"
+          ]
+        }
+      ]
     },
     {
       "id": "NII-REC-20261205-095",
@@ -8826,6 +8838,94 @@
         "第165次"
       ],
       "researchStatus": "券売機・現金のみという具体的なYahoo!マップ口コミ。2026年11月の食べログ訪問記録で営業補強。別会計・使用可能券種は不明。"
+    },
+    {
+      "chain": "個店",
+      "pref": "新潟県",
+      "flow": [],
+      "verified": "2026-12-05",
+      "sourceKind": "公式・来店記録",
+      "sourceLabel": "新潟県第166次",
+      "source_rounds": [
+        "第166次"
+      ],
+      "registrationCode": "optional-line",
+      "registrationLabel": "持帰りモバイル注文はLINE友だち登録方式とWEB会員登録方式を選べる",
+      "walletOnly": "no",
+      "phoneOnly": "unknown",
+      "lineAvoid": "yes",
+      "locopi": false,
+      "confidenceCode": "probable",
+      "confidenceLabel": "○ 掲載根拠あり",
+      "researchOnly": false,
+      "id": "niigata-friend-kitamachi-r166",
+      "name": "フレンド 喜多町店",
+      "city": "長岡市",
+      "address": "新潟県長岡市喜多町字鐙潟572",
+      "orderType": "unknown",
+      "orderClass": "unknown",
+      "orderLabel": "？ 店頭注文方法未確認／持帰りモバイル注文あり",
+      "orderClassLabel": "？ 店頭注文未確認",
+      "icon": "？",
+      "smartphoneNeed": "unknown",
+      "smartphoneNeedLabel": "❔ 店頭利用のスマホ必要性未確認",
+      "alternativeCode": "web",
+      "alternativeLabel": "✅ 持帰りはLINE以外のWEB注文も可能",
+      "paymentCode": "cashless",
+      "paymentLabel": "持帰りモバイル注文はカード・PayPayで同時決済（店頭は未確認）",
+      "source": "https://www.e-friend.co.jp/mobile-order",
+      "source2": "https://www.e-friend.co.jp/shop",
+      "notes": [
+        "2026年12月5日に公式サイトで確認。持ち帰り限定のモバイル注文にLINE友だち登録・LINEミニアプリ方式と、LINEを使わないWEB注文（メール・会員登録）方式の2経路を提供。",
+        "WEB注文にも会員登録またはログインが必要。『LINE登録不要』は『登録一切不要』を意味しない。",
+        "持帰りモバイル注文はクレジットカードまたはPayPayの同時決済。店頭注文や店内飲食の支払方法はこの情報から推定しない。",
+        "店舗一覧では喜多町店にLINE/WEBのモバイル注文リンクあり。長岡の他のフレンド店舗に一括適用しない。"
+      ],
+      "researchStatus": "公式に持帰りLINE注文と非LINE WEB注文を併記。店頭注文方法は要確認"
+    },
+    {
+      "chain": "個店",
+      "pref": "新潟県",
+      "flow": [],
+      "verified": "2026-12-05",
+      "sourceKind": "公式・来店記録",
+      "sourceLabel": "新潟県第166次",
+      "source_rounds": [
+        "第166次"
+      ],
+      "registrationCode": "na",
+      "registrationLabel": "券売機購入にLINE登録不要",
+      "walletOnly": "unknown",
+      "phoneOnly": "no",
+      "lineAvoid": "unknown",
+      "locopi": false,
+      "confidenceCode": "probable",
+      "confidenceLabel": "○ 掲載根拠あり",
+      "researchOnly": false,
+      "id": "niigata-shokudomisa-piabandai-r166",
+      "name": "食堂ミサ ピアBandai店",
+      "city": "新潟市",
+      "address": "新潟県新潟市中央区万代島2-14 ピアBandai内",
+      "orderType": "ticket",
+      "orderClass": "ticket",
+      "orderLabel": "🎫 店頭券売機",
+      "orderClassLabel": "🎫 券売機",
+      "icon": "🎫",
+      "smartphoneNeed": "not-needed",
+      "smartphoneNeedLabel": "🟢 券売機で注文できる",
+      "alternativeCode": "yes",
+      "alternativeLabel": "✅ 2024年に店員が新札を両替した実例",
+      "paymentCode": "unknown",
+      "paymentLabel": "2024年は新札非対応・店員が両替／現在の決済不明",
+      "source": "https://tabelog.com/niigata/A1501/A150101/15023825/dtlrvwlst/B496814220/?type=0",
+      "source2": "https://niigatacity-ramen.jp/ramen/%E9%A3%9F%E5%A0%82%E3%83%9F%E3%82%B5-%E3%83%94%E3%82%A2bandai%E5%BA%97/",
+      "notes": [
+        "2024年12月の来店記事で新紙幣が券売機に入らず、店員が両替した利用実例。現在も新札非対応とは断定しない。",
+        "新潟市ラーメンガイドは万代島2-14、食べログでは万代島2-3。施設内所在地の表記が一致しないため現況照合が必要。",
+        "2026年にも店が掲載されている。電子決済の可否や券売機更新歴は未確認。",
+        "食券購入後店員へ食券を渡す方式。直接料理を口頭注文できるという証拠ではない。"
+      ],
+      "researchStatus": "2024年新札両替実例。2026年現在の券売機対応、現金以外の支払、所在地末尾を確認待ち"
     }
   ]
 }
