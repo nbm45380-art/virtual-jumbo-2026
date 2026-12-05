@@ -1,0 +1,32 @@
+{
+  "round": 158,
+  "date": "2026-12-05",
+  "prefecture": "新潟県",
+  "previous_total": 172,
+  "total": 176,
+  "added": [
+    "ラ・ポルタブルー",
+    "久廼弥",
+    "お食事処 冨士食堂",
+    "和食 花吉"
+  ],
+  "modified": [],
+  "skipped_duplicates": [],
+  "continued_holds": [
+    "ラ・ポルタブルー：店内の注文経路",
+    "久廼弥：ランチ現金のみの最新適用状況、注文方式",
+    "冨士食堂：店内注文方式",
+    "和食 花吉：店内注文方式・電子決済実機"
+  ],
+  "research_notes": [
+    "期間限定キャッシュレス施策と通常決済は区別する",
+    "観光協会の店舗一覧は現在の注文方法の根拠としない",
+    "寺泊鮮魚販売の会計と飲食店会計は区別する"
+  ],
+  "sources": [
+    "https://www.la-porta-blu.com/shop-info",
+    "https://tabelog.com/niigata/A1502/A150201/15012940/",
+    "https://fujishokudo.jimdofree.com/%E5%BA%97%E8%88%97%E6%A1%88%E5%86%85/",
+    "https://tabelog.com/niigata/A1502/A150201/15020325/"
+  ]
+}
