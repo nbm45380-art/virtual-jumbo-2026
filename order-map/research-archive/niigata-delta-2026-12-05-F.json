@@ -1,0 +1,26 @@
+{
+  "round": 152,
+  "date": "2026-12-05",
+  "prefecture": "新潟県",
+  "previous_total": 152,
+  "total": 154,
+  "added": [
+    "ちゃわんめし たっぽ家",
+    "越後炉ばたと雪国地酒 ちぃぼう"
+  ],
+  "modified": [
+    "小麦や"
+  ],
+  "continued_holds": [
+    "ちぃぼう：口頭対応が現在も常時可能か、LINE登録の要否",
+    "たっぽ家：券売機の実際の決済可否の現況"
+  ],
+  "sources": [
+    "https://snow-food.jp/tappoya/",
+    "https://gastronomy.or.jp/member/tappoya/",
+    "https://chiboo.owst.jp/",
+    "https://wanderlog.com/ja/place/details/3498901",
+    "https://panapana.blog.jp/archives/29879475.html"
+  ],
+  "note": "旧記録を維持し、注文方式と決済方式を区別。ちぃぼうの旧称と新称を同一住所として管理。"
+}
