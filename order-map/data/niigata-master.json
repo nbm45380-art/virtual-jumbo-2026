@@ -61,17 +61,17 @@
     },
     "latest_audit": {
       "date": "2026-12-05",
-      "round": 163,
-      "new_records": 4,
-      "modified_records": 1,
-      "scope": "燕分水の対人口頭注文と決済比較、下田の施設内食堂、和島食券PayPay再点検"
+      "round": 164,
+      "new_records": 1,
+      "modified_records": 3,
+      "scope": "長岡駅食券・口頭PayPay別会計、新潟県央券売機QR矛盾、屋号変更と食堂名分離"
     }
   },
   "counts": {
     "baseline": 40,
     "uploaded_document_unique": 95,
-    "new_web_research": 56,
-    "total": 191
+    "new_web_research": 57,
+    "total": 192
   },
   "records": [
     {
@@ -2814,7 +2814,8 @@
         "原文（調査記録より）：25｜麺処 清水 三条店｜三条市保内（番地要追跡）\n　2025年8月に現金専用券売機、2026年9月にも食券制の利用記録。現在の現金専用継続は要再確認。\n　区分：食券制／現金のみ有力・更新要確認\n　出典：",
         "本記録は外部ウェブ/利用者記録。直接電話・現地での現況確認は未実施。",
         "【第159次照合】店舗掲載に『三条市上保内乙289』と住所が明記。2026年9月の訪問記録で食券制、券売機は現金のみとの訪問記録も検索結果に掲載。現金専用の現況は直接未確認。",
-        "【第160次再照合】2026年9月来店口コミで券売機は現金のみ。しかし食べログ店舗欄はQRコード決済可と掲載。同じ支払い経路か、別窓口か、掲載の誤りかは未確認。『店舗全体が現金必須』とは断定せず決済矛盾として保留する。"
+        "【第160次再照合】2026年9月来店口コミで券売機は現金のみ。しかし食べログ店舗欄はQRコード決済可と掲載。同じ支払い経路か、別窓口か、掲載の誤りかは未確認。『店舗全体が現金必須』とは断定せず決済矛盾として保留する。",
+        "【第164次 2026-12-05】2026年9月の来店口コミは券売機現金のみと明言。一方店舗情報はQR決済可のまま。2026年の『現金のみの券売機』と『店舗全体でQR決済可能な掲載』は支払経路が一致すると確認できないため、現金なしで注文可能とは表示しない。"
       ],
       "orderClass": "ticket",
       "orderClassLabel": "🎫 券売機",
@@ -2833,7 +2834,7 @@
       "confidenceCode": "research",
       "confidenceLabel": "△ 過去調査資料",
       "researchOnly": false,
-      "researchStatus": "現金券売機の利用実例とQR決済可掲載が矛盾。別経路の有無は保留",
+      "researchStatus": "現金のみ券売機の2026年実例あり。QR対応掲載と矛盾・別窓口の存在は未確認",
       "source_rounds": [
         "第1弾相当・追加調査"
       ],
@@ -2842,6 +2843,13 @@
         {
           "checked": "2026-12-05",
           "summary": "2026年訪問の券売機現金のみと掲載QR決済可の不一致を検出し、店舗全体の現金のみを保留",
+          "sources": [
+            "https://tabelog.com/niigata/A1501/A150102/15018491/dtlrvwlst/?type=0"
+          ]
+        },
+        {
+          "checked": "2026-12-05",
+          "summary": "2026年9月券売機現金のみ口コミ、店舗情報QR決済可掲載を再照合。決済経路特定できず保留継続",
           "sources": [
             "https://tabelog.com/niigata/A1501/A150102/15018491/dtlrvwlst/?type=0"
           ]
@@ -6749,8 +6757,8 @@
       "address": "新潟県燕市白山町1-9-21",
       "orderType": "ticket",
       "orderClass": "ticket",
-      "orderLabel": "券売機・食券購入の過去実例／2026年の現行注文方法は未確認",
-      "orderClassLabel": "🎫 券売機・別経路の注文記録",
+      "orderLabel": "🎫 券売機（2026年利用実例）",
+      "orderClassLabel": "🎫 券売機",
       "icon": "🎫",
       "flow": [],
       "verified": "2026-12-05",
@@ -6759,7 +6767,8 @@
       "source": "https://tabelog.com/niigata/A1501/A150102/15001055/",
       "source2": "https://www.youtube.com/watch?v=8nRmOk2sPSc",
       "notes": [
-        "2023年旧店名・福来亭時代の訪問映像で、券売機ではなく店員へメニューを伝えPayPay決済した実例。店名変更があるため同一店舗として記録。2026年の店頭注文・会計経路継続は不明。"
+        "2023年旧店名・福来亭時代の訪問映像で、券売機ではなく店員へメニューを伝えPayPay決済した実例。店名変更があるため同一店舗として記録。2026年の店頭注文・会計経路継続は不明。",
+        "【第164次 2026-12-05】旧『福来亭 白山町店』は2026年8月までに『幸福亭』に屋号変更。2026年10月14日の来店記事で幸福亭の券売機食券購入を確認。別の2026年訪問記録に『券売機は現金のみ』の記述がある一方、既存資料には2023年の店員直接注文＋PayPay実例があり、現金だけでしか購入できないと断定できない。旧名を別店舗登録しない。"
       ],
       "smartphoneNeed": "not-needed",
       "smartphoneNeedLabel": "🟢 券売機または対人注文の実例",
@@ -6767,8 +6776,8 @@
       "alternativeLabel": "✅ 券売機の利用実績",
       "registrationCode": "na",
       "registrationLabel": "スマホ注文の記録なし（LINE条件は該当未確認）",
-      "paymentCode": "cashless",
-      "paymentLabel": "店舗掲載ではカード不可、電子マネー・PayPay・d払い・楽天ペイ・au PAY対応",
+      "paymentCode": "conflict",
+      "paymentLabel": "⚠️ 2026年現金券売機の報告／旧記録は対人PayPay・現況要確認",
       "walletOnly": "unknown",
       "phoneOnly": "unknown",
       "lineAvoid": "unknown",
@@ -6776,9 +6785,20 @@
       "confidenceCode": "research",
       "confidenceLabel": "△ 過去訪問・現行一部未確認",
       "researchOnly": false,
-      "researchStatus": "経路別支払・現況一部保留",
+      "researchStatus": "2026年は幸福亭として営業・券売機確認。口頭注文＋PayPayの現在の可否は保留",
       "source_rounds": [
         "2026-12-05-D"
+      ],
+      "verification_history": [
+        {
+          "checked": "2026-12-05",
+          "summary": "旧・福来亭から幸福亭に屋号変更。2026年の券売機と現金のみ報告、旧対人PayPay記録を経路別に保持",
+          "sources": [
+            "https://niigata-ramen-blog.com/?p=23165",
+            "https://yakiimo.fc2.net/blog-entry-5214.html",
+            "https://tabelog.com/niigata/A1501/A150102/15001055/dtlrvwlst/B519752423/"
+          ]
+        }
       ]
     },
     {
@@ -8237,7 +8257,8 @@
         "食堂と道の駅物産販売の決済を同一視しない。",
         "個人店ではなく地域施設。今回の重点地域の参考例として記録。",
         "【第162次照合】施設公式2026年12月閲覧の『買う・食べる』で地域交流センター『もてなし家』内の飲食店名は『ひふみ食堂』と明記。施設全体と食堂を二重登録しない。過去の食券・PayPay口コミは店内食堂または施設のどの決済経路か未確定のまま保持。",
-        "【第163次再点検】公式では『もてなし家』内の食事処を『ひふみ食堂』と案内。口コミ集約サイトに食券方式・現金とPayPayを利用した記録があるが、券売機・別会計のどこでPayPayが使えたか特定不能。食堂と物販の決済を混同しない。"
+        "【第163次再点検】公式では『もてなし家』内の食事処を『ひふみ食堂』と案内。口コミ集約サイトに食券方式・現金とPayPayを利用した記録があるが、券売機・別会計のどこでPayPayが使えたか特定不能。食堂と物販の決済を混同しない。",
+        "【第164次 2026-12-05】公式『買う・食べる』に食堂名『ひふみ食堂』、和島観光協会にはソフトクリーム等販売の『ひふみ堂』があり、両者を混同しない。口コミの『食堂は食券タイプで現金の他にPayPay使えました』は対象の食券機か別窓口か不明。"
       ],
       "researchStatus": "施設内食堂は公式表記『ひふみ食堂』。過去のPayPay・食券の対象部門と現行注文経路は未確認",
       "verification_history": [
@@ -8253,6 +8274,15 @@
           "summary": "公式の食堂名称と食券・PayPay利用口コミを再照合、支払い窓口は未確定",
           "sources": [
             "https://motenashiya.com/%E8%B2%B7%E3%81%86%E3%83%BB%E9%A3%9F%E3%81%B9%E3%82%8B",
+            "https://wanderlog.com/ja/place/details/188684/%E9%81%93%E3%81%AE%E9%A7%85-%E8%89%AF%E5%AF%9B%E3%81%AE%E9%87%8C%E3%82%8F%E3%81%97%E3%81%BE"
+          ]
+        },
+        {
+          "checked": "2026-12-05",
+          "summary": "ひふみ食堂（食堂）とひふみ堂（スイーツ）を分離。食堂の食券とPayPay会計経路は確認待ち",
+          "sources": [
+            "https://motenashiya.com/%E8%B2%B7%E3%81%86%E3%83%BB%E9%A3%9F%E3%81%B9%E3%82%8B",
+            "https://washima-kanko.jp/facility/r6-michieki-wa-ryokan/",
             "https://wanderlog.com/ja/place/details/188684/%E9%81%93%E3%81%AE%E9%A7%85-%E8%89%AF%E5%AF%9B%E3%81%AE%E9%87%8C%E3%82%8F%E3%81%97%E3%81%BE"
           ]
         }
@@ -8604,6 +8634,50 @@
         "店内での注文手段・LINE友達登録は不明。"
       ],
       "researchStatus": "PayPay掲載があるため現金必須店とは断定しない。店内注文は未確認"
+    },
+    {
+      "id": "niigata-megatonpunch-cocolo-20261205",
+      "chain": "個店",
+      "name": "メガ豚パンチ CoCoLo長岡店",
+      "pref": "新潟県",
+      "city": "長岡市",
+      "address": "新潟県長岡市城内町1-611-1 CoCoLo長岡1F",
+      "orderType": "ticket",
+      "orderClass": "ticket",
+      "orderLabel": "🎫 食券機＋🗣️ 口頭注文の実例",
+      "orderClassLabel": "🎫 券売機",
+      "icon": "🎫",
+      "flow": [],
+      "verified": "2026-12-05",
+      "sourceKind": "2026年11月利用者口コミ・開業記事",
+      "sourceLabel": "新潟県第164次調査",
+      "source": "https://tabelog.com/niigata/A1502/A150201/15025753/dtlrvwlst/B539865227/",
+      "source2": "https://niigatanagaoka.goguynet.jp/2026/07/19/megatonpanchi-open/",
+      "notes": [
+        "2026年7月29日開業。2026年11月来店の具体的な口コミで、客が食券機で購入後、別の客のPayPay利用希望に店員が直接口頭注文を受け付けてPayPay決済した実例。",
+        "店内の食券機がPayPay・カードに対応していると断定しない。現金のみとみえる食券機でも別経路で支払えたという貴重な例。",
+        "店員への口頭注文とPayPay支払いは2026年11月の一回の観察であり、通常の恒常対応・カード利用可否・LINE登録要否は未確認。",
+        "CoCoLo長岡の他店『長岡やなぎ庵』とは別店舗。"
+      ],
+      "smartphoneNeed": "not-needed",
+      "smartphoneNeedLabel": "🟢 店備え付け食券機で注文可",
+      "alternativeCode": "yes",
+      "alternativeLabel": "✅ 口頭注文実例あり（PayPay別会計）",
+      "registrationCode": "unknown",
+      "registrationLabel": "口頭注文にLINE登録の報告なし・要否未確認",
+      "paymentCode": "route-split",
+      "paymentLabel": "券売機は現金と見える／店員へ口頭注文＋PayPay実例あり",
+      "confidenceCode": "probable",
+      "confidenceLabel": "○ 2026年11月利用者観察",
+      "walletOnly": "no",
+      "phoneOnly": "no",
+      "lineAvoid": "unknown",
+      "locopi": false,
+      "researchOnly": false,
+      "source_rounds": [
+        "第164次"
+      ],
+      "researchStatus": "2026年11月口頭注文とPayPay実例あり。常時可能かは未確認"
     }
   ]
 }
