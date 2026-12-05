@@ -1,0 +1,29 @@
+{
+  "round": 165,
+  "date": "2026-12-05",
+  "prefecture": "新潟県",
+  "previous_total": 192,
+  "total": 195,
+  "added": [
+    "ちゃーしゅうや武蔵 CoCoLo長岡駅店",
+    "麺の風 祥気",
+    "らーめん やまと"
+  ],
+  "modified": [
+    "ラーメン・居酒屋 いちまる",
+    "燕三条 酒麺亭 潤 CoCoLo新潟店",
+    "だるまや NIIGATA BASE"
+  ],
+  "continued_holds": [
+    "武蔵：対人QR決済が使えるか（掲載情報矛盾）",
+    "麺の風祥気：現在の現金のみ・対人別会計",
+    "らーめんやまと：券売機以外の決済経路",
+    "いちまる・潤・だるまや：別窓口の恒常運用"
+  ],
+  "sources": [
+    "https://probeerer.blog26.fc2.com/blog-entry-2711.html",
+    "https://tabelog.com/niigata/A1502/A150201/15012060/dtlrvwlst/",
+    "https://ramen-muscle.com/79729.html/",
+    "https://map.yahoo.co.jp/v3/place/kSwq6qLhFBU/review"
+  ]
+}
