@@ -61,17 +61,17 @@
     },
     "latest_audit": {
       "date": "2026-12-05",
-      "round": 162,
-      "new_records": 3,
+      "round": 163,
+      "new_records": 4,
       "modified_records": 1,
-      "scope": "和島の良寛堂・大崎屋の保留登録、三条原泉の現金のみ有力、施設内ひふみ食堂の名称照合"
+      "scope": "燕分水の対人口頭注文と決済比較、下田の施設内食堂、和島食券PayPay再点検"
     }
   },
   "counts": {
     "baseline": 40,
     "uploaded_document_unique": 95,
-    "new_web_research": 52,
-    "total": 187
+    "new_web_research": 56,
+    "total": 191
   },
   "records": [
     {
@@ -8236,7 +8236,8 @@
         "食券機そのものがPayPayを受け付けるとまでは断定せず、券売機・レジ・別会計の経路を要確認。",
         "食堂と道の駅物産販売の決済を同一視しない。",
         "個人店ではなく地域施設。今回の重点地域の参考例として記録。",
-        "【第162次照合】施設公式2026年12月閲覧の『買う・食べる』で地域交流センター『もてなし家』内の飲食店名は『ひふみ食堂』と明記。施設全体と食堂を二重登録しない。過去の食券・PayPay口コミは店内食堂または施設のどの決済経路か未確定のまま保持。"
+        "【第162次照合】施設公式2026年12月閲覧の『買う・食べる』で地域交流センター『もてなし家』内の飲食店名は『ひふみ食堂』と明記。施設全体と食堂を二重登録しない。過去の食券・PayPay口コミは店内食堂または施設のどの決済経路か未確定のまま保持。",
+        "【第163次再点検】公式では『もてなし家』内の食事処を『ひふみ食堂』と案内。口コミ集約サイトに食券方式・現金とPayPayを利用した記録があるが、券売機・別会計のどこでPayPayが使えたか特定不能。食堂と物販の決済を混同しない。"
       ],
       "researchStatus": "施設内食堂は公式表記『ひふみ食堂』。過去のPayPay・食券の対象部門と現行注文経路は未確認",
       "verification_history": [
@@ -8245,6 +8246,14 @@
           "summary": "公式サイトで施設『もてなし家』と店内『ひふみ食堂』を区別。食券・PayPay口コミの対象窓口は保留",
           "sources": [
             "https://motenashiya.com/%E8%B2%B7%E3%81%86%E3%83%BB%E9%A3%9F%E3%81%B9%E3%82%8B"
+          ]
+        },
+        {
+          "checked": "2026-12-05",
+          "summary": "公式の食堂名称と食券・PayPay利用口コミを再照合、支払い窓口は未確定",
+          "sources": [
+            "https://motenashiya.com/%E8%B2%B7%E3%81%86%E3%83%BB%E9%A3%9F%E3%81%B9%E3%82%8B",
+            "https://wanderlog.com/ja/place/details/188684/%E9%81%93%E3%81%AE%E9%A7%85-%E8%89%AF%E5%AF%9B%E3%81%AE%E9%87%8C%E3%82%8F%E3%81%97%E3%81%BE"
           ]
         }
       ]
@@ -8421,6 +8430,180 @@
         "2026年の決済実例と口頭/券売機の注文方式は未確認。"
       ],
       "researchStatus": "現金のみ取材あり・2026年営業継続あり、2026年の決済と注文方法を再確認"
+    },
+    {
+      "chain": "個店",
+      "pref": "新潟県",
+      "flow": [],
+      "verified": "2026-12-05",
+      "sourceKind": "店舗公式・店舗掲載・来店記録",
+      "sourceLabel": "新潟県第163次",
+      "source_rounds": [
+        "第163次"
+      ],
+      "registrationCode": "na",
+      "registrationLabel": "来店時の対面注文ではLINE登録不要",
+      "walletOnly": "unknown",
+      "phoneOnly": "unknown",
+      "lineAvoid": "unknown",
+      "locopi": false,
+      "researchOnly": false,
+      "confidenceCode": "probable",
+      "confidenceLabel": "○ 公開資料あり",
+      "smartphoneNeed": "not-needed",
+      "smartphoneNeedLabel": "🟢 対人注文の来店記録あり",
+      "alternativeCode": "yes",
+      "alternativeLabel": "✅ 女性スタッフへの口頭注文記録",
+      "orderType": "oral",
+      "orderClass": "oral",
+      "orderLabel": "🗣️ 店員への口頭注文の来店記録",
+      "orderClassLabel": "🗣️ 口頭注文",
+      "icon": "🗣",
+      "id": "niigata-kawa-bunsui-20261205",
+      "name": "中国料理 家和",
+      "city": "燕市",
+      "address": "新潟県燕市新興野12-14",
+      "paymentCode": "unknown",
+      "paymentLabel": "💴 現金のみ候補（カード・電子マネー・QR不可掲載）",
+      "source": "https://tabelog.com/niigata/A1501/A150102/15017295/",
+      "source2": "https://tabelog.com/keywords/%E6%97%A5%E6%9B%BF%E3%82%8F%E3%82%8A%E5%AE%9A%E9%A3%9F/niigata/A1501/A150102/kwdLst/",
+      "notes": [
+        "2025年11月訪問記事あり、所在地と営業を補強。別の実食記録で女性スタッフに日替り定食を注文したと明記。来店時期は不明。",
+        "食べログ基本情報でカード不可・電子マネー不可・QRコード決済不可（最終編集2022年頃）。2026年の現金専用実決済は未確認。",
+        "燕市の2026年協賛店情報に店舗名・住所あり。市のクーポン参加は恒常的なキャッシュレス対応を意味しない。",
+        "利用者の口頭注文実例あり。ただし2026年現在の注文方式の変更は未確認。"
+      ],
+      "researchStatus": "店員への注文実例、カード・電子・QR不可掲載。現金専用の最新実機は未確認"
+    },
+    {
+      "chain": "個店",
+      "pref": "新潟県",
+      "flow": [],
+      "verified": "2026-12-05",
+      "sourceKind": "店舗公式・店舗掲載・来店記録",
+      "sourceLabel": "新潟県第163次",
+      "source_rounds": [
+        "第163次"
+      ],
+      "registrationCode": "unknown",
+      "registrationLabel": "LINE友だち登録の要否未確認",
+      "walletOnly": "no",
+      "phoneOnly": "unknown",
+      "lineAvoid": "unknown",
+      "locopi": false,
+      "researchOnly": false,
+      "confidenceCode": "probable",
+      "confidenceLabel": "○ 公開資料あり",
+      "smartphoneNeed": "unknown",
+      "smartphoneNeedLabel": "❔ スマホ注文の有無未確認",
+      "alternativeCode": "unknown",
+      "alternativeLabel": "❔ スマホ不要の注文方法未確認",
+      "orderType": "unknown",
+      "orderClass": "unknown",
+      "orderLabel": "？ 注文方法未確認",
+      "orderClassLabel": "？ 注文方法未確認",
+      "icon": "？",
+      "id": "niigata-yamatomo-bunsui-20261205",
+      "name": "割烹 やま友",
+      "city": "燕市",
+      "address": "新潟県燕市分水新町2-7-1",
+      "paymentCode": "cashless",
+      "paymentLabel": "各種クレジットカード・楽天ペイ・PayPay・au PAY（店公式）",
+      "source": "https://yamatomo-web.com/information/",
+      "notes": [
+        "店舗公式の店舗案内に『お支払 各種クレジット 楽天ペイ PayPay auペイ等使えます』と明記。",
+        "仕出し・会食・宴会等の案内があるが、店内料理の注文経路が口頭/QR/端末のいずれかは明記なし。",
+        "2026年1月の地図サービス投稿と2026年市の地域協賛案内に所在地を照合。現金のみ店ではない。"
+      ],
+      "researchStatus": "公式キャッシュレス複数対応。店内注文方式・LINE要否は未確認"
+    },
+    {
+      "chain": "個店",
+      "pref": "新潟県",
+      "flow": [],
+      "verified": "2026-12-05",
+      "sourceKind": "店舗公式・店舗掲載・来店記録",
+      "sourceLabel": "新潟県第163次",
+      "source_rounds": [
+        "第163次"
+      ],
+      "registrationCode": "unknown",
+      "registrationLabel": "LINE友だち登録の要否未確認",
+      "walletOnly": "no",
+      "phoneOnly": "unknown",
+      "lineAvoid": "unknown",
+      "locopi": false,
+      "researchOnly": false,
+      "confidenceCode": "probable",
+      "confidenceLabel": "○ 公開資料あり",
+      "smartphoneNeed": "unknown",
+      "smartphoneNeedLabel": "❔ スマホ注文の有無未確認",
+      "alternativeCode": "unknown",
+      "alternativeLabel": "❔ スマホ不要の注文方法未確認",
+      "orderType": "unknown",
+      "orderClass": "unknown",
+      "orderLabel": "？ 注文方法未確認",
+      "orderClassLabel": "？ 注文方法未確認",
+      "icon": "？",
+      "id": "niigata-hakucho-shitada-20261205",
+      "name": "お食事処 はくちょう",
+      "city": "三条市",
+      "address": "新潟県三条市南五百川16-1 いい湯らてい内",
+      "paymentCode": "cashless",
+      "paymentLabel": "カード・QR決済可（店掲載）、電子マネー不可",
+      "source": "https://www.iiyuratei.com/restaurant/",
+      "source2": "https://tabelog.com/niigata/A1501/A150102/15002104/",
+      "notes": [
+        "三条市は2026年11月16日更新の協賛店情報で『いい湯らてい内 お食事処はくちょう』を掲載。",
+        "食べログ店舗情報はカード・QRコード決済可、電子マネー不可と掲載。施設公式にもクレジットカード・QRコード決済の案内があるが、温泉入館費との決済経路分離が必要。",
+        "食事だけの利用は可能と施設公式が案内（別途入館範囲・利用条件あり）。",
+        "来店時の対面/券売機/卓上端末/QR注文方式は特定できないため未確認。"
+      ],
+      "researchStatus": "施設内食堂の支払掲載はカード・QR決済可。注文経路と温泉会計の分離は要確認"
+    },
+    {
+      "chain": "個店",
+      "pref": "新潟県",
+      "flow": [],
+      "verified": "2026-12-05",
+      "sourceKind": "店舗公式・店舗掲載・来店記録",
+      "sourceLabel": "新潟県第163次",
+      "source_rounds": [
+        "第163次"
+      ],
+      "registrationCode": "unknown",
+      "registrationLabel": "LINE友だち登録の要否未確認",
+      "walletOnly": "no",
+      "phoneOnly": "unknown",
+      "lineAvoid": "unknown",
+      "locopi": false,
+      "researchOnly": false,
+      "confidenceCode": "research",
+      "confidenceLabel": "△ 地図サービス決済表示のみ",
+      "smartphoneNeed": "unknown",
+      "smartphoneNeedLabel": "❔ スマホ注文の有無未確認",
+      "alternativeCode": "unknown",
+      "alternativeLabel": "❔ スマホ不要の注文方法未確認",
+      "orderType": "unknown",
+      "orderClass": "unknown",
+      "orderLabel": "？ 注文方法未確認",
+      "orderClassLabel": "？ 注文方法未確認",
+      "icon": "？",
+      "id": "niigata-ogawaya-kappo-20261205",
+      "name": "割烹小川屋",
+      "city": "燕市",
+      "address": "新潟県燕市分水新町1-5-16",
+      "paymentCode": "cashless",
+      "paymentLabel": "PayPay対応の地図サービス掲載（現場未確認）",
+      "source": "https://map.yahoo.co.jp/v3/place/IIDNEhtHZRQ",
+      "source2": "https://www.city.tsubame.niigata.jp/kogyo/kougyou/phoenixcoupon/20586.html",
+      "notes": [
+        "Yahoo!マップの店情報にPayPayの決済表示あり。現場利用実績は今回確認できず掲載情報として扱う。",
+        "燕市の地域協賛・クーポン取扱一覧で同住所の割烹小川屋を確認。期間限定クーポンと通常PayPay決済は別管理。",
+        "燕市井土巻の『ラーメン小川屋』、新潟市の食品会社『小川屋』とは別店舗。",
+        "店内での注文手段・LINE友達登録は不明。"
+      ],
+      "researchStatus": "PayPay掲載があるため現金必須店とは断定しない。店内注文は未確認"
     }
   ]
 }
