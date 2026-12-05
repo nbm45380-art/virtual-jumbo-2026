@@ -61,10 +61,10 @@
     },
     "latest_audit": {
       "date": "2026-12-05",
-      "modified_records": 7,
+      "modified_records": 11,
       "new_records": 0,
-      "scope": "決済誤判定・QR代替・新店営業・店内/持ち帰り分離の重点照合",
-      "note": "過去資料の原文は削除せずnotesとverification_historyに追記。"
+      "scope": "QR代替・現金券売機別会計・LINE登録・キャッシュレス表示の情報矛盾",
+      "note": "情報日付を残し、未確認は断定しない。"
     }
   },
   "counts": {
@@ -2385,7 +2385,7 @@
       "name": "ビトロー",
       "pref": "新潟県",
       "city": "湯沢町",
-      "address": "",
+      "address": "新潟県南魚沼郡湯沢町湯沢1-10-2",
       "orderType": "smartphone",
       "orderLabel": "スマホ/QR注文（資料記録）",
       "icon": "📱",
@@ -2397,7 +2397,8 @@
       "source2": "https://tabelog.com/niigata/A1504/A150404/15001900/",
       "notes": [
         "原文（調査記録より）：18｜ビトロー｜南魚沼郡湯沢町湯沢1-10-2\n　2026年6月の利用者がQR注文のみと案内されたと報告。食べログはカード可・QR決済不可、Yahoo!マップはカード・QRコード決済と表示。決済は矛盾として保留。\n　区分：スマホQR中心（その訪問では専用案内）／代替不明／QR決済掲載矛盾\n　出典： ／ ",
-        "本記録は外部ウェブ/利用者記録。直接電話・現地での現況確認は未実施。"
+        "本記録は外部ウェブ/利用者記録。直接電話・現地での現況確認は未実施。",
+        "【2026-12-05追加照合】越後湯沢観光協会の一覧はQR決済を表示。一方食べログ・ホットペッパーはQR決済不可と表示。注文用QRと支払用QRの混同はしない。"
       ],
       "orderClass": "smartphone",
       "orderClassLabel": "📱 QR・スマホ注文",
@@ -2407,8 +2408,8 @@
       "alternativeLabel": "？ 代替未確認",
       "registrationCode": "unknown",
       "registrationLabel": "LINE友達登録要否未確認",
-      "paymentCode": "unknown",
-      "paymentLabel": "💳 キャッシュレス利用/掲載記録",
+      "paymentCode": "conflict",
+      "paymentLabel": "⚠️ QR決済可（観光協会）／不可（店舗掲載）で相違",
       "walletOnly": "unknown",
       "phoneOnly": "unknown",
       "lineAvoid": "unknown",
@@ -2416,11 +2417,21 @@
       "confidenceCode": "research",
       "confidenceLabel": "⚠️ 矛盾・現況保留",
       "researchOnly": false,
-      "researchStatus": "要再調査・矛盾あり",
+      "researchStatus": "QRスマホ注文の2026年実例、代替未確認／決済情報は観光協会と掲載情報で矛盾",
       "source_rounds": [
         "第1弾相当・追加調査"
       ],
-      "sourceArchive": "第1弾相当・追加調査"
+      "sourceArchive": "第1弾相当・追加調査",
+      "verification_history": [
+        {
+          "checked": "2026-12-05",
+          "summary": "越後湯沢観光協会の一覧はQR決済を表示。一方食べログ・ホットペッパーはQR決済不可と表示。注文用QRと支払用QRの混同はしない。",
+          "sources": [
+            "https://www.e-yuzawa.gr.jp/gourmet/ouhuryouri_vitzaux/",
+            "https://tabelog.com/niigata/A1504/A150404/15001900/"
+          ]
+        }
+      ]
     },
     {
       "id": "NII-REC-20261205-018",
@@ -4035,30 +4046,31 @@
       "name": "中華蕎麦 たか橋",
       "pref": "新潟県",
       "city": "柏崎市",
-      "address": "柏崎市",
+      "address": "新潟県柏崎市豊町1-18",
       "orderType": "smartphone",
-      "orderLabel": "スマホ/QR注文（資料記録）",
+      "orderLabel": "QRスマホ注文／口頭注文併用の訪問記録あり",
       "icon": "📱",
       "flow": [],
       "verified": "2026-11-15原資料（2026-12-05再整理）",
       "sourceKind": "過去調査ログ",
       "sourceLabel": "第4弾",
       "source": "https://tabelog.com/niigata/A1502/A150202/15024640/",
-      "source2": "",
+      "source2": "https://tabelog.com/niigata/A1502/A150202/15024640/",
       "notes": [
         "原文（調査記録より）：05. 中華蕎麦 たか橋（柏崎市）\n　2026年9月訪問記録：注文用QRが動作せず、店員への口頭注文に切り替えた事例。\n　分類：スマホQR注文＋障害時の口頭注文実績。\n　未確認：通常時の全品口頭注文、LINE登録、決済方式。\n　出典 ",
-        "本記録は外部ウェブ/利用者記録。直接電話・現地での現況確認は未実施。"
+        "本記録は外部ウェブ/利用者記録。直接電話・現地での現況確認は未実施。",
+        "【2026-12-05追加照合】2025年の記事がスマホを使えない人は口頭でも可能と記述。2026年QR不具合時の口頭注文実例もある。店内通常全品の恒常対応までは保証できない。"
       ],
       "orderClass": "smartphone",
-      "orderClassLabel": "📱 QR・スマホ注文",
+      "orderClassLabel": "📱 スマホQR＋口頭注文の実例",
       "smartphoneNeed": "fallback",
-      "smartphoneNeedLabel": "🟢 スマホなし経路の記録あり",
+      "smartphoneNeedLabel": "🟢 口頭注文の過去実例あり（常時は要確認）",
       "alternativeCode": "yes",
-      "alternativeLabel": "△ 口頭注文実績（全品・常時か未確認）",
+      "alternativeLabel": "△ 通常時の口頭選択の口コミ／QR故障時の口頭実例あり",
       "registrationCode": "unknown",
       "registrationLabel": "LINE友達登録要否未確認",
-      "paymentCode": "unknown",
-      "paymentLabel": "？ 決済未確認",
+      "paymentCode": "cash-only",
+      "paymentLabel": "💴 カード・電子マネー・QR決済不可の店舗掲載（現況要確認）",
       "walletOnly": "unknown",
       "phoneOnly": "unknown",
       "lineAvoid": "unknown",
@@ -4066,11 +4078,21 @@
       "confidenceCode": "research",
       "confidenceLabel": "△ 過去調査資料",
       "researchOnly": false,
-      "researchStatus": "原資料記録・現況確認未了",
+      "researchStatus": "2025年通常口頭可との記事＋2026年QR障害時の口頭実例。現行全品可は未確認",
       "source_rounds": [
         "第4弾"
       ],
-      "sourceArchive": "第4弾"
+      "sourceArchive": "第4弾",
+      "verification_history": [
+        {
+          "checked": "2026-12-05",
+          "summary": "2025年の記事がスマホを使えない人は口頭でも可能と記述。2026年QR不具合時の口頭注文実例もある。店内通常全品の恒常対応までは保証できない。",
+          "sources": [
+            "https://lojnboonnoblogdayo.seesaa.net/article/518692722.html",
+            "https://tabelog.com/niigata/A1502/A150202/15024640/"
+          ]
+        }
+      ]
     },
     {
       "id": "NII-REC-20261205-056",
@@ -4537,31 +4559,32 @@
       "name": "焼とりやじま 東大通店",
       "pref": "新潟県",
       "city": "佐渡市",
-      "address": "",
+      "address": "新潟県佐渡市東大通866-1",
       "orderType": "smartphone",
-      "orderLabel": "スマホ/QR注文（資料記録）",
+      "orderLabel": "QRコードを読み取ってスマホ注文（過去訪問）",
       "icon": "📱",
       "flow": [],
       "verified": "2026-11-15原資料（2026-12-05再整理）",
       "sourceKind": "過去調査ログ",
       "sourceLabel": "第4弾",
-      "source": "",
+      "source": "https://tabelog.com/niigata/A1501/A150103/15010985/dtlrvwlst/B507404371/",
       "source2": "https://tabelog.com/niigata/A1501/A150103/15010985/dtlrvwlst/B507404371/",
       "notes": [
         "原文（調査記録より）：17. 佐渡・焼とりやじま 東大通店\n　2026年訪問：QR注文の売り切れ情報が未反映で、客が店員を呼び出した。\n　分類：QR注文＋店員呼出事例／全品口頭代替は未確認。",
         "本記録は外部ウェブ/利用者記録。直接電話・現地での現況確認は未実施。",
-        "【第7弾照合】(7) 焼とりやじま 東大通店\n住所：佐渡市東大通866-1\n実例：2025年5月、QRスマホ注文とインターホンの呼出。売切れ反映の問題で店員を呼ぶ客もいた。\nLINE：登録必須・不要いずれも直接の証拠なし。\n口頭注文：インターホンは確認、料理を全て口頭注文できるか未確認。\n電話での席予約は公式で確認、店内の口頭注文の根拠にはしない。\n資料：\n資料："
+        "【第7弾照合】(7) 焼とりやじま 東大通店\n住所：佐渡市東大通866-1\n実例：2025年5月、QRスマホ注文とインターホンの呼出。売切れ反映の問題で店員を呼ぶ客もいた。\nLINE：登録必須・不要いずれも直接の証拠なし。\n口頭注文：インターホンは確認、料理を全て口頭注文できるか未確認。\n電話での席予約は公式で確認、店内の口頭注文の根拠にはしない。\n資料：\n資料：",
+        "【2026-12-05追加照合】佐渡市東大通の店舗。インターホンはあるが口頭注文の根拠にはならない。佐渡市河原田諏訪町の『焼とりやじま（本店）』とは別店舗。"
       ],
       "orderClass": "smartphone",
-      "orderClassLabel": "📱 QR・スマホ注文",
+      "orderClassLabel": "📱 QRスマホ注文",
       "smartphoneNeed": "optional-unknown",
-      "smartphoneNeedLabel": "🔵 スマホ注文の記録・代替未確定",
+      "smartphoneNeedLabel": "🔵 QRスマホ注文／代替は未確認",
       "alternativeCode": "unknown",
-      "alternativeLabel": "？ 代替未確認",
+      "alternativeLabel": "？ インターホンで店員呼出あり／全品口頭注文は未確認",
       "registrationCode": "unknown",
       "registrationLabel": "LINE友達登録要否未確認",
-      "paymentCode": "unknown",
-      "paymentLabel": "？ 決済未確認",
+      "paymentCode": "cash-only",
+      "paymentLabel": "💴 カード・電子マネー・QR決済不可の店舗掲載（現況要確認）",
       "walletOnly": "unknown",
       "phoneOnly": "unknown",
       "lineAvoid": "unknown",
@@ -4569,12 +4592,22 @@
       "confidenceCode": "research",
       "confidenceLabel": "△ 過去調査資料",
       "researchOnly": false,
-      "researchStatus": "原資料記録・現況確認未了",
+      "researchStatus": "店員呼出あり、店内全品口頭注文・LINE登録は未確認",
       "source_rounds": [
         "第4弾",
         "第7弾"
       ],
-      "sourceArchive": "第4弾"
+      "sourceArchive": "第4弾",
+      "verification_history": [
+        {
+          "checked": "2026-12-05",
+          "summary": "佐渡市東大通の店舗。インターホンはあるが口頭注文の根拠にはならない。佐渡市河原田諏訪町の『焼とりやじま（本店）』とは別店舗。",
+          "sources": [
+            "https://tabelog.com/niigata/A1501/A150103/15010985/dtlrvwlst/B507404371/",
+            "https://yajima.world/"
+          ]
+        }
+      ]
     },
     {
       "id": "NII-REC-20261205-068",
@@ -5173,7 +5206,8 @@
       "source2": "",
       "notes": [
         "原文（調査記録より）：(2) 酒場ぎょうざ家 新潟駅前店\n住所：新潟県新潟市中央区弁天1-3-5\n実例：2026年9月26日の客が、店員から「口頭でも良い」と案内されたと記録。\n判定：QR注文＋口頭注文実績あり。全品・全時間帯で保証は不可。\n資料：",
-        "本記録は外部ウェブ/利用者記録。直接電話・現地での現況確認は未実施。"
+        "本記録は外部ウェブ/利用者記録。直接電話・現地での現況確認は未実施。",
+        "【2026-12-05追加照合】2026年9月の客が店員から口頭でも注文可能と案内された過去記録。公式系店舗ページでQR決済の対応ブランド確認。友だち登録の要否は未確認。"
       ],
       "orderClass": "smartphone",
       "orderClassLabel": "📱 QR・スマホ注文",
@@ -5183,8 +5217,8 @@
       "alternativeLabel": "△ 口頭注文実績（全品・常時か未確認）",
       "registrationCode": "unknown",
       "registrationLabel": "LINE友達登録要否未確認",
-      "paymentCode": "unknown",
-      "paymentLabel": "？ 決済未確認",
+      "paymentCode": "cashless",
+      "paymentLabel": "💳 PayPay・楽天ペイ・d払い対応（店舗掲載）",
       "walletOnly": "unknown",
       "phoneOnly": "unknown",
       "lineAvoid": "unknown",
@@ -5192,11 +5226,20 @@
       "confidenceCode": "research",
       "confidenceLabel": "△ 過去調査資料",
       "researchOnly": false,
-      "researchStatus": "原資料記録・現況確認未了",
+      "researchStatus": "2026年9月利用者の口頭注文案内実例／QR決済対応掲載",
       "source_rounds": [
         "第7弾"
       ],
-      "sourceArchive": "第7弾"
+      "sourceArchive": "第7弾",
+      "verification_history": [
+        {
+          "checked": "2026-12-05",
+          "summary": "2026年9月の客が店員から口頭でも注文可能と案内された過去記録。公式系店舗ページでQR決済の対応ブランド確認。友だち登録の要否は未確認。",
+          "sources": [
+            "https://www.hotpepper.jp/strJ001160547/"
+          ]
+        }
+      ]
     },
     {
       "id": "NII-REC-20261205-084",
