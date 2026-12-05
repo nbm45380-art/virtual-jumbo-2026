@@ -1,0 +1,32 @@
+{
+  "round": 154,
+  "date": "2026-12-05",
+  "prefecture": "新潟県",
+  "previous_total": 157,
+  "total": 161,
+  "added": [
+    "炭火ステーキ重 月夜に米と牛",
+    "まんぷく食堂（中条甲1620）",
+    "ことぶき食堂",
+    "はるまさ"
+  ],
+  "skipped_duplicates": [],
+  "research_only": [
+    "はるまさ"
+  ],
+  "already_present": [
+    "市場食堂OGOTA：既存記録のため新規追加せず"
+  ],
+  "continued_holds": [
+    "まんぷく食堂：券売機の現行支払い手段",
+    "はるまさ：注文方法と決済の実例",
+    "月夜に米と牛：口頭注文の可否"
+  ],
+  "sources": [
+    "https://tukiyonikometousi.com/",
+    "https://tukiyonikometousi.com/voice/",
+    "https://tabelog.com/niigata/A1504/A150403/15019854/",
+    "https://tabelog.com/niigata/A1501/A150102/15000328/",
+    "https://tabelog.com/niigata/A1504/A150401/15006856/"
+  ]
+}
