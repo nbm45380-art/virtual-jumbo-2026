@@ -20,7 +20,7 @@ STORES.push(...(window.UNDER100_RESEARCH_R184||[]));
 STORES.push(...(window.UNDER100_RESEARCH_R185||[]));
 // Survey 148–157 merge: match prefecture and normalized store name, preserving older facts.
 for(const item of (window.ORDERMAP_SURVEYS_148_157||[])){
- const normal=x=>String(x||'').normalize('NFKC').replace(/[\\s（）()・]/g,'').toLowerCase();
+ const normal=x=>String(x||'').normalize('NFKC').replace(/\s|[（）()・]/g,'').toLowerCase();
  const old=STORES.find(x=>x.pref===item.pref && normal(x.name)===normal(item.name));
  if(!old){STORES.push(item);continue;}
  old.notes=[...(old.notes||[]),...item.notes.filter(n=>!(old.notes||[]).includes(n))];
