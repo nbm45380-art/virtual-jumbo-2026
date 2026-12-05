@@ -1,0 +1,39 @@
+{
+  "round": 159,
+  "date": "2026-12-05",
+  "prefecture": "新潟県",
+  "previous_total": 176,
+  "total": 179,
+  "added": [
+    "中華亭（分水）",
+    "らぁめん くまの家",
+    "レストラン 龍宮亭"
+  ],
+  "modified": [
+    "麺処 清水 三条店",
+    "らーめん みずさわ 燕三条店"
+  ],
+  "skipped_duplicates": [],
+  "research_only": [
+    "レストラン 龍宮亭"
+  ],
+  "not_added_reference": [
+    "寺泊中央水産 まるなか：カード・電子マネー・QR決済可と店側掲載。鮮魚店と食堂を分けて評価する参考例として今回新規未収録"
+  ],
+  "continued_holds": [
+    "中華亭：口頭注文・現金のみの現行運用",
+    "くまの家：券売機の現在の決済仕様",
+    "龍宮亭：2022年現金のみ情報と現行決済、住所9772-27/37の矛盾",
+    "麺処清水三条店：券売機以外の会計経路",
+    "らーめん みずさわ 燕三条店：券売機以外の会計経路"
+  ],
+  "sources": [
+    "https://ramen-muscle.com/80779.html/",
+    "https://menlife.jp/shop/392",
+    "https://furimo-app.com/store/YHfuKsuPu7qROUSQ1UAz",
+    "https://menlife.jp/shop/492",
+    "https://tabelog.com/niigata/A1502/A150201/15002490/dtlrvwlst/",
+    "https://tabelog.com/niigata/A1501/A150102/15018491/dtlrvwlst/",
+    "https://yujin-blog.com/ramen-mizusawa-syougasyoyu/"
+  ]
+}
