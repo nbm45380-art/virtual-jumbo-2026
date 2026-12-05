@@ -35,12 +35,35 @@
       "各チャットに残る未保存の追記・原資料との突合"
     ],
     "baseline_file": "order-map/niigata-research-v261.js",
-    "note": "2026-12-05追加6ファイルから、店名ベースの候補抽出と既存記録の補強を実施。記載情報は店舗別再検証を要する。"
+    "note": "2026-12-05追加6ファイルから、店名ベースの候補抽出と既存記録の補強を実施。記載情報は店舗別再検証を要する。",
+    "reconciliation": {
+      "duplicate_entries_merged": 4,
+      "duplicate_samples": [
+        {
+          "from": "のりば食堂 しおさい 両津店（佐渡市両津湊353、佐渡汽船ターミナル2F）",
+          "to": "のりば食堂 しおさい 両津店"
+        },
+        {
+          "from": "銀だこハイボール酒場 新潟駅前店",
+          "to": "銀だこハイボール酒場 新潟駅前店"
+        },
+        {
+          "from": "キッチン よろこんで 原黒店（佐渡市原黒109）",
+          "to": "キッチン よろこんで 原黒店"
+        },
+        {
+          "from": "焼肉 赤ちょうちん（佐渡市河原田諏訪町208-82）",
+          "to": "焼肉 赤ちょうちん"
+        }
+      ],
+      "method": "店名末尾に付いた所在地・補足を除去し同一名を照合、原文の証拠はnotesに保持。同一名異住所は再点検対象。"
+    }
   },
   "counts": {
     "baseline": 40,
-    "uploaded_document_additions": 100,
-    "total": 140
+    "uploaded_document_unique": 96,
+    "new_web_research": 8,
+    "total": 144
   },
   "records": [
     {
@@ -2672,8 +2695,8 @@
       "chain": "個店・調査対象",
       "name": "のりば食堂 しおさい 両津店",
       "pref": "新潟県",
-      "city": "",
-      "address": "",
+      "city": "佐渡市",
+      "address": "佐渡市両津湊353、佐渡汽船ターミナル2F",
       "orderType": "unknown",
       "orderLabel": "注文方法未確認",
       "icon": "❔",
@@ -2682,9 +2705,11 @@
       "sourceKind": "過去調査ログ",
       "sourceLabel": "第1弾相当・追加調査",
       "source": "https://tabelog.com/niigata/A1501/A150103/15011414/dtlrvwlst/B533592689/",
-      "source2": "",
+      "source2": "https://tabelog.com/niigata/A1501/A150103/15011414/",
       "notes": [
         "原文（調査記録より）：26｜のりば食堂 しおさい 両津店｜佐渡市・両津港ターミナル\n　2026年8月利用者が現金・QRコード決済対応と報告。注文方法は未確認。現金必須店へは入れない。\n　区分：キャッシュレス実績／注文方法未確認\n　出典：",
+        "本記録は外部ウェブ/利用者記録。直接電話・現地での現況確認は未実施。",
+        "原文（調査記録より）：15. のりば食堂 しおさい 両津店（佐渡市両津湊353、佐渡汽船ターミナル2F）\n　2025年に券売機の利用記録。食べログはカード・電子マネー・QR不可と掲載する一方、2026年8月の利用者にQR決済可能との記録。\n　分類：券売機注文／QR決済情報矛盾。\n　未確認：2026年の券売機でのQR決済可否、支払窓口の違い。\n　注意：新潟港側の『しおさい』と混同しない。\n　出典 ",
         "本記録は外部ウェブ/利用者記録。直接電話・現地での現況確認は未実施。"
       ],
       "orderClass": "unknown",
@@ -2706,7 +2731,8 @@
       "researchOnly": false,
       "researchStatus": "原資料記録・現況確認未了",
       "source_rounds": [
-        "第1弾相当・追加調査"
+        "第1弾相当・追加調査",
+        "第4弾"
       ],
       "sourceArchive": "第1弾相当・追加調査"
     },
@@ -2758,7 +2784,7 @@
     {
       "id": "NII-REC-20261205-027",
       "chain": "個店・調査対象",
-      "name": "いこい食堂（三条市林町2-17-2）",
+      "name": "いこい食堂",
       "pref": "新潟県",
       "city": "三条市林町",
       "address": "三条市林町2-17-2",
@@ -2801,7 +2827,7 @@
     {
       "id": "NII-REC-20261205-028",
       "chain": "個店・調査対象",
-      "name": "コメダ珈琲店 三条店（三条市下須頃217）",
+      "name": "コメダ珈琲店 三条店",
       "pref": "新潟県",
       "city": "三条市",
       "address": "三条市下須頃217",
@@ -2887,7 +2913,7 @@
     {
       "id": "NII-REC-20261205-030",
       "chain": "個店・調査対象",
-      "name": "らーめんの土佐屋 竹尾インター店（新潟市東区竹尾710-1）",
+      "name": "らーめんの土佐屋 竹尾インター店",
       "pref": "新潟県",
       "city": "新潟市",
       "address": "新潟市東区竹尾710-1",
@@ -2930,7 +2956,7 @@
     {
       "id": "NII-REC-20261205-031",
       "chain": "個店・調査対象",
-      "name": "mokmög／モックモグ（五泉市北五泉駅前2-5）",
+      "name": "mokmög／モックモグ",
       "pref": "新潟県",
       "city": "五泉市",
       "address": "五泉市北五泉駅前2-5",
@@ -2973,7 +2999,7 @@
     {
       "id": "NII-REC-20261205-032",
       "chain": "個店・調査対象",
-      "name": "居酒屋 さらい（五泉市赤海）",
+      "name": "居酒屋 さらい",
       "pref": "新潟県",
       "city": "五泉市",
       "address": "五泉市赤海",
@@ -3016,7 +3042,7 @@
     {
       "id": "NII-REC-20261205-033",
       "chain": "個店・調査対象",
-      "name": "北京食堂 本店（五泉市吉沢）",
+      "name": "北京食堂 本店",
       "pref": "新潟県",
       "city": "五泉市",
       "address": "五泉市吉沢",
@@ -3059,7 +3085,7 @@
     {
       "id": "NII-REC-20261205-034",
       "chain": "個店・調査対象",
-      "name": "食堂たつみ（五泉市吉沢）",
+      "name": "食堂たつみ",
       "pref": "新潟県",
       "city": "五泉市",
       "address": "五泉市吉沢",
@@ -3102,7 +3128,7 @@
     {
       "id": "NII-REC-20261205-035",
       "chain": "個店・調査対象",
-      "name": "BRISKSTAND NIIGATA（新潟市中央区東大通2-4-33）",
+      "name": "BRISKSTAND NIIGATA",
       "pref": "新潟県",
       "city": "新潟市",
       "address": "新潟市中央区東大通2-4-33",
@@ -3188,7 +3214,7 @@
     {
       "id": "NII-REC-20261205-037",
       "chain": "個店・調査対象",
-      "name": "名代生そば 由屋（十日町市新宮甲82-4）",
+      "name": "名代生そば 由屋",
       "pref": "新潟県",
       "city": "十日町市",
       "address": "十日町市新宮甲82-4",
@@ -3274,7 +3300,7 @@
     {
       "id": "NII-REC-20261205-039",
       "chain": "個店・調査対象",
-      "name": "麺日和 そらや（十日町市）",
+      "name": "麺日和 そらや",
       "pref": "新潟県",
       "city": "十日町市",
       "address": "十日町市",
@@ -3317,7 +3343,7 @@
     {
       "id": "NII-REC-20261205-040",
       "chain": "個店・調査対象",
-      "name": "麺処祥吉（十日町市）",
+      "name": "麺処祥吉",
       "pref": "新潟県",
       "city": "十日町市",
       "address": "十日町市",
@@ -3360,7 +3386,7 @@
     {
       "id": "NII-REC-20261205-041",
       "chain": "個店・調査対象",
-      "name": "麺.spot.土田（加茂市幸町1-2-25）",
+      "name": "麺.spot.土田",
       "pref": "新潟県",
       "city": "加茂市幸町",
       "address": "加茂市幸町1-2-25",
@@ -3403,7 +3429,7 @@
     {
       "id": "NII-REC-20261205-042",
       "chain": "個店・調査対象",
-      "name": "ラーメン しん（加茂市幸町1-10-17）",
+      "name": "ラーメン しん",
       "pref": "新潟県",
       "city": "加茂市幸町",
       "address": "加茂市幸町1-10-17",
@@ -3446,7 +3472,7 @@
     {
       "id": "NII-REC-20261205-043",
       "chain": "個店・調査対象",
-      "name": "八号線食堂（三条市大島46-1）",
+      "name": "八号線食堂",
       "pref": "新潟県",
       "city": "三条市",
       "address": "三条市大島46-1",
@@ -3489,7 +3515,7 @@
     {
       "id": "NII-REC-20261205-044",
       "chain": "個店・調査対象",
-      "name": "来々軒（加茂市仲町1-22）",
+      "name": "来々軒",
       "pref": "新潟県",
       "city": "加茂市仲町",
       "address": "加茂市仲町1-22",
@@ -3532,7 +3558,7 @@
     {
       "id": "NII-REC-20261205-045",
       "chain": "個店・調査対象",
-      "name": "レストラン ブランネージュ／キューピットバレイ（上越市安塚区須川）",
+      "name": "レストラン ブランネージュ／キューピットバレイ",
       "pref": "新潟県",
       "city": "上越市",
       "address": "上越市安塚区須川",
@@ -3575,7 +3601,7 @@
     {
       "id": "NII-REC-20261205-046",
       "chain": "個店・調査対象",
-      "name": "もんど（上越市五智3-9-21）",
+      "name": "もんど",
       "pref": "新潟県",
       "city": "上越市",
       "address": "上越市五智3-9-21",
@@ -3618,7 +3644,7 @@
     {
       "id": "NII-REC-20261205-047",
       "chain": "個店・調査対象",
-      "name": "上越家（上越市下源入173-1）",
+      "name": "上越家",
       "pref": "新潟県",
       "city": "上越市",
       "address": "上越市下源入173-1",
@@ -3661,7 +3687,7 @@
     {
       "id": "NII-REC-20261205-048",
       "chain": "個店・調査対象",
-      "name": "CoCo壱番屋 上越アルカディアシティ店（上越市藤野新田1277）",
+      "name": "CoCo壱番屋 上越アルカディアシティ店",
       "pref": "新潟県",
       "city": "上越市",
       "address": "上越市藤野新田1277",
@@ -3704,7 +3730,7 @@
     {
       "id": "NII-REC-20261205-049",
       "chain": "個店・調査対象",
-      "name": "つるまる 新潟けやき通り店（新潟市中央区）",
+      "name": "つるまる 新潟けやき通り店",
       "pref": "新潟県",
       "city": "新潟市",
       "address": "新潟市中央区",
@@ -3747,7 +3773,7 @@
     {
       "id": "NII-REC-20261205-050",
       "chain": "個店・調査対象",
-      "name": "ごん蔵 巻店（新潟市西蒲区赤鏥1007-1）",
+      "name": "ごん蔵 巻店",
       "pref": "新潟県",
       "city": "新潟市",
       "address": "新潟市西蒲区赤鏥1007-1",
@@ -3790,7 +3816,7 @@
     {
       "id": "NII-REC-20261205-051",
       "chain": "個店・調査対象",
-      "name": "TOSHI 104（関川村下関598-1、丸勝会館1F）",
+      "name": "TOSHI 104",
       "pref": "新潟県",
       "city": "関川村",
       "address": "関川村下関598-1、丸勝会館1F",
@@ -3833,7 +3859,7 @@
     {
       "id": "NII-REC-20261205-052",
       "chain": "個店・調査対象",
-      "name": "旬彩食堂 みち乃（長岡市堀金）",
+      "name": "旬彩食堂 みち乃",
       "pref": "新潟県",
       "city": "長岡市",
       "address": "長岡市堀金",
@@ -3876,7 +3902,7 @@
     {
       "id": "NII-REC-20261205-053",
       "chain": "個店・調査対象",
-      "name": "大志麻（柏崎市）",
+      "name": "大志麻",
       "pref": "新潟県",
       "city": "柏崎市",
       "address": "柏崎市",
@@ -3919,7 +3945,7 @@
     {
       "id": "NII-REC-20261205-054",
       "chain": "個店・調査対象",
-      "name": "極力手作り食堂 一の家（柏崎市東長浜町3-22）",
+      "name": "極力手作り食堂 一の家",
       "pref": "新潟県",
       "city": "柏崎市東長浜町",
       "address": "柏崎市東長浜町3-22",
@@ -3962,7 +3988,7 @@
     {
       "id": "NII-REC-20261205-055",
       "chain": "個店・調査対象",
-      "name": "中華蕎麦 たか橋（柏崎市）",
+      "name": "中華蕎麦 たか橋",
       "pref": "新潟県",
       "city": "柏崎市",
       "address": "柏崎市",
@@ -4005,7 +4031,7 @@
     {
       "id": "NII-REC-20261205-056",
       "chain": "個店・調査対象",
-      "name": "目利きの銀次 長岡駅前店（長岡市東坂之上町2-3-7）",
+      "name": "目利きの銀次 長岡駅前店",
       "pref": "新潟県",
       "city": "長岡市東坂之上町",
       "address": "長岡市東坂之上町2-3-7",
@@ -4048,7 +4074,7 @@
     {
       "id": "NII-REC-20261205-057",
       "chain": "個店・調査対象",
-      "name": "珈琲かどや（新潟市中央区紫竹山2-1-20）",
+      "name": "珈琲かどや",
       "pref": "新潟県",
       "city": "新潟市",
       "address": "新潟市中央区紫竹山2-1-20",
@@ -4091,7 +4117,7 @@
     {
       "id": "NII-REC-20261205-058",
       "chain": "個店・調査対象",
-      "name": "インド料理 マヤァ新潟（新潟市江南区丸山ノ内善之丞組168-1）",
+      "name": "インド料理 マヤァ新潟",
       "pref": "新潟県",
       "city": "新潟市",
       "address": "新潟市江南区丸山ノ内善之丞組168-1",
@@ -4134,7 +4160,7 @@
     {
       "id": "NII-REC-20261205-059",
       "chain": "個店・調査対象",
-      "name": "まんぷく（新潟市南区戸頭）",
+      "name": "まんぷく",
       "pref": "新潟県",
       "city": "新潟市",
       "address": "新潟市南区戸頭",
@@ -4177,7 +4203,7 @@
     {
       "id": "NII-REC-20261205-060",
       "chain": "個店・調査対象",
-      "name": "瓢亭（新潟市中央区古町通8番町1448-2）",
+      "name": "瓢亭",
       "pref": "新潟県",
       "city": "新潟市中央区古町通8番町",
       "address": "新潟市中央区古町通8番町1448-2",
@@ -4220,7 +4246,7 @@
     {
       "id": "NII-REC-20261205-061",
       "chain": "個店・調査対象",
-      "name": "串揚 どて あかぼし（新潟市中央区）",
+      "name": "串揚 どて あかぼし",
       "pref": "新潟県",
       "city": "新潟市",
       "address": "新潟市中央区",
@@ -4263,7 +4289,7 @@
     {
       "id": "NII-REC-20261205-062",
       "chain": "個店・調査対象",
-      "name": "銀だこハイボール酒場 新潟駅前店（新潟市中央区弁天1-3-29）",
+      "name": "銀だこハイボール酒場 新潟駅前店",
       "pref": "新潟県",
       "city": "新潟市",
       "address": "新潟市中央区弁天1-3-29",
@@ -4278,6 +4304,8 @@
       "source2": "https://stores.gindaco.com/detail/1011054/",
       "notes": [
         "原文（調査記録より）：12. 銀だこハイボール酒場 新潟駅前店（新潟市中央区弁天1-3-29）\n　食べログ店舗備考：『注文と会計はQRコードで行う（ただし口頭注文も可）』。カード不可と記載がある一方、チェーン公式店舗ページにはカード対応あり。\n　分類：QR注文＋口頭注文併用／カード決済情報に矛盾（公式は対応）。\n　出典 \n　出典 ",
+        "本記録は外部ウェブ/利用者記録。直接電話・現地での現況確認は未実施。",
+        "原文（調査記録より）：(1) 銀だこハイボール酒場 新潟駅前店\n住所：新潟県新潟市中央区弁天1-3-29\n注文：QR注文・会計。食べログ店舗欄には「口頭注文も可」と明記。\n実例：2023年10月の詳しい訪問記事では、同席周辺客が追加も含め最後まで口頭注文を続けた。\n判定：QR注文＋口頭注文併用。口頭で追加注文した過去実績あり。\n資料：\n資料：",
         "本記録は外部ウェブ/利用者記録。直接電話・現地での現況確認は未実施。"
       ],
       "orderClass": "smartphone",
@@ -4299,14 +4327,15 @@
       "researchOnly": false,
       "researchStatus": "要再調査・矛盾あり",
       "source_rounds": [
-        "第4弾"
+        "第4弾",
+        "第7弾"
       ],
       "sourceArchive": "第4弾"
     },
     {
       "id": "NII-REC-20261205-063",
       "chain": "個店・調査対象",
-      "name": "スパゲッティーのパンチョ 新潟赤道店（新潟市東区上王瀬町2-56）",
+      "name": "スパゲッティーのパンチョ 新潟赤道店",
       "pref": "新潟県",
       "city": "新潟市東区上王瀬町",
       "address": "新潟市東区上王瀬町2-56",
@@ -4349,7 +4378,7 @@
     {
       "id": "NII-REC-20261205-064",
       "chain": "個店・調査対象",
-      "name": "食べ呑ん 新潟駅前店（新潟市中央区弁天）",
+      "name": "食べ呑ん 新潟駅前店",
       "pref": "新潟県",
       "city": "新潟市",
       "address": "新潟市中央区弁天",
@@ -4390,55 +4419,12 @@
       "sourceArchive": "第4弾"
     },
     {
-      "id": "NII-REC-20261205-065",
-      "chain": "個店・調査対象",
-      "name": "のりば食堂 しおさい 両津店（佐渡市両津湊353、佐渡汽船ターミナル2F）",
-      "pref": "新潟県",
-      "city": "佐渡市",
-      "address": "佐渡市両津湊353、佐渡汽船ターミナル2F",
-      "orderType": "ticket",
-      "orderLabel": "券売機（資料記録）",
-      "icon": "🎫",
-      "flow": [],
-      "verified": "2026-11-15原資料（2026-12-05再整理）",
-      "sourceKind": "過去調査ログ",
-      "sourceLabel": "第4弾",
-      "source": "https://tabelog.com/niigata/A1501/A150103/15011414/",
-      "source2": "",
-      "notes": [
-        "原文（調査記録より）：15. のりば食堂 しおさい 両津店（佐渡市両津湊353、佐渡汽船ターミナル2F）\n　2025年に券売機の利用記録。食べログはカード・電子マネー・QR不可と掲載する一方、2026年8月の利用者にQR決済可能との記録。\n　分類：券売機注文／QR決済情報矛盾。\n　未確認：2026年の券売機でのQR決済可否、支払窓口の違い。\n　注意：新潟港側の『しおさい』と混同しない。\n　出典 ",
-        "本記録は外部ウェブ/利用者記録。直接電話・現地での現況確認は未実施。"
-      ],
-      "orderClass": "ticket",
-      "orderClassLabel": "🎫 券売機",
-      "smartphoneNeed": "fallback",
-      "smartphoneNeedLabel": "🟢 スマホなし経路の記録あり",
-      "alternativeCode": "yes",
-      "alternativeLabel": "✅ 券売機注文の実績",
-      "registrationCode": "unknown",
-      "registrationLabel": "LINE友達登録要否未確認",
-      "paymentCode": "unknown",
-      "paymentLabel": "💳 キャッシュレス利用/掲載記録",
-      "walletOnly": "unknown",
-      "phoneOnly": "unknown",
-      "lineAvoid": "unknown",
-      "locopi": false,
-      "confidenceCode": "research",
-      "confidenceLabel": "⚠️ 矛盾・現況保留",
-      "researchOnly": false,
-      "researchStatus": "要再調査・矛盾あり",
-      "source_rounds": [
-        "第4弾"
-      ],
-      "sourceArchive": "第4弾"
-    },
-    {
       "id": "NII-REC-20261205-066",
       "chain": "個店・調査対象",
-      "name": "佐渡・焼肉 赤ちょうちん",
+      "name": "焼肉 赤ちょうちん",
       "pref": "新潟県",
-      "city": "",
-      "address": "",
+      "city": "佐渡市河原田諏訪町",
+      "address": "佐渡市河原田諏訪町208-82",
       "orderType": "smartphone",
       "orderLabel": "スマホ/QR注文（資料記録）",
       "icon": "📱",
@@ -4451,7 +4437,9 @@
       "notes": [
         "原文（調査記録より）：16. 佐渡・焼肉 赤ちょうちん\n　2026年訪問：QR注文と困ったときの呼び鈴を確認。\n　分類：QR注文＋呼び鈴／口頭代替未確認。",
         "本記録は外部ウェブ/利用者記録。直接電話・現地での現況確認は未実施。",
-        "【第7弾照合】(6) 焼肉 赤ちょうちん\n住所：佐渡市河原田諏訪町208-82\n実例：2026年5月、卓上QRからスマホ注文。操作不明時に店員を呼ぶベルがある。\nLINE：注文画面のシステム名・LINE友だち登録なしでの完了・LINEログインの要否はいずれも未確認。\n口頭注文：ベルで呼ぶことは可能、全品口頭で注文できるか不明。\n注意：食べログカード・QR可、佐渡観光案内カード不可と相違あり。\n資料：\n資料："
+        "【第7弾照合】(6) 焼肉 赤ちょうちん\n住所：佐渡市河原田諏訪町208-82\n実例：2026年5月、卓上QRからスマホ注文。操作不明時に店員を呼ぶベルがある。\nLINE：注文画面のシステム名・LINE友だち登録なしでの完了・LINEログインの要否はいずれも未確認。\n口頭注文：ベルで呼ぶことは可能、全品口頭で注文できるか不明。\n注意：食べログカード・QR可、佐渡観光案内カード不可と相違あり。\n資料：\n資料：",
+        "原文（調査記録より）：[2] 焼肉 赤ちょうちん（佐渡市河原田諏訪町208-82）【既存保留維持】\n2026-05のレビューでQRスマホ注文、操作に迷った場合に店員呼出ベルを使えるとの記録。\n呼出ベルがある事実だけで口頭注文可能とは判定できない。LINE友だち追加の必要性も資料にない。\n決済について食べログはカード・QR決済可、佐渡観光協会はカード不可。矛盾を保留。\n",
+        "本記録は外部ウェブ/利用者記録。直接電話・現地での現況確認は未実施。"
       ],
       "orderClass": "smartphone",
       "orderClassLabel": "📱 QR・スマホ注文",
@@ -4473,14 +4461,15 @@
       "researchStatus": "原資料記録・現況確認未了",
       "source_rounds": [
         "第4弾",
-        "第7弾"
+        "第7弾",
+        "第8弾"
       ],
       "sourceArchive": "第4弾"
     },
     {
       "id": "NII-REC-20261205-067",
       "chain": "個店・調査対象",
-      "name": "佐渡・焼とりやじま 東大通店",
+      "name": "焼とりやじま 東大通店",
       "pref": "新潟県",
       "city": "",
       "address": "",
@@ -4525,10 +4514,10 @@
     {
       "id": "NII-REC-20261205-068",
       "chain": "個店・調査対象",
-      "name": "佐渡・キッチン よろこんで 原黒店",
+      "name": "キッチン よろこんで 原黒店",
       "pref": "新潟県",
-      "city": "",
-      "address": "",
+      "city": "佐渡市",
+      "address": "佐渡市原黒109",
       "orderType": "smartphone",
       "orderLabel": "スマホ/QR注文（資料記録）",
       "icon": "📱",
@@ -4541,7 +4530,9 @@
       "notes": [
         "原文（調査記録より）：18. 佐渡・キッチン よろこんで 原黒店\n　2026年9月と10月の利用者がQR注文を記録。\n　分類：QR注文の複数回実績／代替注文・LINE登録未確認。",
         "本記録は外部ウェブ/利用者記録。直接電話・現地での現況確認は未実施。",
-        "【第7弾照合】(8) キッチン よろこんで 原黒店\n住所：佐渡市原黒109\n実例：2026年9～10月、QRスマホ注文を複数の訪問者が確認。\nLINE：登録必須・不要いずれも不明。\n別ルート：店舗公式で持ち帰り・配達は電話注文を受け付ける。ただし店内QR注文の代替ではない。\n資料：\n資料：\n横断参考：LINEヤフー『LINEで注文（ミニアプリ）』2026年6月23日更新マニュアルは、LINEアプリ以外にウェブブラウザー注文も可能と説明。ウェブブラウザーから友だち追加機能は利用できない。ただし3店舗が同じ製品を使うとは確認されておらず、推定で「LINE不要」と登録してはいけない。\n資料：\n[3] 長岡・県央および新潟市の券売機別会計"
+        "【第7弾照合】(8) キッチン よろこんで 原黒店\n住所：佐渡市原黒109\n実例：2026年9～10月、QRスマホ注文を複数の訪問者が確認。\nLINE：登録必須・不要いずれも不明。\n別ルート：店舗公式で持ち帰り・配達は電話注文を受け付ける。ただし店内QR注文の代替ではない。\n資料：\n資料：\n横断参考：LINEヤフー『LINEで注文（ミニアプリ）』2026年6月23日更新マニュアルは、LINEアプリ以外にウェブブラウザー注文も可能と説明。ウェブブラウザーから友だち追加機能は利用できない。ただし3店舗が同じ製品を使うとは確認されておらず、推定で「LINE不要」と登録してはいけない。\n資料：\n[3] 長岡・県央および新潟市の券売機別会計",
+        "原文（調査記録より）：[1] キッチン よろこんで 原黒店（佐渡市原黒109）【既存補強】\n2026-11-09公開の新しい訪問記事に卓上QRをスマホで読み取る店内注文の実例。従来の9〜10月報告を補強。\nLINE友だち登録が必須か、登録せず注文を完結できるか、店内で口頭注文できるかは未確認。\n公式サイトでは持ち帰り・配達に電話注文あり。ただし、店内注文の代替根拠にはならない。\n決済：店舗基本情報ではカード・電子マネー・QR決済可。店内で使える詳細は随時更新に注意。\n",
+        "本記録は外部ウェブ/利用者記録。直接電話・現地での現況確認は未実施。"
       ],
       "orderClass": "smartphone",
       "orderClassLabel": "📱 QR・スマホ注文",
@@ -4563,14 +4554,15 @@
       "researchStatus": "原資料記録・現況確認未了",
       "source_rounds": [
         "第4弾",
-        "第7弾"
+        "第7弾",
+        "第8弾"
       ],
       "sourceArchive": "第4弾"
     },
     {
       "id": "NII-REC-20261205-069",
       "chain": "個店・調査対象",
-      "name": "角中うどん店 紫竹山店（新潟市中央区紫竹山2-5-8）",
+      "name": "角中うどん店 紫竹山店",
       "pref": "新潟県",
       "city": "新潟市",
       "address": "新潟市中央区紫竹山2-5-8",
@@ -4613,7 +4605,7 @@
     {
       "id": "NII-REC-20261205-070",
       "chain": "個店・調査対象",
-      "name": "市場食堂OGOTA（十日町市高山3-745）",
+      "name": "市場食堂OGOTA",
       "pref": "新潟県",
       "city": "十日町市",
       "address": "十日町市高山3-745",
@@ -4916,7 +4908,7 @@
     {
       "id": "NII-REC-20261205-077",
       "chain": "個店・調査対象",
-      "name": "関川村・ちぐら館 店頭軽食",
+      "name": "ちぐら館 店頭軽食",
       "pref": "新潟県",
       "city": "岩船郡関川村",
       "address": "新潟県岩船郡関川村下関1260-4",
@@ -5129,49 +5121,6 @@
         "第7弾"
       ],
       "sourceArchive": "第6弾"
-    },
-    {
-      "id": "NII-REC-20261205-082",
-      "chain": "個店・調査対象",
-      "name": "銀だこハイボール酒場 新潟駅前店",
-      "pref": "新潟県",
-      "city": "新潟市",
-      "address": "新潟県新潟市中央区弁天1-3-29",
-      "orderType": "smartphone",
-      "orderLabel": "スマホ/QR注文（資料記録）",
-      "icon": "📱",
-      "flow": [],
-      "verified": "2026-11-15原資料（2026-12-05再整理）",
-      "sourceKind": "過去調査ログ",
-      "sourceLabel": "第7弾",
-      "source": "https://tabelog.com/niigata/A1501/A150101/15023291/",
-      "source2": "https://niigatalife.hatenablog.jp/entry/2023/10/29/175000",
-      "notes": [
-        "原文（調査記録より）：(1) 銀だこハイボール酒場 新潟駅前店\n住所：新潟県新潟市中央区弁天1-3-29\n注文：QR注文・会計。食べログ店舗欄には「口頭注文も可」と明記。\n実例：2023年10月の詳しい訪問記事では、同席周辺客が追加も含め最後まで口頭注文を続けた。\n判定：QR注文＋口頭注文併用。口頭で追加注文した過去実績あり。\n資料：\n資料：",
-        "本記録は外部ウェブ/利用者記録。直接電話・現地での現況確認は未実施。"
-      ],
-      "orderClass": "smartphone",
-      "orderClassLabel": "📱 QR・スマホ注文",
-      "smartphoneNeed": "fallback",
-      "smartphoneNeedLabel": "🟢 スマホなし経路の記録あり",
-      "alternativeCode": "yes",
-      "alternativeLabel": "△ 口頭注文実績（全品・常時か未確認）",
-      "registrationCode": "unknown",
-      "registrationLabel": "LINE友達登録要否未確認",
-      "paymentCode": "unknown",
-      "paymentLabel": "？ 決済未確認",
-      "walletOnly": "unknown",
-      "phoneOnly": "unknown",
-      "lineAvoid": "unknown",
-      "locopi": false,
-      "confidenceCode": "research",
-      "confidenceLabel": "△ 過去調査資料",
-      "researchOnly": false,
-      "researchStatus": "原資料記録・現況確認未了",
-      "source_rounds": [
-        "第7弾"
-      ],
-      "sourceArchive": "第7弾"
     },
     {
       "id": "NII-REC-20261205-083",
@@ -5604,95 +5553,9 @@
       "sourceArchive": "第7弾"
     },
     {
-      "id": "NII-REC-20261205-093",
-      "chain": "個店・調査対象",
-      "name": "キッチン よろこんで 原黒店（佐渡市原黒109）",
-      "pref": "新潟県",
-      "city": "佐渡市",
-      "address": "佐渡市原黒109",
-      "orderType": "oral",
-      "orderLabel": "口頭注文の実例",
-      "icon": "🗣️",
-      "flow": [],
-      "verified": "2026-11-15原資料（2026-12-05再整理）",
-      "sourceKind": "過去調査ログ",
-      "sourceLabel": "第8弾",
-      "source": "https://niigatalife.hatenablog.jp/entry/2026/11/09/120000",
-      "source2": "https://www.s-taira.jp/yorokonde/",
-      "notes": [
-        "原文（調査記録より）：[1] キッチン よろこんで 原黒店（佐渡市原黒109）【既存補強】\n2026-11-09公開の新しい訪問記事に卓上QRをスマホで読み取る店内注文の実例。従来の9〜10月報告を補強。\nLINE友だち登録が必須か、登録せず注文を完結できるか、店内で口頭注文できるかは未確認。\n公式サイトでは持ち帰り・配達に電話注文あり。ただし、店内注文の代替根拠にはならない。\n決済：店舗基本情報ではカード・電子マネー・QR決済可。店内で使える詳細は随時更新に注意。\n",
-        "本記録は外部ウェブ/利用者記録。直接電話・現地での現況確認は未実施。"
-      ],
-      "orderClass": "oral",
-      "orderClassLabel": "🗣️ 口頭注文",
-      "smartphoneNeed": "fallback",
-      "smartphoneNeedLabel": "🟢 スマホなし経路の記録あり",
-      "alternativeCode": "yes",
-      "alternativeLabel": "△ 口頭注文実績（全品・常時か未確認）",
-      "registrationCode": "unknown",
-      "registrationLabel": "LINE友達登録要否未確認",
-      "paymentCode": "cashless",
-      "paymentLabel": "💳 キャッシュレス利用/掲載記録",
-      "walletOnly": "unknown",
-      "phoneOnly": "unknown",
-      "lineAvoid": "unknown",
-      "locopi": false,
-      "confidenceCode": "research",
-      "confidenceLabel": "△ 過去調査資料",
-      "researchOnly": false,
-      "researchStatus": "原資料記録・現況確認未了",
-      "source_rounds": [
-        "第8弾"
-      ],
-      "sourceArchive": "第8弾"
-    },
-    {
-      "id": "NII-REC-20261205-094",
-      "chain": "個店・調査対象",
-      "name": "焼肉 赤ちょうちん（佐渡市河原田諏訪町208-82）",
-      "pref": "新潟県",
-      "city": "佐渡市河原田諏訪町",
-      "address": "佐渡市河原田諏訪町208-82",
-      "orderType": "smartphone",
-      "orderLabel": "スマホ/QR注文（資料記録）",
-      "icon": "📱",
-      "flow": [],
-      "verified": "2026-11-15原資料（2026-12-05再整理）",
-      "sourceKind": "過去調査ログ",
-      "sourceLabel": "第8弾",
-      "source": "https://tabelog.com/niigata/A1501/A150103/15011714/dtlrvwlst/",
-      "source2": "https://www.visitsado.com/spot/detail0612/",
-      "notes": [
-        "原文（調査記録より）：[2] 焼肉 赤ちょうちん（佐渡市河原田諏訪町208-82）【既存保留維持】\n2026-05のレビューでQRスマホ注文、操作に迷った場合に店員呼出ベルを使えるとの記録。\n呼出ベルがある事実だけで口頭注文可能とは判定できない。LINE友だち追加の必要性も資料にない。\n決済について食べログはカード・QR決済可、佐渡観光協会はカード不可。矛盾を保留。\n",
-        "本記録は外部ウェブ/利用者記録。直接電話・現地での現況確認は未実施。"
-      ],
-      "orderClass": "smartphone",
-      "orderClassLabel": "📱 QR・スマホ注文",
-      "smartphoneNeed": "fallback",
-      "smartphoneNeedLabel": "🟢 スマホなし経路の記録あり",
-      "alternativeCode": "yes",
-      "alternativeLabel": "△ 口頭注文実績（全品・常時か未確認）",
-      "registrationCode": "unknown",
-      "registrationLabel": "LINE友達登録要否未確認",
-      "paymentCode": "unknown",
-      "paymentLabel": "💳 キャッシュレス利用/掲載記録",
-      "walletOnly": "unknown",
-      "phoneOnly": "unknown",
-      "lineAvoid": "unknown",
-      "locopi": false,
-      "confidenceCode": "research",
-      "confidenceLabel": "⚠️ 矛盾・現況保留",
-      "researchOnly": false,
-      "researchStatus": "要再調査・矛盾あり",
-      "source_rounds": [
-        "第8弾"
-      ],
-      "sourceArchive": "第8弾"
-    },
-    {
       "id": "NII-REC-20261205-095",
       "chain": "個店・調査対象",
-      "name": "いろり家 新潟駅前店（新潟市中央区弁天1-1-26 オセオ弁天3F）",
+      "name": "いろり家 新潟駅前店",
       "pref": "新潟県",
       "city": "新潟市",
       "address": "新潟市中央区弁天1-1-26 オセオ弁天3F",
@@ -5735,7 +5598,7 @@
     {
       "id": "NII-REC-20261205-096",
       "chain": "個店・調査対象",
-      "name": "備長炭焼き鳥 かしわ屋（長岡市蓮潟1-6-5）",
+      "name": "備長炭焼き鳥 かしわ屋",
       "pref": "新潟県",
       "city": "長岡市",
       "address": "長岡市蓮潟1-6-5",
@@ -5778,7 +5641,7 @@
     {
       "id": "NII-REC-20261205-097",
       "chain": "個店・調査対象",
-      "name": "麺屋しゃがら 青山店（新潟市西区平島道下1309-1）",
+      "name": "麺屋しゃがら 青山店",
       "pref": "新潟県",
       "city": "新潟市",
       "address": "新潟市西区平島道下1309-1",
@@ -5821,7 +5684,7 @@
     {
       "id": "NII-REC-20261205-098",
       "chain": "個店・調査対象",
-      "name": "フレッシュネスバーガー ビルボードプレイス店（新潟市中央区八千代2-5-7 万代シティBP2・1F）",
+      "name": "フレッシュネスバーガー ビルボードプレイス店",
       "pref": "新潟県",
       "city": "新潟市",
       "address": "新潟市中央区八千代2-5-7 万代シティBP2・1F",
@@ -5864,7 +5727,7 @@
     {
       "id": "NII-REC-20261205-099",
       "chain": "個店・調査対象",
-      "name": "MR. & MRS. CAFE（新潟市・万代）",
+      "name": "MR. & MRS. CAFE",
       "pref": "新潟県",
       "city": "新潟市",
       "address": "新潟市・万代",
@@ -5907,7 +5770,7 @@
     {
       "id": "NII-REC-20261205-100",
       "chain": "個店・調査対象",
-      "name": "はじめずし 黒埼店（新潟市西区山田428-1）",
+      "name": "はじめずし 黒埼店",
       "pref": "新潟県",
       "city": "新潟市",
       "address": "新潟市西区山田428-1",
@@ -5946,6 +5809,342 @@
         "第8弾"
       ],
       "sourceArchive": "第8弾"
+    },
+    {
+      "id": "NII-WEB-20261205-001",
+      "chain": "個店",
+      "name": "中国料理 新東華楼 空港通り店",
+      "pref": "新潟県",
+      "city": "新潟市東区",
+      "address": "新潟県新潟市東区河渡甲",
+      "orderType": "smartphone",
+      "orderLabel": "スマホで注文した客の実例（開業初日の2026-12-01）",
+      "icon": "📱",
+      "flow": [],
+      "verified": "2026-12-05（原記事掲載時期は注記）",
+      "sourceKind": "2026年再調査・公開情報",
+      "sourceLabel": "訪問記事・地域媒体・店舗掲載",
+      "source": "https://niigata-ramen-blog.com/?p=24617",
+      "notes": [
+        "2026-12-01開業の訪問記事。高齢客が注文方法に戸惑ったとの記述。スマホ注文の実例があるがスマホ必須かは未確認。",
+        "原資料の支払い：会計時に伝票クリップを持参したとの記事。決済手段未確認",
+        "原資料のスマホ条件：スマホ以外の注文手段は未確認"
+      ],
+      "orderClass": "smartphone",
+      "orderClassLabel": "📱 スマホ注文",
+      "smartphoneNeed": "optional-unknown",
+      "smartphoneNeedLabel": "🔵 スマホ注文・必須度未確認",
+      "alternativeCode": "unknown",
+      "alternativeLabel": "？ 未確認",
+      "registrationCode": "unknown",
+      "registrationLabel": "LINE友だち登録要否未確認",
+      "paymentCode": "unknown",
+      "paymentLabel": "会計時に伝票クリップを持参したとの記事。決済手段未確認",
+      "walletOnly": "unknown",
+      "phoneOnly": "unknown",
+      "lineAvoid": "unknown",
+      "locopi": false,
+      "confidenceCode": "research",
+      "confidenceLabel": "△ 2026年再調査記録（現況要確認）",
+      "researchOnly": false,
+      "researchStatus": "2026年再調査・未確認事項あり",
+      "source_rounds": [
+        "2026-12-05再調査"
+      ]
+    },
+    {
+      "id": "NII-WEB-20261205-002",
+      "chain": "個店",
+      "name": "大むら食堂",
+      "pref": "新潟県",
+      "city": "燕市",
+      "address": "新潟県燕市小高810-4",
+      "orderType": "tablet",
+      "orderLabel": "店内タブレット注文の記録（2階のタブレット注文実例あり）",
+      "icon": "🖥️",
+      "flow": [],
+      "verified": "2026-12-05（原記事掲載時期は注記）",
+      "sourceKind": "2026年再調査・公開情報",
+      "sourceLabel": "訪問記事・地域媒体・店舗掲載",
+      "source": "https://tabelog.com/niigata/A1501/A150102/15001593/",
+      "notes": [
+        "会計が現金のみである一方、注文にタブレットを利用する事例。階・席種による運用差に注意。",
+        "原資料の支払い：現金のみとの店舗掲載と2026年利用者報告",
+        "原資料のスマホ条件：店側備付タブレット利用。自分のスマホを要する証拠なし"
+      ],
+      "orderClass": "tablet",
+      "orderClassLabel": "🖥️ 店側タブレット",
+      "smartphoneNeed": "not-needed",
+      "smartphoneNeedLabel": "🟢 手持ちスマホ不要の実例",
+      "alternativeCode": "yes",
+      "alternativeLabel": "✅ 店側設備で注文可能",
+      "registrationCode": "unknown",
+      "registrationLabel": "LINE友だち登録要否未確認",
+      "paymentCode": "cash-only",
+      "paymentLabel": "現金のみとの店舗掲載と2026年利用者報告",
+      "walletOnly": "unknown",
+      "phoneOnly": "unknown",
+      "lineAvoid": "unknown",
+      "locopi": false,
+      "confidenceCode": "research",
+      "confidenceLabel": "△ 2026年再調査記録（現況要確認）",
+      "researchOnly": false,
+      "researchStatus": "2026年再調査・未確認事項あり",
+      "source_rounds": [
+        "2026-12-05再調査"
+      ]
+    },
+    {
+      "id": "NII-WEB-20261205-003",
+      "chain": "個店",
+      "name": "Cafe あんばす",
+      "pref": "新潟県",
+      "city": "新潟市西区",
+      "address": "新潟県新潟市西区（詳細番地未確認）",
+      "orderType": "unknown",
+      "orderLabel": "未確認",
+      "icon": "❔",
+      "flow": [],
+      "verified": "2026-12-05（原記事掲載時期は注記）",
+      "sourceKind": "2026年再調査・公開情報",
+      "sourceLabel": "訪問記事・地域媒体・店舗掲載",
+      "source": "https://gatachira.com/local/open-close/10199873/",
+      "notes": [
+        "2026年4月16日開業。2026年地域記事に現金のみと明示。注文方式は未確認。",
+        "原資料の支払い：2026年5月26日地域記事で現金のみ",
+        "原資料のスマホ条件：未確認"
+      ],
+      "orderClass": "unknown",
+      "orderClassLabel": "？ 注文方法未確認",
+      "smartphoneNeed": "unknown",
+      "smartphoneNeedLabel": "？ 未確認",
+      "alternativeCode": "unknown",
+      "alternativeLabel": "？ 未確認",
+      "registrationCode": "unknown",
+      "registrationLabel": "LINE友だち登録要否未確認",
+      "paymentCode": "cash-only",
+      "paymentLabel": "2026年5月26日地域記事で現金のみ",
+      "walletOnly": "unknown",
+      "phoneOnly": "unknown",
+      "lineAvoid": "unknown",
+      "locopi": false,
+      "confidenceCode": "research",
+      "confidenceLabel": "△ 2026年再調査記録（現況要確認）",
+      "researchOnly": false,
+      "researchStatus": "2026年再調査・未確認事項あり",
+      "source_rounds": [
+        "2026-12-05再調査"
+      ]
+    },
+    {
+      "id": "NII-WEB-20261205-004",
+      "chain": "個店",
+      "name": "Lien Nostalgia",
+      "pref": "新潟県",
+      "city": "見附市",
+      "address": "新潟県見附市（詳細番地未確認）",
+      "orderType": "unknown",
+      "orderLabel": "未確認",
+      "icon": "❔",
+      "flow": [],
+      "verified": "2026-12-05（原記事掲載時期は注記）",
+      "sourceKind": "2026年再調査・公開情報",
+      "sourceLabel": "訪問記事・地域媒体・店舗掲載",
+      "source": "https://gatachira.com/local/open-close/10195303/",
+      "notes": [
+        "2026年4月19日開業。2024年閉店の別店CACHE−CACHE跡地で開業。旧店とは同一店扱いにしない。",
+        "原資料の支払い：2026年地域記事で現金のみ",
+        "原資料のスマホ条件：未確認"
+      ],
+      "orderClass": "unknown",
+      "orderClassLabel": "？ 注文方法未確認",
+      "smartphoneNeed": "unknown",
+      "smartphoneNeedLabel": "？ 未確認",
+      "alternativeCode": "unknown",
+      "alternativeLabel": "？ 未確認",
+      "registrationCode": "unknown",
+      "registrationLabel": "LINE友だち登録要否未確認",
+      "paymentCode": "cash-only",
+      "paymentLabel": "2026年地域記事で現金のみ",
+      "walletOnly": "unknown",
+      "phoneOnly": "unknown",
+      "lineAvoid": "unknown",
+      "locopi": false,
+      "confidenceCode": "research",
+      "confidenceLabel": "△ 2026年再調査記録（現況要確認）",
+      "researchOnly": false,
+      "researchStatus": "2026年再調査・未確認事項あり",
+      "source_rounds": [
+        "2026-12-05再調査"
+      ]
+    },
+    {
+      "id": "NII-WEB-20261205-005",
+      "chain": "個店",
+      "name": "いさみや食堂",
+      "pref": "新潟県",
+      "city": "長岡市",
+      "address": "新潟県長岡市新栄町（詳細番地未確認）",
+      "orderType": "unknown",
+      "orderLabel": "未確認（2026年訪問記録）",
+      "icon": "❔",
+      "flow": [],
+      "verified": "2026-12-05（原記事掲載時期は注記）",
+      "sourceKind": "2026年再調査・公開情報",
+      "sourceLabel": "訪問記事・地域媒体・店舗掲載",
+      "source": "https://ramen-muscle.com/86716.html/",
+      "notes": [
+        "2026年9月現地訪問記事。注文方法の直接記録は未確認。",
+        "原資料の支払い：2026年9月16日訪問記事に現金のみ",
+        "原資料のスマホ条件：未確認"
+      ],
+      "orderClass": "unknown",
+      "orderClassLabel": "？ 注文方法未確認",
+      "smartphoneNeed": "unknown",
+      "smartphoneNeedLabel": "？ 未確認",
+      "alternativeCode": "unknown",
+      "alternativeLabel": "？ 未確認",
+      "registrationCode": "unknown",
+      "registrationLabel": "LINE友だち登録要否未確認",
+      "paymentCode": "cash-only",
+      "paymentLabel": "2026年9月16日訪問記事に現金のみ",
+      "walletOnly": "unknown",
+      "phoneOnly": "unknown",
+      "lineAvoid": "unknown",
+      "locopi": false,
+      "confidenceCode": "research",
+      "confidenceLabel": "△ 2026年再調査記録（現況要確認）",
+      "researchOnly": false,
+      "researchStatus": "2026年再調査・未確認事項あり",
+      "source_rounds": [
+        "2026-12-05再調査"
+      ]
+    },
+    {
+      "id": "NII-WEB-20261205-006",
+      "chain": "個店",
+      "name": "オレたちのラーメンちょび吉",
+      "pref": "新潟県",
+      "city": "新潟市中央区",
+      "address": "新潟県新潟市中央区春日町3-4",
+      "orderType": "ticket",
+      "orderLabel": "券売機・食券制",
+      "icon": "🎫",
+      "flow": [],
+      "verified": "2026-12-05（原記事掲載時期は注記）",
+      "sourceKind": "2026年再調査・公開情報",
+      "sourceLabel": "訪問記事・地域媒体・店舗掲載",
+      "source": "https://tabelog.com/niigata/A1501/A150101/15011072/",
+      "notes": [
+        "新潟市西区坂井東3-28-6から移転。移転前と別店舗登録しない。",
+        "原資料の支払い：PayPay対応掲載。一部メニューは券売機で現金対応との記載",
+        "原資料のスマホ条件：券売機注文"
+      ],
+      "orderClass": "ticket",
+      "orderClassLabel": "🎫 券売機",
+      "smartphoneNeed": "not-needed",
+      "smartphoneNeedLabel": "🟢 手持ちスマホ不要の実例",
+      "alternativeCode": "yes",
+      "alternativeLabel": "✅ 店側設備で注文可能",
+      "registrationCode": "unknown",
+      "registrationLabel": "LINE友だち登録要否未確認",
+      "paymentCode": "cashless",
+      "paymentLabel": "PayPay対応掲載。一部メニューは券売機で現金対応との記載",
+      "walletOnly": "unknown",
+      "phoneOnly": "unknown",
+      "lineAvoid": "unknown",
+      "locopi": false,
+      "confidenceCode": "research",
+      "confidenceLabel": "△ 2026年再調査記録（現況要確認）",
+      "researchOnly": false,
+      "researchStatus": "2026年再調査・未確認事項あり",
+      "source_rounds": [
+        "2026-12-05再調査"
+      ]
+    },
+    {
+      "id": "NII-WEB-20261205-007",
+      "chain": "個店",
+      "name": "ラーメン いっとうや CoCoLo新潟店",
+      "pref": "新潟県",
+      "city": "新潟市中央区",
+      "address": "新潟県新潟市中央区花園1-1-1 CoCoLo新潟",
+      "orderType": "ticket",
+      "orderLabel": "券売機と有人窓口の別注文・決済",
+      "icon": "🎫",
+      "flow": [],
+      "verified": "2026-12-05（原記事掲載時期は注記）",
+      "sourceKind": "2026年再調査・公開情報",
+      "sourceLabel": "訪問記事・地域媒体・店舗掲載",
+      "source": "https://tabelog.com/niigata/A1501/A150101/15023793/dtlrvwlst/B502181658/",
+      "notes": [
+        "券売機だけを見て現金必須と誤認しない。対人窓口でカード購入の記録。",
+        "原資料の支払い：券売機は現金・カード利用なら別の有人窓口との訪問記事",
+        "原資料のスマホ条件：券売機で注文可能"
+      ],
+      "orderClass": "ticket",
+      "orderClassLabel": "🎫 券売機",
+      "smartphoneNeed": "not-needed",
+      "smartphoneNeedLabel": "🟢 手持ちスマホ不要の実例",
+      "alternativeCode": "yes",
+      "alternativeLabel": "✅ 店側設備で注文可能",
+      "registrationCode": "unknown",
+      "registrationLabel": "LINE友だち登録要否未確認",
+      "paymentCode": "cashless",
+      "paymentLabel": "券売機は現金・カード利用なら別の有人窓口との訪問記事",
+      "walletOnly": "unknown",
+      "phoneOnly": "unknown",
+      "lineAvoid": "unknown",
+      "locopi": false,
+      "confidenceCode": "research",
+      "confidenceLabel": "△ 2026年再調査記録（現況要確認）",
+      "researchOnly": false,
+      "researchStatus": "2026年再調査・未確認事項あり",
+      "source_rounds": [
+        "2026-12-05再調査"
+      ]
+    },
+    {
+      "id": "NII-WEB-20261205-008",
+      "chain": "個店",
+      "name": "夢にカケハシ 響けハレノヒ",
+      "pref": "新潟県",
+      "city": "新潟市中央区",
+      "address": "新潟県新潟市中央区東大通1-7-7",
+      "orderType": "ticket",
+      "orderLabel": "券売機の画面でトッピングまで選ぶ注文",
+      "icon": "🎫",
+      "flow": [],
+      "verified": "2026-12-05（原記事掲載時期は注記）",
+      "sourceKind": "2026年再調査・公開情報",
+      "sourceLabel": "訪問記事・地域媒体・店舗掲載",
+      "source": "https://buzz-gourmet.com/2025/07/23/kakehare/",
+      "notes": [
+        "2025年開店時の現金のみ情報。2026年時点の決済条件は再確認対象。",
+        "原資料の支払い：現金のみとの2025年媒体掲載（現況要再確認）",
+        "原資料のスマホ条件：券売機でスマホ不要の実例"
+      ],
+      "orderClass": "ticket",
+      "orderClassLabel": "🎫 券売機",
+      "smartphoneNeed": "not-needed",
+      "smartphoneNeedLabel": "🟢 手持ちスマホ不要の実例",
+      "alternativeCode": "yes",
+      "alternativeLabel": "✅ 店側設備で注文可能",
+      "registrationCode": "unknown",
+      "registrationLabel": "LINE友だち登録要否未確認",
+      "paymentCode": "cash-only",
+      "paymentLabel": "現金のみとの2025年媒体掲載（現況要再確認）",
+      "walletOnly": "unknown",
+      "phoneOnly": "unknown",
+      "lineAvoid": "unknown",
+      "locopi": false,
+      "confidenceCode": "research",
+      "confidenceLabel": "△ 2026年再調査記録（現況要確認）",
+      "researchOnly": false,
+      "researchStatus": "2026年再調査・未確認事項あり",
+      "source_rounds": [
+        "2026-12-05再調査"
+      ]
     }
   ]
 }
