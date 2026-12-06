@@ -37,10 +37,10 @@ window.mergeNationwideV297=function(STORES){
       /店員|口頭/.test(lower)?'staff':'unknown'
     ):({mobile:'smartphone',ticket:'ticket',staff:'staff',tablet:'touch',terminal:'terminal'}[x.orderClass]||'unknown');
     let cashOnly=tok?/現金のみ|現金不可ではない.*現金/.test(String(x.payment||'')):
-      (x.cashRequired==='yes' && x.cashlessTicketMachine!=='yes');
+      (x.cashRequired==='yes' && x.cashlessTicketMachine!=='yes' && x.smartphonePayment!=='yes' && !(x.flows||[]).some(f=>f.smartphonePayment==='yes'||f.cashlessTicketMachine==='yes'));
     if(tok&&/現金不可/.test(String(x.payment||'')))cashOnly=false;
     const cashlessOnly=tok?/現金不可|完全キャッシュレス/.test(String(x.payment||'')):
-      (x.cashAccepted==='no' && !yes(x.phoneOrderThenOnsiteCash));
+      (x.cashAccepted==='no' && !yes(x.phoneOrderThenOnsiteCash) && !(x.flows||[]).some(f=>f.cashAccepted==='yes'));
     const phoneCash=tok?
       /スマホ.*現金|QR.*現金|スマホ注文後.*現金/.test(order+' '+String(x.payment||'')):
       (yes(x.phoneCashEvidence)||yes(x.phoneOrderThenOnsiteCash));
