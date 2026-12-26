@@ -4,10 +4,10 @@ window.ORDERMAP_DIFF_003={"schema":"order-map-research-diff-v1","batchId":"natio
 window.mergeNational003=function(STORES){
  const batch={'003':window.ORDERMAP_DIFF_003};
  const rep={added:0,updated:0,held:0,duplicates:0,missingUpdates:[],qaCorrections:0,postPatches:0,patchSkipped:[],nonfeatured:0};
- const norm=v=>String(v||'').normalize('NFKC').replace(/[\\s　・･]/g,'').toLowerCase();
+ const norm=v=>String(v||'').normalize('NFKC').replace(/[\s　・･]/g,'').toLowerCase();
  const yes=v=>v===true||v==='yes';
  const yesFlow=(x,k)=>yes(x[k])||(x.flows||[]).some(f=>yes(f[k]));
- const key=x=>[x.pref,x.city,x.name].map(norm).join('|');
+ const key=x=>[x.pref,x.name,x.address||x.city].map(norm).join('|');
  const ids=new Map(STORES.map(s=>[s.id,s]));
  const keys=new Map(STORES.map(s=>[key(s),s]));
  const urls=x=>(x.sources||[]).map(z=>typeof z==='string'?z:z.url).filter(Boolean);
