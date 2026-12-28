@@ -26,7 +26,7 @@
 <details class="intro-more"><summary>掲載の考え方・調査の詳しい説明</summary>
 <p>全国の飲食店のうち、注文や支払いに特徴が確認できるお店を中心に掲載しています。一般的な方式しか分からないお店や、情報が不十分なお店は調査記録に保存し、通常の検索一覧には出しません。</p>
 <p>店内注文と持ち帰り、QR決済とQR注文、事前購入と店内食券機は別のものとして扱います。スマホを持っていない方、LINE登録を避けたい方、現金派の方、キャッシュレス派の方、それぞれが安心して外食先を探せることを目指しています。掲載内容は調査時点の情報です。</p></details></section>
-<section class="panel"><h2>特徴からお店を探す</h2><div class="filtergrid"><div class="field"><label>店名・住所・注文方法</label><input id="q" autocomplete="off" placeholder="例：高岡、券売機、LINE"></div><div class="field"><label>都道府県</label><select id="pref" autocomplete="off"></select></div><div class="field"><label>市町村</label><select id="city" autocomplete="off"></select></div><div class="field"><label>並び順</label><select id="sort" autocomplete="off"><option value="city">市町村→店名</option><option value="phone">スマホ注意順</option><option value="new">確認日が新しい順</option></select></div></div>
+<section class="panel"><h2>特徴からお店を探す</h2><div class="filtergrid"><div class="field"><label for="q">店名・住所・注文方法</label><input id="q" autocomplete="off" placeholder="例：高岡 MAKANA" aria-describedby="qHint"></div><div class="field"><label>都道府県</label><select id="pref" autocomplete="off"></select></div><div class="field"><label>市町村</label><select id="city" autocomplete="off"></select></div><div class="field"><label>並び順</label><select id="sort" autocomplete="off"><option value="city">市町村→店名</option><option value="phone">スマホ注意順</option><option value="new">確認日が新しい順</option></select></div></div><small id="qHint" style="display:block;margin:6px 0 12px;line-height:1.6">空白で区切ると、すべての語を含むお店を検索します。店名の空白は省略できます。<br>店名・別名の完全一致は「MAKANA PIZZA」のように「 」で囲んでください。全角・半角、英字の大小、ひらがな・カタカナは区別しません。</small>
 <div class="chips" id="chips">
 <button class="chip" data-f="staff">👤 口頭</button><button class="chip" data-f="ticket">🎫 券売機</button><button class="chip" data-f="touch">🖥️ タッチパネル</button><button class="chip" data-f="terminal">🧾 セルフ端末</button><button class="chip" data-f="smartphone">📱 スマホ注文</button><button class="chip" data-f="phone-complete">📱 スマホで注文・決済完結（店内）</button><button class="chip warn" data-f="phone-danger">⚠️ スマホ必須/相当</button><button class="chip" data-f="alt-yes">✅ 代替注文あり</button><button class="chip" data-f="line-use">LINE経由</button><button class="chip warn" data-f="line-required">LINE友だち登録必須</button><button class="chip warn" data-f="cash-only">💴 現金のみ</button><button class="chip warn" data-f="cashless-only">🚫💴 現金不可</button><button class="chip" data-f="pay-precise">🧭 決済経路詳細</button><button class="chip warn" data-f="pay-conflict">⚠️ 決済情報矛盾</button><button class="chip warn" data-f="phone-cash">📱＋💴 スマホ注文＋現金</button><button class="chip" data-f="locopi">🪪 LoCoPi</button><button class="chip" data-f="wallet-ok">👛 財布だけOK</button><button class="chip warn" data-f="phone-only-no">📵 スマホだけNG</button>
 </div><div class="toolbar"><b><span id="count" aria-live="polite"></span> 店</b><button class="btn" id="clear" type="button">条件をクリア</button>
@@ -220,7 +220,39 @@ function smartphoneCompleteInStore(s){
  return flows.some(valid)||(flows.length===0&&source.primaryScope==='dine_in'&&source.ownSmartphoneOrder==='yes'&&source.smartphonePayment==='yes');
 }
 function tag(s,f){if(f==='phone-complete')return smartphoneCompleteInStore(s);if(['staff','ticket','touch','terminal','smartphone'].includes(f))return s.orderClass===f;if(f==='phone-danger')return ['required','likely'].includes(s.smartphoneNeed);if(f==='alt-yes')return s.alternativeCode==='yes';if(f==='line-use')return ['line-order','line-app','line-required'].includes(s.registrationCode);if(f==='line-required')return s.registrationCode==='line-required';if(f==='cash-only')return s.paymentCode==='cash-only';if(f==='cashless-only')return s.paymentCode==='cashless-only';if(f==='pay-precise')return !!s.paymentPrecision;if(f==='pay-conflict')return s.paymentConflict===true||s.paymentCode==='conflict';if(f==='phone-cash')return s.orderClass==='smartphone'&&s.phoneCashEvidence===true;if(f==='locopi')return !!s.locopi||String(s.paymentLabel||'').includes('LoCoPi');if(f==='wallet-ok')return s.walletOnly==='yes'&&(s.orderClass!=='smartphone'||s.smartphoneNeed==='fallback'||s.smartphoneNeed==='not-needed'||s.alternativeCode==='yes');if(f==='phone-only-no')return s.phoneOnly==='no';if(f==='hold')return s.smartphoneNeed==='hold'||s.confidenceCode==='hold';return true}
-function matches(s){const q=state.q.trim().toLowerCase();const hay=[s.name,s.chain,s.address,s.pref,s.city,s.orderLabel,s.phoneNote,s.registrationLabel,s.paymentLabel,s.researchStatus,...(Array.isArray(s.aliases)?s.aliases:[])].join(' ').toLowerCase();if(q&&!hay.includes(q))return false;if(state.pref&&s.pref!==state.pref)return false;if(state.city&&s.city!==state.city)return false;const fs=[...state.filters];if(fs.length&&!fs.every(f=>tag(s,f)))return false;if(category(s)!=='featured'&&!(state.filters.has('pay-conflict')&&tag(s,'pay-conflict')))return false;return true}
+// Search only. Keep the original query in the UI, local storage and shared URLs.
+const searchIndex = new WeakMap();
+function foldSearch(value) {
+  return String(value ?? '').normalize('NFKC').toLowerCase()
+    .replace(/[ァ-ヶヽヾ]/g, ch => String.fromCharCode(ch.charCodeAt(0) - 0x60));
+}
+function searchableFields(s) {
+  if (!searchIndex.has(s)) {
+    const fields = [s.name,s.chain,s.address,s.pref,s.city,s.orderLabel,s.phoneNote,
+      s.registrationLabel,s.paymentLabel,s.researchStatus,...(Array.isArray(s.aliases)?s.aliases:[])];
+    searchIndex.set(s, fields.filter(Boolean).map(x => foldSearch(x).replace(/\s+/g,'')));
+  }
+  return searchIndex.get(s);
+}
+let exactStoreName = "";
+let lastSearchInput, searchTerms = [];
+function matchesText(s, raw) {
+  if (raw !== lastSearchInput) {
+    const quoted = foldSearch(raw).trim().match(/^「(.+)」$/u);
+    exactStoreName = quoted ? quoted[1].replace(/\s+/g,"") : "";
+    searchTerms = [...new Set(foldSearch(raw).split(/\s+/).filter(Boolean))];
+    lastSearchInput = raw;
+  }
+  if (exactStoreName) {
+    return [s.name,...(Array.isArray(s.aliases)?s.aliases:[])].some(
+      name => foldSearch(name).replace(/\s+/g,"") === exactStoreName);
+  }
+  if (!searchTerms.length) return true;
+  const fields = searchableFields(s);
+  return searchTerms.every(term => fields.some(field => field.includes(term)));
+}
+function matches(s){if(!matchesText(s,state.q))return false;
+if(state.pref&&s.pref!==state.pref)return false;if(state.city&&s.city!==state.city)return false;const fs=[...state.filters];if(fs.length&&!fs.every(f=>tag(s,f)))return false;if(category(s)!=='featured'&&!(state.filters.has('pay-conflict')&&tag(s,'pay-conflict')))return false;return true}
 function badge(label,cls=''){return `<span class="badge ${cls}">${esc(label)}</span>`}
 function paymentSummary(s){if(!s.paymentPrecision)return '旧分類（順次精密化中）';const p=[];if(s.paymentPlace)p.push('場所:'+s.paymentPlace);if(s.paymentTiming)p.push('時期:'+s.paymentTiming);if(s.paymentCash)p.push('現金:'+s.paymentCash);if(s.paymentCard)p.push('物理カード:'+s.paymentCard);if(s.paymentOnlineCard&&s.paymentOnlineCard!=='未確認')p.push('オンラインカード:'+s.paymentOnlineCard);if(s.paymentTransit&&s.paymentTransit!=='未確認')p.push('交通系:'+s.paymentTransit);if(s.paymentEMoney&&s.paymentEMoney!=='未確認')p.push('電子マネー:'+s.paymentEMoney);if(s.paymentQR&&s.paymentQR!=='未確認')p.push('QR:'+s.paymentQR);if(s.paymentRouteNote)p.push('経路条件:'+s.paymentRouteNote);return p.join(' ／ ')||'詳細未確認'}
 function card(s){const phoneCls=['required','likely'].includes(s.smartphoneNeed)?'b-phone':s.smartphoneNeed==='fallback'||s.smartphoneNeed==='not-needed'?'b-good':'b-blue';const conf=s.researchOnly||category(s)==='hold'?'b-unknown':'';const src=s.source&&/^https?:\/\//.test(s.source)?`<a class="btn" target="_blank" rel="noopener" href="${esc(s.source)}">確認元</a>`:'';return `<article class="card ${s.researchOnly?'research':''}" id="${esc(s.id)}"><div class="top"><div><div class="name">${esc(s.name)}</div><div class="place">${esc(s.pref)} ${esc(s.city)}　${esc(s.address)}</div></div>${badge(/ユーザー実体験|実体験/.test(String(s.confidenceLabel||''))?'利用時点の情報':s.confidenceLabel,conf)}</div><div class="order">${esc(s.orderClassLabel)}：${esc(s.orderLabel)}</div><div class="badges">${badge(s.smartphoneNeedLabel,phoneCls)}${badge(s.paymentLabel,'b-pay')}${category(s)==='hold'?badge('⚠️ 決済方法に矛盾・要再確認','b-unknown'):''}${s.locopi?badge('LoCoPi','b-blue'):''}${s.registrationCode==='line-required'?badge('LINE友だち登録 必須','b-phone'):''}</div><div class="axes"><div class="axis"><b>スマホなし代替</b>${esc(s.alternativeLabel)}</div><div class="axis"><b>LINE・登録</b>${esc(s.registrationLabel)}</div><div class="axis"><b>財布だけで入店</b>${s.walletOnly==='yes'?'✅ OK':s.walletOnly==='no'?'⚠️ 困る':'？ 未確認'}</div><div class="axis"><b>スマホだけで入店</b>${s.phoneOnly==='yes'?'✅ 決済上は可':s.phoneOnly==='no'?'⚠️ 現金等が必要':'？ 支払い未確認'}</div></div><div class="actions"><button class="btn green" onclick="this.closest('.card').classList.toggle('open')">詳細</button>${src}</div><div class="detail"><b>確認日：</b>${esc(s.verified)}<br><b>状態：</b>${esc(s.researchStatus||s.confidenceLabel)}<br>${s.phoneNote?`<b>スマホ注記：</b>${esc(s.phoneNote)}<br>`:''}<b>注文の流れ：</b>${esc((s.flow||[]).join(' → '))}<br><b>決済経路：</b>${esc(paymentSummary(s))}${s.auditSources?.length?'<br><b>監査根拠：</b>'+s.auditSources.filter(x=>/^https?:\/\//.test(x.url||'')).slice(0,3).map((x,i)=>'<a target="_blank" rel="noopener" href="'+esc(x.url)+'">資料'+(i+1)+'</a>').join('・'):''}${s.notes?.length?`<ul>${s.notes.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:''}</div></article>`}
