@@ -9,7 +9,7 @@ window.applyOrderMapClassificationAudits=function(STORES){
   }
   const reports=[];
   const same=(a,b)=>JSON.stringify(a)===JSON.stringify(b);
-  for(const [batchName,list] of [['2026-12-25 (001)',window.ORDERMAP_AUDIT_001||[]],['2026-12-26 (002)',window.ORDERMAP_AUDIT_002||[]],['2026-12-26 (003)',window.ORDERMAP_AUDIT_003||[]],['2026-12-27 (004)',window.ORDERMAP_AUDIT_004||[]]]){
+  for(const [batchName,list] of [['2026-12-25 (001)',window.ORDERMAP_AUDIT_001||[]],['2026-12-26 (002)',window.ORDERMAP_AUDIT_002||[]],['2026-12-26 (003)',window.ORDERMAP_AUDIT_003||[]],['2026-12-27 (004)',window.ORDERMAP_AUDIT_004||[]],['2026-12-28 (005)',window.ORDERMAP_AUDIT_005||[]]]){
     const rep={batch:batchName,requested:list.length,applied:0,missing:[],guardMismatch:[],absentMismatch:[],alreadyApplied:[]};
     for(const p of list){
       if(!p||!p.id||!p.mapPatch||!p.expectedFields)continue;
