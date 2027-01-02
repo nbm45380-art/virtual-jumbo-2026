@@ -18,6 +18,10 @@ main{max-width:1180px;margin:auto;padding:22px 18px 70px}.hero{background:linear
 #saveInfo,#linkBox{font-size:13px;color:#43594b;margin-top:10px;line-height:1.65}
 #linkBox{padding:12px;border-radius:12px;background:var(--green2)}
 #linkText{display:block;width:100%;font-size:16px;border:1px solid #99b6a5;border-radius:8px;padding:10px;margin:6px 0}
+.filter-mode{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:12px}
+.filter-mode label{font-size:14px;font-weight:850}
+.filter-mode select{min-height:44px;max-width:100%;padding:8px 10px;border:1px solid #cad2cb;border-radius:11px;background:#fff;font-size:16px}
+#filterModeHint{margin:7px 0 0;font-size:13px;line-height:1.65;color:#43594b}
 .field,.card{min-width:0;overflow-wrap:anywhere}
 @media(max-width:540px){.toolbar b{width:100%}.toolbar .btn{flex:auto}.field select,.field input{font-size:16px}}
 [hidden]{display:none!important}
@@ -41,7 +45,7 @@ main{max-width:1180px;margin:auto;padding:22px 18px 70px}.hero{background:linear
      サイト機能＝検索・表示・操作等の改良日。両方変わった場合は両方を更新。 -->
 <div class="update-dates" role="group" aria-label="最終更新日">
   <span>店舗データ最終更新：<time id="store-data-updated" datetime="2026-12-29">2026年12月29日</time></span>
-  <span>サイト機能最終更新：<time id="site-features-updated" datetime="2026-12-31">2026年12月31日</time></span>
+  <span>サイト機能最終更新：<time id="site-features-updated" datetime="2027-01-02">2027年1月2日</time></span>
 </div>
 </div></header><main>
 <nav class="views" aria-label="表示切り替え">
@@ -76,8 +80,10 @@ main{max-width:1180px;margin:auto;padding:22px 18px 70px}.hero{background:linear
 <details class="intro-more"><summary>掲載の考え方・調査の詳しい説明</summary>
 <p>全国の飲食店のうち、注文や支払いに特徴が確認できるお店を中心に掲載しています。一般的な方式しか分からないお店や、情報が不十分なお店は調査記録に保存し、通常の検索一覧には出しません。</p>
 <p>店内注文と持ち帰り、QR決済とQR注文、事前購入と店内食券機は別のものとして扱います。スマホを持っていない方、LINE登録を避けたい方、現金派の方、キャッシュレス派の方、それぞれが安心して外食先を探せることを目指しています。掲載内容は調査時点の情報です。</p></details></section>
-<section class="panel"><h2>特徴からお店を探す</h2><div class="filtergrid"><div class="field"><label for="q">店名・住所・注文方法</label><input id="q" autocomplete="off" placeholder="例：高岡 MAKANA" aria-describedby="qHint"></div><div class="field"><label>都道府県</label><select id="pref" autocomplete="off"></select></div><div class="field"><label>市町村</label><select id="city" autocomplete="off"></select></div><div class="field"><label>並び順</label><select id="sort" autocomplete="off"><option value="city">市町村→店名</option><option value="phone">スマホ注意順</option><option value="new">確認日が新しい順</option></select></div></div><small id="qHint" style="display:block;margin:6px 0 12px;line-height:1.6">空白で区切ると、すべての語を含むお店を検索します。店名の空白は省略できます。<br>店名・別名の完全一致は「MAKANA PIZZA」のように「 」で囲んでください。全角・半角、英字の大小、ひらがな・カタカナは区別しません。</small>
-<div class="chips" id="chips">
+<section class="panel"><h2>特徴からお店を探す</h2><div class="filtergrid"><div class="field"><label for="q">店名・住所・注文方法</label><input id="q" autocomplete="off" placeholder="例：高岡 MAKANA" aria-describedby="qHint"></div><div class="field"><label for="pref">都道府県</label><select id="pref" autocomplete="off"></select></div><div class="field"><label>市町村</label><select id="city" autocomplete="off"></select></div><div class="field"><label>並び順</label><select id="sort" autocomplete="off" aria-describedby="dateSortHint"><option value="city">市町村→店名</option><option value="phone">スマホ注意順</option><option value="new">確認日が新しい順</option></select></div></div><p id="dateSortHint" hidden style="margin:6px 0;line-height:1.6">確認日の年月が新しい順です。同じ月は日付あり→年月のみ→店名順。日が不明な記録に日付は補いません。年のみ・概算・年月の範囲などは末尾に並べます。</p><small id="qHint" style="display:block;margin:6px 0 12px;line-height:1.6">空白で区切ると、すべての語を含むお店を検索します。店名の空白は省略できます。<br>店名・別名の完全一致は「MAKANA PIZZA」のように「 」で囲んでください。全角・半角、英字の大小、ひらがな・カタカナは区別しません。</small>
+<div class="filter-mode"><label for="filterMode">特徴の組み合わせ</label><select id="filterMode" autocomplete="off" aria-describedby="filterModeHint"><option value="and">AND：選んだ特徴すべて</option><option value="or">OR：選んだ特徴のいずれか</option></select></div>
+<p id="filterModeHint" role="status">AND：選んだ特徴をすべて満たすお店を表示します。地域・検索語は常に絞り込みに使います。特徴を選ばない場合は全掲載店が対象です。</p>
+<div class="chips" id="chips" role="group" aria-label="注文・支払いの特徴">
 <button class="chip" data-f="staff">👤 口頭</button><button class="chip" data-f="ticket">🎫 券売機</button><button class="chip" data-f="touch">🖥️ タッチパネル</button><button class="chip" data-f="terminal">🧾 セルフ端末</button><button class="chip" data-f="smartphone">📱 スマホ注文</button><button class="chip" data-f="phone-complete">📱 スマホで注文・決済完結（店内）</button><button class="chip warn" data-f="phone-danger">⚠️ スマホ必須/相当</button><button class="chip" data-f="alt-yes">✅ 代替注文あり</button><button class="chip" data-f="line-use">LINE経由</button><button class="chip warn" data-f="line-required">LINE友だち登録必須</button><button class="chip warn" data-f="cash-only">💴 現金のみ</button><button class="chip warn" data-f="cashless-only">🚫💴 現金不可</button><button class="chip" data-f="pay-precise">🧭 決済経路詳細</button><button class="chip warn" data-f="pay-conflict">⚠️ 決済情報矛盾</button><button class="chip warn" data-f="phone-cash">📱＋💴 スマホ注文＋現金</button><button class="chip" data-f="locopi">🪪 LoCoPi</button><button class="chip" data-f="wallet-ok">👛 財布だけOK</button><button class="chip warn" data-f="phone-only-no">📵 スマホだけNG</button>
 </div><div class="toolbar"><b><span id="count" aria-live="polite"></span> 店</b><button class="btn" id="clear" type="button">条件をクリア</button>
 <button class="btn green" type="button" id="copySearch" aria-controls="linkBox">共有リンクをコピー</button></div>
@@ -232,7 +238,8 @@ const ORDERMAP_CLOSURE_REPORT_002=typeof window.applyOrderMapClosures002==='func
 if(ORDERMAP_CLOSURE_REPORT_002)console.info('Closure differences',ORDERMAP_CLOSURE_REPORT_002);
 const ORDERMAP_CLOSURE_REPORT_001_HISTORY=typeof window.applyOrderMapClosures001History==='function'?window.applyOrderMapClosures001History(STORES):null;
 if(ORDERMAP_CLOSURE_REPORT_001_HISTORY)console.info('Historical closure reconciliation:',ORDERMAP_CLOSURE_REPORT_001_HISTORY);
-const state={q:'',pref:'',city:'',sort:'city',shown:80,filters:new Set()};
+const state={q:'',pref:'',city:'',sort:'city',filterMode:'and',shown:80,filters:new Set()};
+const filterMode=document.getElementById('filterMode');
 function category(s){
   if(s.closureStatus==='closed')return 'closed';
   if(s.researchOnly||s.confidenceCode==='hold'||s.smartphoneNeed==='hold'||s.paymentConflict||s.paymentCode==='conflict')return 'hold';
@@ -266,7 +273,12 @@ function category(s){
 }
 
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-function fillSelect(){const p=[...new Set(STORES.map(s=>s.pref))].sort((a,b)=>a.localeCompare(b,'ja'));pref.innerHTML='<option value="">すべて</option>'+p.map(x=>`<option>${esc(x)}</option>`).join('');pref.value=state.pref;fillCity()}function fillCity(){const c=[...new Set(STORES.filter(s=>!state.pref||s.pref===state.pref).map(s=>s.city))].sort((a,b)=>a.localeCompare(b,'ja'));city.innerHTML='<option value="">すべて</option>'+c.map(x=>`<option>${esc(x)}</option>`).join('');city.value=state.city}
+// JIS X 0401, with non-standard area labels last.
+const prefectureRanks=new Map('北海道 青森県 岩手県 宮城県 秋田県 山形県 福島県 茨城県 栃木県 群馬県 埼玉県 千葉県 東京都 神奈川県 新潟県 富山県 石川県 福井県 山梨県 長野県 岐阜県 静岡県 愛知県 三重県 滋賀県 京都府 大阪府 兵庫県 奈良県 和歌山県 鳥取県 島根県 岡山県 広島県 山口県 徳島県 香川県 愛媛県 高知県 福岡県 佐賀県 長崎県 熊本県 大分県 宮崎県 鹿児島県 沖縄県'.split(' ').map((name,i)=>[name,i]));
+function comparePrefectures(a,b){
+ return (prefectureRanks.get(a)??99)-(prefectureRanks.get(b)??99)||String(a).localeCompare(String(b),'ja');
+}
+function fillSelect(){const p=[...new Set(STORES.map(s=>s.pref))].sort(comparePrefectures);pref.innerHTML='<option value="">すべて</option>'+p.map(x=>`<option>${esc(x)}</option>`).join('');pref.value=state.pref;fillCity()}function fillCity(){const c=[...new Set(STORES.filter(s=>!state.pref||s.pref===state.pref).map(s=>s.city))].sort((a,b)=>a.localeCompare(b,'ja'));city.innerHTML='<option value="">すべて</option>'+c.map(x=>`<option>${esc(x)}</option>`).join('');city.value=state.city}
 function smartphoneCompleteInStore(s){
  if(s.researchOnly||s.confidenceCode==='hold'||s.paymentConflict||s.orderClass!=='smartphone')return false;
  const source=s.originalOrderResearch||s.researchDetail||{};
@@ -307,15 +319,53 @@ function matchesText(s, raw) {
   return searchTerms.every(term => fields.some(field => field.includes(term)));
 }
 function matches(s){if(!matchesText(s,state.q))return false;
-if(state.pref&&s.pref!==state.pref)return false;if(state.city&&s.city!==state.city)return false;const fs=[...state.filters];if(fs.length&&!fs.every(f=>tag(s,f)))return false;if(s.closureStatus==='closed')return false;if(category(s)!=='featured'&&!(state.filters.has('pay-conflict')&&tag(s,'pay-conflict')))return false;return true}
+if(state.pref&&s.pref!==state.pref)return false;if(state.city&&s.city!==state.city)return false;
+const fs=[...state.filters];
+if(fs.length&&!(state.filterMode==='or'?fs.some(f=>tag(s,f)):fs.every(f=>tag(s,f))))return false;
+if(s.closureStatus==='closed')return false;if(category(s)!=='featured'&&!(state.filters.has('pay-conflict')&&tag(s,'pay-conflict')))return false;return true}
 function badge(label,cls=''){return `<span class="badge ${cls}">${esc(label)}</span>`}
 function paymentSummary(s){if(!s.paymentPrecision)return '旧分類（順次精密化中）';const p=[];if(s.paymentPlace)p.push('場所:'+s.paymentPlace);if(s.paymentTiming)p.push('時期:'+s.paymentTiming);if(s.paymentCash)p.push('現金:'+s.paymentCash);if(s.paymentCard)p.push('物理カード:'+s.paymentCard);if(s.paymentOnlineCard&&s.paymentOnlineCard!=='未確認')p.push('オンラインカード:'+s.paymentOnlineCard);if(s.paymentTransit&&s.paymentTransit!=='未確認')p.push('交通系:'+s.paymentTransit);if(s.paymentEMoney&&s.paymentEMoney!=='未確認')p.push('電子マネー:'+s.paymentEMoney);if(s.paymentQR&&s.paymentQR!=='未確認')p.push('QR:'+s.paymentQR);if(s.paymentRouteNote)p.push('経路条件:'+s.paymentRouteNote);return p.join(' ／ ')||'詳細未確認'}
 function card(s){if(s.closureStatus==='closed')return pastCard(s);const phoneCls=['required','likely'].includes(s.smartphoneNeed)?'b-phone':s.smartphoneNeed==='fallback'||s.smartphoneNeed==='not-needed'?'b-good':'b-blue';const conf=s.researchOnly||category(s)==='hold'?'b-unknown':'';const src=s.source&&/^https?:\/\//.test(s.source)?`<a class="btn" target="_blank" rel="noopener" href="${esc(s.source)}">確認元</a>`:'';return `<article class="card ${s.researchOnly?'research':''}" id="${esc(s.id)}"><div class="top"><div><div class="name">${esc(s.name)}</div><div class="place">${esc(s.pref)} ${esc(s.city)}　${esc(s.address)}</div></div>${badge(/ユーザー実体験|実体験/.test(String(s.confidenceLabel||''))?'利用時点の情報':s.confidenceLabel,conf)}</div><div class="order">${esc(s.orderClassLabel)}：${esc(s.orderLabel)}</div><div class="badges">${badge(s.smartphoneNeedLabel,phoneCls)}${badge(s.paymentLabel,'b-pay')}${category(s)==='hold'?badge('⚠️ 決済方法に矛盾・要再確認','b-unknown'):''}${s.locopi?badge('LoCoPi','b-blue'):''}${s.registrationCode==='line-required'?badge('LINE友だち登録 必須','b-phone'):''}</div><div class="axes"><div class="axis"><b>スマホなし代替</b>${esc(s.alternativeLabel)}</div><div class="axis"><b>LINE・登録</b>${esc(s.registrationLabel)}</div><div class="axis"><b>財布だけで入店</b>${s.walletOnly==='yes'?'✅ OK':s.walletOnly==='no'?'⚠️ 困る':'？ 未確認'}</div><div class="axis"><b>スマホだけで入店</b>${s.phoneOnly==='yes'?'✅ 決済上は可':s.phoneOnly==='no'?'⚠️ 現金等が必要':'？ 支払い未確認'}</div></div><div class="actions"><button class="btn green" onclick="this.closest('.card').classList.toggle('open')">詳細</button>${src}</div><div class="detail"><b>確認日：</b>${esc(s.verified)}<br><b>状態：</b>${esc(s.researchStatus||s.confidenceLabel)}<br>${s.phoneNote?`<b>スマホ注記：</b>${esc(s.phoneNote)}<br>`:''}<b>注文の流れ：</b>${esc((s.flow||[]).join(' → '))}<br><b>決済経路：</b>${esc(paymentSummary(s))}${s.auditSources?.length?'<br><b>監査根拠：</b>'+s.auditSources.filter(x=>/^https?:\/\//.test(x.url||'')).slice(0,3).map((x,i)=>'<a target="_blank" rel="noopener" href="'+esc(x.url)+'">資料'+(i+1)+'</a>').join('・'):''}${s.notes?.length?`<ul>${s.notes.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:''}</div></article>`}
+// Keep verified text untouched. A missing day is null, never an invented calendar date.
+function verifiedDateParts(value){
+ const text=String(value??'').trim();
+ // Preserve the existing first explicit full-date rule, including explanatory text.
+ const full=text.match(/20\d{2}-\d{2}-\d{2}/);
+ if(full){
+  const [year,month,day]=full[0].split('-').map(Number);
+  const leap=year%4===0&&(year%100!==0||year%400===0);
+  const days=[31,leap?29:28,31,30,31,30,31,31,30,31,30,31];
+  if(month<1||month>12||day<1||day>days[month-1])return null;
+  return {year,month,day,precision:'day'};
+ }
+ // Accept a single explicit month, optionally with a non-numeric explanatory label.
+ // Approximate dates, periods, multiple months and year-only text remain unresolved.
+ if(/頃|概算|以降|以前|以後|から|まで|[〜～~,、/／]/.test(text))return null;
+ const month=text.match(/^(20\d{2})-(0[1-9]|1[0-2])(?:（[^0-9０-９（）]*）|掲載確認|閲覧|訪問記事)?$/)
+  ||text.match(/^(20\d{2})年(1[0-2]|0?[1-9])月$/);
+ if(!month)return null;
+ return {year:Number(month[1]),month:Number(month[2]),day:null,precision:'month'};
+}
+function compareVerifiedDates(a,b){
+ const left=verifiedDateParts(a.verified),right=verifiedDateParts(b.verified);
+ if(!!left!==!!right)return left?-1:1;
+ // Same-month convention: known days first, then month-only records by name.
+ // Zero here is a comparison rank, not a day written into the source data.
+ if(left&&right){
+  const order=right.year-left.year||right.month-left.month||(right.day??0)-(left.day??0);
+  if(order)return order;
+ }
+ return a.name.localeCompare(b.name,'ja');
+}
 function render(){
+filterMode.value=state.filterMode;
+document.getElementById('filterModeHint').textContent=(state.filterMode==='or'?'OR：選んだ特徴のいずれかを満たすお店を表示します。':'AND：選んだ特徴をすべて満たすお店を表示します。')+'地域・検索語は常に絞り込みに使います。特徴を選ばない場合は全掲載店が対象です。';
 let rows=STORES.filter(matches);
-if(state.sort==='city')rows.sort((a,b)=>(a.pref+a.city+a.name).localeCompare(b.pref+b.city+b.name,'ja'));
+if(state.sort==='city')rows.sort((a,b)=>comparePrefectures(a.pref,b.pref)||a.city.localeCompare(b.city,'ja')||a.name.localeCompare(b.name,'ja'));
 if(state.sort==='phone'){const rank={required:0,likely:1,hold:2,partial:3,'optional-unknown':4,unknown:5,fallback:6,'not-needed':7};rows.sort((a,b)=>(rank[a.smartphoneNeed]??9)-(rank[b.smartphoneNeed]??9)||a.name.localeCompare(b.name,'ja'))}
-if(state.sort==='new'){const dateKey=s=>(String(s.verified||'').match(/20\d{2}-\d{2}-\d{2}/)||[])[0]||'0000-00-00';rows.sort((a,b)=>dateKey(b).localeCompare(dateKey(a))||a.name.localeCompare(b.name,'ja'))}
+if(state.sort==='new')rows.sort(compareVerifiedDates);
+document.getElementById('dateSortHint').hidden=state.sort!=='new';
+
 count.textContent=rows.length;
 const notice=document.getElementById('areaNotice');
 const areaRecords=STORES.filter(s=>(!state.pref||s.pref===state.pref)&&(!state.city||s.city===state.city));
@@ -356,6 +406,7 @@ function searchParams(){
    if(state[key] && !(key==='sort'&&state.sort==='city')) params.set(key,state[key]);
  }
  for(const f of state.filters) params.append('f',f);
+  if(state.filterMode==='or') params.set('mode','or');
  return params.toString();
 }
 function sharedSearch(){
@@ -380,7 +431,7 @@ const byId=id=>document.getElementById(id);
 const pastRows=STORES.filter(s=>s.closureStatus==='closed');
 const pastQ=byId('pastQ'), pastRegion=byId('pastRegion'), pastDate=byId('pastDate'), pastOrder=byId('pastOrder');
 pastRegion.add(new Option('すべて',''));
-for(const region of [...new Set(pastRows.map(s=>s.pref).filter(Boolean))].sort((a,b)=>a.localeCompare(b,'ja')))
+for(const region of [...new Set(pastRows.map(s=>s.pref).filter(Boolean))].sort(comparePrefectures))
  pastRegion.add(new Option(region,region));
 function pastLinks(items){
  return (items||[]).filter(x=>/^https?:\/\//i.test(x.url)).map((x,i)=>
@@ -467,6 +518,7 @@ function restoreSearch(){
  sort.value=params.get('sort')||'city';
  sort.value=state.sort=sort.value||'city';
  state.filters=new Set(params.getAll('f').filter(f=>validFilters.has(f)));
+  state.filterMode=params.get('mode')==='or'?'or':'and';
  state.shown=80;
  if(shared) persistSearch('共有リンクの条件を適用し、このブラウザに保存しました。');
  else saveInfo.textContent=unavailable?'このブラウザでは保存内容を読み込めません。':raw?'前回の検索条件を復元しました。':'検索条件はこのブラウザに自動保存されます。';
@@ -497,9 +549,10 @@ document.getElementById('copySearch').addEventListener('click',async()=>{
 });
 linkText.addEventListener('click',()=>linkText.select());
 function rerender(){linkBox.hidden=true;state.shown=80;persistSearch();render()}
+filterMode.addEventListener('change',()=>{state.filterMode=filterMode.value==='or'?'or':'and';rerender()});
 
 
-q.addEventListener('input',e=>{state.q=e.target.value;rerender()});pref.addEventListener('change',e=>{state.pref=e.target.value;state.city='';fillCity();rerender()});city.addEventListener('change',e=>{state.city=e.target.value;rerender()});sort.addEventListener('change',e=>{state.sort=e.target.value;rerender()});document.querySelectorAll('[data-f]').forEach(b=>b.addEventListener('click',()=>{const f=b.dataset.f;state.filters.has(f)?state.filters.delete(f):state.filters.add(f);rerender()}));clear.addEventListener('click',()=>{state.q='';q.value='';state.city='';state.pref='';pref.value='';state.filters.clear();state.sort='city';sort.value='city';fillCity();rerender()});
+q.addEventListener('input',e=>{state.q=e.target.value;rerender()});pref.addEventListener('change',e=>{state.pref=e.target.value;state.city='';fillCity();rerender()});city.addEventListener('change',e=>{state.city=e.target.value;rerender()});sort.addEventListener('change',e=>{state.sort=e.target.value;rerender()});document.querySelectorAll('[data-f]').forEach(b=>b.addEventListener('click',()=>{const f=b.dataset.f;state.filters.has(f)?state.filters.delete(f):state.filters.add(f);rerender()}));clear.addEventListener('click',()=>{state.filterMode='and';state.q='';q.value='';state.city='';state.pref='';pref.value='';state.filters.clear();state.sort='city';sort.value='city';fillCity();rerender()});
 restoreSearch();
 if(ORDERMAP_FINAL_AUDIT_REPORT){const rr=ORDERMAP_FINAL_AUDIT_REPORT.reports||[];const applied=rr.reduce((n,r)=>n+r.applied,0);const skipped=rr.reduce((n,r)=>n+r.missing.length+r.guardMismatch.length+r.absentMismatch.length+r.alreadyApplied.length,0);document.getElementById('auditStatus').textContent='分類監査（2026年12月25日～28日）：'+applied+'件の訂正を適用、未適用・再確認'+skipped+'件。';}
 if(ORDERMAP_CLOSURE_REPORT_002){const c=ORDERMAP_CLOSURE_REPORT_002;const h=ORDERMAP_CLOSURE_REPORT_001_HISTORY;const errors=c.missing.length+c.guardMismatch.length+(h?h.missing.length+h.guardMismatch.length+h.blockedExistingClosure.length+h.skippedInvalid.length:0);document.getElementById('closureStatus').textContent='閉店照合（2026年12月29日）：履歴'+STORES.filter(s=>s.closureStatus==='closed').length+'件、要確認'+errors+'件。';}
